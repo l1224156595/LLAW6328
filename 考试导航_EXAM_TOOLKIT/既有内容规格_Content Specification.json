@@ -1,0 +1,4474 @@
+{
+  "status": "provided_applied",
+  "origin": "用户 2026-11-29 完整内容规格",
+  "modules": [
+    {
+      "id": "M01",
+      "name_zh": "争议解决机制",
+      "name_en": "Dispute Resolution Mechanisms",
+      "question": "为什么选择仲裁？谁必须接受仲裁？",
+      "topic_ids": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "id": "M02",
+      "name_zh": "仲裁制度选择",
+      "name_en": "Arbitration Framework Selection",
+      "question": "在哪里仲裁？按照什么规则？由谁审理？",
+      "topic_ids": [
+        "03",
+        "04",
+        "05"
+      ]
+    },
+    {
+      "id": "M03",
+      "name_zh": "仲裁程序运行",
+      "name_en": "Arbitral Proceedings",
+      "question": "如何及时、有效地启动并进行仲裁？",
+      "topic_ids": [
+        "06"
+      ]
+    },
+    {
+      "id": "M04",
+      "name_zh": "权利与财产保护",
+      "name_en": "Protection of Rights and Assets",
+      "question": "如何保护实体请求、程序权利及最终受偿能力？",
+      "topic_ids": [
+        "07",
+        "08"
+      ]
+    },
+    {
+      "id": "M05",
+      "name_zh": "裁决与争议终结",
+      "name_en": "Awards and Dispute Resolution Outcomes",
+      "question": "如何挑战、认可、执行仲裁裁决，或者提前解决争议？",
+      "topic_ids": [
+        "09",
+        "10"
+      ]
+    },
+    {
+      "id": "M06",
+      "name_zh": "商业实践与综合应用",
+      "name_en": "Commercial Practice and Integrated Application",
+      "question": "如何根据客户的商业利益设计合适的争议解决方案？",
+      "topic_ids": [
+        "11",
+        "12"
+      ]
+    }
+  ],
+  "tree": [
+    [
+      "T01.01",
+      "常见争议解决方式",
+      "Dispute resolution methods",
+      "谈判（Negotiation）；调解（Mediation）；专家决定（Expert Determination）；仲裁（Arbitration）；诉讼（Litigation）；比较第三方角色、结果约束力、保密性、成本及跨境执行。"
+    ],
+    [
+      "T01.02",
+      "为什么选择仲裁",
+      "Reasons for arbitration",
+      "当事人同意（Party Consent）；当事人自治（Party Autonomy）；程序灵活性（Procedural Flexibility）；仲裁员专业性；保密性与非公开性；跨境执行能力；仲裁并非必然比诉讼便宜。"
+    ],
+    [
+      "T01.03",
+      "仲裁制度三大支柱",
+      "Three pillars of arbitration",
+      "1958年纽约公约（New York Convention）：国际认可与执行框架。；UNCITRAL示范法（Model Law）：国内仲裁立法的示范文本。；UNCITRAL仲裁规则（Arbitration Rules）：当事人可以选择的程序规则。；三者性质及法律效力不同，不得混淆。"
+    ],
+    [
+      "T01.04",
+      "仲裁的组织模式",
+      "Forms of arbitration",
+      "临时仲裁（Ad Hoc Arbitration）；机构仲裁（Institutional Arbitration）；任命机构（Appointing Authority）；仲裁管理机构（Administering Institution）"
+    ],
+    [
+      "T01.05",
+      "海事仲裁的特殊性",
+      "Features of maritime arbitration",
+      "海事专业知识；BIMCO标准合同；多层租船合同结构；提单流转与第三方；临时仲裁传统；P&I Club的实务作用"
+    ],
+    [
+      "T02.01",
+      "仲裁协议的基础",
+      "Arbitration agreement essentials",
+      "当事人同意；仲裁协议的形式；仲裁协议的范围；纽约公约Article II；Model Law Article 7；香港仲裁条例s.19"
+    ],
+    [
+      "T02.02",
+      "仲裁协议的独立性与管辖权",
+      "Separability and competence-competence",
+      "独立性原则（Separability）；管辖权自裁原则（Competence-Competence）；管辖权异议；Model Law Article 16；主合同无效不当然导致仲裁协议无效。"
+    ],
+    [
+      "T02.03",
+      "海事合同结构",
+      "Maritime contract structures",
+      "航次租船（Voyage Charter）；定期租船（Time Charter）；光船租赁（Bareboat Charter）；船舶建造合同（Shipbuilding Contract）；货物运输合同（Carriage of Goods）；海事保险合同（Marine Insurance）"
+    ],
+    [
+      "T02.04",
+      "提单的性质与功能",
+      "Nature and functions of bills of lading",
+      "收货凭证（Receipt）；物权凭证（Document of Title）；运输合同的证明（Evidence of Contract of Carriage）；指示提单（Order Bill）；记名提单（Straight Bill）；海运单（Sea Waybill）；提单权利义务的转移"
+    ],
+    [
+      "T02.05",
+      "租船合同仲裁条款如何进入提单",
+      "Incorporation of arbitration clauses",
+      "援引纳入（Incorporation by Reference）；一般性援引（General Incorporation）；特定援引（Specific Incorporation）；提单受让人；OCBC v Kai Sen；Thomas v Portsea；在英国法及相关香港判例的提单语境中，一般性援引通常不足以纳入租船合同的仲裁条款，需要分析具体措辞及适用法律。"
+    ],
+    [
+      "T02.06",
+      "合同相对性及第三方",
+      "Privity and third parties",
+      "合同相对性（Privity of Contract）；Himalaya条款；循环赔偿条款（Circular Indemnity）；分包商保护；受益附负担原则（Benefit and Burden）"
+    ],
+    [
+      "T02.07",
+      "冲突合同条款的解释",
+      "Conflicting contractual provisions",
+      "Recap与Rider；特别约定与标准条款；整体解释合同；尽可能协调不同条款；无法协调时判断具体约定与一般性条款的优先关系；Septo Trading v Tintrade；Shagang v Daewoo；不得仅凭条款排列先后决定效力。"
+    ],
+    [
+      "T02.08",
+      "仲裁协议与法院诉讼",
+      "Arbitration agreements and court proceedings",
+      "强制中止诉讼（Mandatory Stay）；纽约公约Article II(3)；Model Law Article 8；香港仲裁条例s.20；英国仲裁法s.9"
+    ],
+    [
+      "T02.09",
+      "前置争议解决条件",
+      "Pre-arbitration conditions",
+      "协商或调解的前置条件；管辖权（Jurisdiction）；可受理性（Admissibility）；C v D"
+    ],
+    [
+      "T03.01",
+      "四个法律坐标",
+      "Four legal coordinates",
+      "合同实体准据法（Governing Law of the Contract）；仲裁协议准据法（Law Governing the Arbitration Agreement）；仲裁地法（Lex Arbitri）；实际开庭地点（Venue）；另外独立识别当事人约定的仲裁程序规则（Arbitration Rules）。；合同实体法、仲裁协议法、仲裁地法和程序规则并非同一概念。"
+    ],
+    [
+      "T03.02",
+      "仲裁地的法律功能",
+      "Legal functions of the seat",
+      "仲裁的法律所在地（Juridical Seat）；程序法；监督法院；裁决撤销；司法协助；裁决的跨境执行属性"
+    ],
+    [
+      "T03.03",
+      "仲裁地选择",
+      "Choosing a seat",
+      "伦敦：成熟海事市场、英国海事法律、专业仲裁员、地理距离及费用问题。；香港：普通法制度、内地保全安排、裁决互执、HKMAG。；新加坡：SCMA、SIAC、亚洲区域便利及海事专业服务。；中国内地：仲裁制度改革、CMAC、特殊临时仲裁。；其他海事仲裁中心。"
+    ],
+    [
+      "T03.04",
+      "仲裁市场统计",
+      "Arbitration market statistics",
+      "Reference；Appointment；Case；Award；Survey与实际案件数量的区别；不同统计口径不能直接比较。"
+    ],
+    [
+      "T03.05",
+      "中国仲裁法改革",
+      "PRC arbitration law reform",
+      "仲裁协议有效性；独立性原则；管辖权自裁；第81条：仲裁地制度；第82条：符合特定条件的临时仲裁；第86条：相关开放安排；第27、30、31条作为关联检索入口；新法生效日期：2026年3月1日。具体条文适用须核验正式文本。"
+    ],
+    [
+      "T03.06",
+      "英国2025年仲裁法改革",
+      "UK Arbitration Act 2025 reform",
+      "新增s.6A：仲裁协议准据法；注意与旧判例及过渡安排的关系。；主合同法律选择不应被自动视为明确选择仲裁协议准据法。；注意法定默认规则及适用例外。"
+    ],
+    [
+      "T03.07",
+      "BIMCO争议解决条款",
+      "BIMCO dispute resolution clauses",
+      "法律选择；仲裁地选择；规则选择；仲裁员任命；小额索赔安排；调解安排"
+    ],
+    [
+      "T04.01",
+      "主要海事仲裁协会与机构",
+      "Maritime arbitration bodies",
+      "LMAA；HKMAG；SCMA；CMAC；SMA；ARIAS Asia"
+    ],
+    [
+      "T04.02",
+      "综合仲裁机构",
+      "General arbitration institutions",
+      "HKIAC；SIAC；ICC；LCIA"
+    ],
+    [
+      "T04.03",
+      "仲裁规则的法律地位",
+      "Legal status of arbitration rules",
+      "当事人仲裁协议；纳入合同的仲裁规则；仲裁地法的强制性规定；仲裁庭程序管理权；软法及指引；不得将机构规则直接等同于国家法律。"
+    ],
+    [
+      "T04.04",
+      "不同程序",
+      "Procedural tracks",
+      "普通程序（Regular Procedure）；小额索赔程序（Small Claims Procedure）；中等金额索赔程序（Intermediate Claims Procedure）；快速程序（Expedited Procedure）；简化程序（Streamlined Procedure）；紧急仲裁（Emergency Arbitration）"
+    ],
+    [
+      "T04.05",
+      "多合同与多方争议",
+      "Multiple contracts and parties",
+      "合并仲裁（Consolidation）；并行审理（Concurrent Hearings）；第三方加入（Joinder）；多合同启动仲裁；共同仲裁员与兼容的仲裁条款；具体是否允许及条件应按所选规则判断。"
+    ],
+    [
+      "T04.06",
+      "仲裁费用",
+      "Arbitration costs",
+      "立案费（Filing Fee）；管理费（Administration Fee）；仲裁员费（Arbitrator's Fee）；按争议金额收费（Ad Valorem）；按小时收费（Hourly Rate）；固定费用（Fixed Fee）；仲裁费用预缴（Advance on Costs）；律师费、专家费、听证费及其他费用"
+    ],
+    [
+      "T04.07",
+      "成本相称性",
+      "Cost proportionality",
+      "请求金额与程序成本；独任仲裁员与三人仲裁庭；书面审理与口头听证；程序复杂程度；P&I Club的商业考虑"
+    ],
+    [
+      "T04.08",
+      "HKMAG小额索赔程序",
+      "HKMAG Small Claims Procedure",
+      "必须有当事人同意。；根据课程案例笔记，未另行约定金额时，默认请求及反请求分别不超过100,000美元，不含利息及费用。；独任仲裁员；主要采用书面程序；专门的收费与程序安排；不得单方强制替换原仲裁安排。；正式引用前核对HKMAG Small Claims Procedure 2021 Rule 1(a)。"
+    ],
+    [
+      "T05.01",
+      "仲裁员选择",
+      "Selecting arbitrators",
+      "法律专业知识；海事实务经验；技术知识；语言能力；收费及时间安排"
+    ],
+    [
+      "T05.02",
+      "仲裁庭组成",
+      "Composition of the tribunal",
+      "独任仲裁员（Sole Arbitrator）；两名仲裁员；三人仲裁庭；公断人（Umpire）；首席仲裁员（Presiding Arbitrator）"
+    ],
+    [
+      "T05.03",
+      "任命机制",
+      "Appointment mechanisms",
+      "当事人约定；适用仲裁规则；任命机构；香港仲裁条例ss.23–24；当事人不配合时的组庭机制"
+    ],
+    [
+      "T05.04",
+      "独立性与公正性",
+      "Independence and impartiality",
+      "Independence；Impartiality；Open Mind；Apparent Bias；Fair-minded and Informed Observer"
+    ],
+    [
+      "T05.05",
+      "披露义务",
+      "Disclosure duties",
+      "重复任命；既有商业关系；利益冲突；行业惯例；IBA利益冲突指引及脚注3；LMAA Advice on Ethics；Halliburton v Chubb；英国仲裁法s.23A；披露不足不自动等同于实际偏颇或表面偏颇。"
+    ],
+    [
+      "T05.06",
+      "仲裁员挑战与撤换",
+      "Challenge and removal",
+      "合理怀疑；挑战期限与程序；当事人是否及时提出异议；Model Law Articles 12–14；香港仲裁条例ss.25–27；英国仲裁法s.24；V & N v K"
+    ],
+    [
+      "T05.07",
+      "仲裁员豁免",
+      "Arbitrator immunity",
+      "仲裁员履行裁判职能的豁免；恶意等例外；是否能够强制仲裁员作证；Song Lihua v Lee Chee Hon；英国仲裁法s.29"
+    ],
+    [
+      "T06.01",
+      "法定时效与合同期限",
+      "Limitation and contractual time bars",
+      "Limitation Period；Contractual Time Bar；香港仲裁条例s.14；香港Limitation Ordinance Cap.347"
+    ],
+    [
+      "T06.02",
+      "海牙及海牙—维斯比规则",
+      "Hague and Hague-Visby time limits",
+      "Hague Rules；Hague-Visby Rules；Article III rule 6；一年期限；交货日期或应当交货日期；Article X适用范围"
+    ],
+    [
+      "T06.03",
+      "公约适用与例外",
+      "Convention scope and exceptions",
+      "Clause Paramount；Misdelivery；Post-discharge Misdelivery；Deck Cargo；Article I(c)；The Giant Ace；The Alion；The Taikoo Brilliance"
+    ],
+    [
+      "T06.04",
+      "如何中断或延长时效",
+      "Preserving claims in time",
+      "有效启动实体程序；时效延长协议（Tolling Agreement）；Waiver；Estoppel；老师强调不能轻易依赖事后补救，应确保及时有效启动。"
+    ],
+    [
+      "T06.05",
+      "仲裁启动",
+      "Commencement of arbitration",
+      "Notice of Arbitration；Request for Arbitration；临时仲裁与机构仲裁的通知对象；送达地址与收件时间；香港仲裁条例ss.10、49；Model Law Articles 3、21；相关合同及仲裁规则"
+    ],
+    [
+      "T06.06",
+      "当事人不参与仲裁",
+      "Non-participation and default",
+      "Default；Party Non-participation；程序通知；陈述机会；仲裁庭继续程序及审查证据；香港仲裁条例s.53；缺席不自动等于对方承认全部请求。"
+    ],
+    [
+      "T06.07",
+      "紧急仲裁",
+      "Emergency arbitration",
+      "仲裁庭尚未成立时的紧急救济；紧急仲裁员；法院救济；香港仲裁条例ss.22A–22B；英国仲裁法s.41A；具体机构规则"
+    ],
+    [
+      "T07.01",
+      "扣船的法律目的",
+      "Purposes of ship arrest",
+      "建立海事管辖权；取得实体请求担保；实现海事债权；1952年及1999年国际扣船公约"
+    ],
+    [
+      "T07.02",
+      "对物诉讼及对人诉讼",
+      "Actions in rem and in personam",
+      "Action in Rem；Action in Personam；Maritime Claim；Maritime Lien；Admiralty Jurisdiction"
+    ],
+    [
+      "T07.03",
+      "香港扣船资格",
+      "Hong Kong arrest eligibility",
+      "High Court Ordinance Cap.4 s.12A；High Court Ordinance Cap.4 s.12B；海事请求类型；Relevant Person；请求权产生时的法律关系；提起对物诉讼时的所有权或光船租赁关系；必须区分两个时间点及不同海事请求类别，不得对全部扣船情况机械套用s.12B(4)。"
+    ],
+    [
+      "T07.04",
+      "可以扣哪艘船",
+      "Which ship may be arrested",
+      "Offending Ship；Sister Ship；Beneficial Ownership；Bareboat Charter；Time Charter；单船公司结构；Associated Ship；集团内其他公司的船舶不当然属于可扣押的姊妹船。"
+    ],
+    [
+      "T07.05",
+      "香港扣船程序",
+      "Hong Kong arrest procedure",
+      "Rules of High Court Order 75；Writ in Rem；Warrant of Arrest；Affidavit；Caveat Against Arrest；Caveat Against Release；Court-ordered Sale"
+    ],
+    [
+      "T07.06",
+      "错误扣船及过高担保",
+      "Wrongful arrest and excessive security",
+      "Wrongful Arrest；Malice；Crassa Negligentia；Excessive Security；Reasonably Arguable Best Case；The Evangelismos；The Hong Ming '64；The Jimrise '65；The Moschanthy；The Hua Tian Long"
+    ],
+    [
+      "T07.07",
+      "P&I Club担保函",
+      "P&I Club letters of undertaking",
+      "Letter of Undertaking（LOU）；担保金额；付款条件；裁决或判决；放弃扣船或释放船舶；担保不等于承认责任"
+    ],
+    [
+      "T07.08",
+      "扣船与仲裁的衔接",
+      "Arrest and arbitration",
+      "香港仲裁条例s.20(6)–(7)；中止实体法院诉讼；保留船舶或替代担保；The Taikoo Brilliance；The Kombos；单纯为了获得担保而扣船，不当然等于有效启动实体仲裁或中断时效。"
+    ],
+    [
+      "T07.09",
+      "其他法域的扣船制度",
+      "Arrest in other jurisdictions",
+      "中国内地海事请求保全；Counter-security；美国Supplemental Rules B、C、D；南非Associated Ship Arrest；Deemed Ownership；Bunker Arrest；不同法域的扣押对象、管辖基础及反担保要求必须分别判断。"
+    ],
+    [
+      "T08.01",
+      "强制中止诉讼",
+      "Mandatory stays",
+      "Mandatory Stay；纽约公约Article II；Model Law Article 8；香港仲裁条例s.20；英国仲裁法s.9"
+    ],
+    [
+      "T08.02",
+      "仲裁庭临时措施",
+      "Tribunal interim measures",
+      "保持现状；防止损害；保存资产；保存证据；Model Law Article 17；香港仲裁条例s.35"
+    ],
+    [
+      "T08.03",
+      "临时措施的审查标准",
+      "Tests for interim measures",
+      "Model Law Article 17A；损害能否通过损害赔偿充分补救；双方损害衡量；实体请求获得支持的合理可能性；注意不同措施及适用规则的特殊要求。"
+    ],
+    [
+      "T08.04",
+      "初步命令",
+      "Preliminary orders",
+      "Preliminary Order；Model Law Articles 17B–17C；避免提前通知导致措施落空；临时性及程序保障；与一般临时措施的区别"
+    ],
+    [
+      "T08.05",
+      "禁令类型",
+      "Types of injunction",
+      "Freezing Injunction；Mandatory Injunction；Anti-suit Injunction；Mareva Injunction；禁诉令针对诉讼当事人，而不是直接命令外国法院。"
+    ],
+    [
+      "T08.06",
+      "英港仲裁庭及法院权力比较",
+      "Hong Kong and English powers",
+      "香港：仲裁条例ss.35–45；s.21法院临时措施；s.61仲裁庭命令执行；英国：Arbitration Act s.38；s.39 Provisional Awards；s.44 Court Support；2025年修订涉及第三方及紧急仲裁相关支持。；香港仲裁庭默认临时措施权与英国临时仲裁庭的法定权力并不相同。具体还应分析当事人赋权及适用规则。"
+    ],
+    [
+      "T08.07",
+      "内地—香港仲裁保全安排",
+      "Mainland–Hong Kong interim measures arrangement",
+      "2019年保全安排；香港仲裁地；合资格仲裁机构；管理仲裁与纯临时仲裁；HKMAG Administered Arbitration；财产保全；证据保全；行为保全；不能将所有香港仲裁都视为自动享有该安排。"
+    ],
+    [
+      "T08.08",
+      "费用担保",
+      "Security for costs",
+      "Security for Costs；香港仲裁条例s.56；英国仲裁法s.38(3)；申请人偿付能力及费用追索风险；与实体请求担保区别；不能仅凭申请人为外国公司而要求费用担保。"
+    ],
+    [
+      "T08.09",
+      "海事保险与第三方诉讼",
+      "Marine insurance and third-party proceedings",
+      "Pay to be Paid；Benefit and Burden；UniCredit v RusChemAlliance；Linde v RusChemAlliance；Trico Maritime；The Prestige (No 2)"
+    ],
+    [
+      "T09.01",
+      "裁决后的商业判断",
+      "Commercial assessment after an award",
+      "是否已有担保；LOU付款条件；债务人资产所在地；债务人偿付能力；执行成本"
+    ],
+    [
+      "T09.02",
+      "裁决审查的两种管辖",
+      "Primary and secondary jurisdiction",
+      "Primary Jurisdiction；Secondary Jurisdiction；仲裁地法院；执行地法院"
+    ],
+    [
+      "T09.03",
+      "三类裁决挑战",
+      "Three forms of award review",
+      "Setting Aside；Refusal of Recognition and Enforcement；Appeal on a Point of Law；三者适用法院、法律依据及法律效果不同。"
+    ],
+    [
+      "T09.04",
+      "纽约公约",
+      "New York Convention enforcement",
+      "Article III：原则上认可执行；Article IV：申请文件；Article V：拒绝执行事由；Article VI：暂缓执行及担保"
+    ],
+    [
+      "T09.05",
+      "香港撤销制度",
+      "Setting aside in Hong Kong",
+      "Cap.609 s.81；Model Law Article 34；仲裁协议效力；正当程序；超出仲裁范围；仲裁庭组成及程序；可仲裁性；公共政策"
+    ],
+    [
+      "T09.06",
+      "香港法律问题上诉",
+      "Appeals on law in Hong Kong",
+      "Schedule 2；Opt-in；HKMAG Terms 2021 para.26；法律问题上诉许可；CI v IU；英国实体法问题的处理"
+    ],
+    [
+      "T09.07",
+      "英国裁决挑战",
+      "English award challenges",
+      "s.67：实体管辖权；s.68：严重程序不当；s.69：法律问题上诉；2025年仲裁法修订；Sharp v Viterra"
+    ],
+    [
+      "T09.08",
+      "香港执行四种路径",
+      "Four Hong Kong enforcement routes",
+      "Convention Awards；Mainland Awards；Macao Awards；Other Awards；香港仲裁条例Part 10"
+    ],
+    [
+      "T09.09",
+      "内地与香港裁决互执",
+      "Mainland–Hong Kong award enforcement",
+      "1999年相互执行安排；2020年补充安排；管辖法院；申请文件；中文译本；财产保全；拒绝执行事由；两地执行与不得重复受偿；Group 15：内地CMAC裁决在香港执行；Group 16：香港船舶建造合同裁决在内地执行"
+    ],
+    [
+      "T09.10",
+      "前置程序与可受理性",
+      "Preconditions and admissibility",
+      "Jurisdiction；Admissibility；C v D；未履行协商或调解前置程序不必然构成仲裁庭无管辖权。"
+    ],
+    [
+      "T09.11",
+      "法律改革与咨询",
+      "Reform and consultation",
+      "英国2025年仲裁法；香港2026年仲裁条例咨询文件；区分已经生效的法律与尚未实施的改革建议。"
+    ],
+    [
+      "T10.01",
+      "调解的性质",
+      "Nature of mediation",
+      "Mediation；中立第三方；非裁判性；当事人决定是否和解；和解协议的法律约束力"
+    ],
+    [
+      "T10.02",
+      "香港调解法律框架",
+      "Hong Kong mediation law",
+      "Mediation Ordinance Cap.620；s.3：立法目的；s.4：调解的定义；s.8：保密"
+    ],
+    [
+      "T10.03",
+      "调解类型",
+      "Types of mediation",
+      "Settlement Mediation；Evaluative Mediation；Therapeutic Mediation；Narrative Mediation；Transformative Mediation；Facilitative Mediation"
+    ],
+    [
+      "T10.04",
+      "海事调解流程",
+      "Maritime mediation process",
+      "案件评估；准备；核实和解权限；Joint Session；Private Session；方案谈判；签署和解协议"
+    ],
+    [
+      "T10.05",
+      "仲裁与调解结合",
+      "Combining arbitration and mediation",
+      "Med-Arb；Arb-Med；同一第三方承担不同角色的风险；保密信息与程序公平；多层次争议解决条款"
+    ],
+    [
+      "T10.06",
+      "BIMCO调解条款",
+      "BIMCO mediation clauses",
+      "BIMCO Mediation Clause 2020；BIMCO Mediation/ADR Clause 2021；通知机制；调解与仲裁程序关系；不合理拒绝调解的潜在费用后果"
+    ],
+    [
+      "T10.07",
+      "调解的商业价值与失败原因",
+      "Commercial value and mediation failure",
+      "成本；时间；商业关系；多方利益；缺乏和解权限；准备不足；错误估值；当事人态度"
+    ],
+    [
+      "T10.08",
+      "谈判分析工具",
+      "Negotiation analysis tools",
+      "BATNA；BRATNA；WATNA；Reservation Value；ZOPA；Bargaining Range"
+    ],
+    [
+      "T10.09",
+      "冲突的三个维度",
+      "Three dimensions of conflict",
+      "Cognitive Dimension；Emotional Dimension；Behavioral Dimension；来源：Mayer关于冲突及调解的阅读材料及Class10课件。"
+    ],
+    [
+      "T10.10",
+      "国际调解及司法支持",
+      "International mediation and judicial support",
+      "Singapore Convention on Mediation；Churchill v Merthyr Tydfil；法院推动ADR；香港Practice Direction 31；IOMed；大湾区调解发展；新加坡海事调解"
+    ],
+    [
+      "T11.01",
+      "签约前尽职调查",
+      "Pre-contract due diligence",
+      "Counterparty；公司注册地；公司结构；最终资产所在地；偿付能力；国有企业身份及有关风险"
+    ],
+    [
+      "T11.02",
+      "合同风险控制",
+      "Contract risk management",
+      "Parent Company Guarantee；Refund Guarantee；Letter of Credit；单船公司；责任限制；担保与实际执行"
+    ],
+    [
+      "T11.03",
+      "法律及仲裁条款设计",
+      "Designing law and arbitration clauses",
+      "合同准据法；仲裁协议准据法；仲裁地；仲裁规则；仲裁员人数；任命机制；仲裁语言；强制性法律与公共政策"
+    ],
+    [
+      "T11.04",
+      "成本与效率",
+      "Cost and efficiency",
+      "小额索赔；快速程序；简化程序；独任仲裁员；书面审理；费用相称性"
+    ],
+    [
+      "T11.05",
+      "多合同争议",
+      "Multi-contract disputes",
+      "合同兼容性；多合同仲裁；合并程序；并行听证；统一任命机制"
+    ],
+    [
+      "T11.06",
+      "多层次争议解决",
+      "Tiered dispute resolution",
+      "Negotiation；Expert Determination；Mediation；Arbitration；前置条件的清晰性；时效保护"
+    ],
+    [
+      "T11.07",
+      "合同争议发生后的补救",
+      "Post-dispute solutions",
+      "Supplemental Arbitration Agreement；解决仲裁条款冲突；保留权利；合意更改仲裁程序"
+    ],
+    [
+      "T12.01",
+      "Case Study 1：全球经营的中国船东",
+      "Chinese shipowner trading globally",
+      "事实：中国船东全球经营，香港船旗，巴拿马注册单船公司，涉及提单争议解决条款。；船东利益与货方利益；船旗与仲裁地并不等同；公司结构与资产位置；提单法律适用；仲裁地选择；美国运输的强制性法律风险；BIMCO调解条款；关联：T02、T03、T07、T09、T10、T11。"
+    ],
+    [
+      "T12.02",
+      "Case Study 2：法国货代与香港子公司",
+      "French NVOCC and Hong Kong subsidiary",
+      "事实：法国NVOCC货代拟设香港子公司并签发House Bills of Lading，希望隔离母公司责任。；公司独立人格；母公司责任与担保；谁是合同承运人；Himalaya条款；提单仲裁条款；客户与资产所在地；关联：T02、T03、T09、T11。"
+    ],
+    [
+      "T12.03",
+      "Case Study 3：大型集装箱船建造合同",
+      "Container shipbuilding contract",
+      "事实：中国船厂建造大型集装箱船，代表船厂提供法律建议。；标准造船合同；建造地变化；NEWBUILDCON等合同；退款担保；技术争议；船级社专家决定；调解与仲裁结合；关联：T03、T04、T07、T09、T10、T11。"
+    ],
+    [
+      "T12.04",
+      "Case Study 4：马达加斯加香料贸易",
+      "Madagascar spice trade",
+      "事实：农业合作社向法国买家出售香草及香料。；双方谈判能力；卖方与买方不同利益；标准商品贸易合同；仲裁成本；小额或快速程序；资产执行；关联：T03、T04、T09、T11。"
+    ],
+    [
+      "T12.05",
+      "Case Study 5：十五份商品贸易合同",
+      "Fifteen commodity contracts",
+      "事实：瑞士卖方向马来西亚买方出售多批货物，15份合同约定伦敦ICC仲裁、瑞士法、三名仲裁员，存在数百万美元未付款。；多合同仲裁；Consolidation；Concurrent Hearings；仲裁员资格及人数；ICC与LMAA等规则比较；执行与成本；关联：T03、T04、T05、T06、T09。"
+    ],
+    [
+      "T12.06",
+      "Case Study 6：Recap与Rider冲突",
+      "Conflicting recap and rider",
+      "事实：NYPE 1946租船合同，Recap第10项约定英国法、香港仲裁，Rider第45条约定英国法、LMAA伦敦仲裁。；整体合同解释；特别约定与一般条款冲突；Septo Trading；Shagang v Daewoo；香港仲裁地与LMAA规则能否协调；仲裁通知；仲裁员任命；HKMAG小额索赔程序；双方补充仲裁协议；香港仲裁地优先是现有学生笔记提出的分析方案，不是该课堂假设案例的正式法院裁判。采用HKMAG SCP须双方同意。；关联：T02、T03、T04、T05、T06。"
+    ],
+    [
+      "T12.07",
+      "Case Study 7：海盗、赎金与共同海损",
+      "Piracy ransom and general average",
+      "事实：BPVOY 4租船合同、英国法、LMAA Terms 2021、四份提单，船舶遭海盗扣留，船东支付赎金并宣布共同海损。；General Average；租船合同与提单关系；仲裁协议援引；多方当事人；仲裁员及程序安排；合同解释；具体问题应链接老师课件第15页，不得将本摘要当成完整题干。；关联：T02、T03、T04、T05、T06、T11。"
+    ],
+    [
+      "T12.08",
+      "Additional Case：仲裁费用比较",
+      "Comparing arbitration costs",
+      "比较SIAC、ICC、LCIA、SCMA、LMAA。；70,000美元；300,000美元；1,500,000美元；其他老师课件第16页规定金额；独任与三人仲裁庭；普通与特别程序；收费模式、汇率、估算假设及程序适用性；来源：Class11 Slides第16页及Task-费用计算。；老师强调综合案例可能存在多个合理方案，论证理由与结论同样重要。"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "C001",
+      "name": "OCBC Wing Hang Bank v Kai Sen Shipping",
+      "citation": "[2020] HKCFI 375",
+      "trigger_words": "提单援引、保护性仲裁",
+      "core_rule": "一般性援引通常不足以纳入租船合同仲裁条款；保护性启动仲裁不当然意味着接受管辖",
+      "excerpt": "一般性援引通常不足以纳入租船合同仲裁条款；保护性启动仲裁不当然意味着接受管辖",
+      "topics": [
+        "02",
+        "03",
+        "06"
+      ],
+      "course": "Class2",
+      "source_id": "S006",
+      "page": null,
+      "source_ids": [
+        "S006",
+        "S010",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S006",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S006",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S006",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S006",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S006",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S006",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S006",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S010",
+          "page": 5,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S010",
+          "page": 46,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S010",
+          "page": 47,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S010",
+          "page": 48,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S010",
+          "page": 49,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C002",
+      "name": "Thomas v Portsea",
+      "citation": "用户未提供完整引注；不得补造",
+      "trigger_words": "提单一般性援引",
+      "core_rule": "提单语境下通常需要具体援引仲裁条款",
+      "excerpt": "提单语境下通常需要具体援引仲裁条款",
+      "topics": [
+        "02"
+      ],
+      "course": "Class2",
+      "source_id": "S004",
+      "page": 6,
+      "source_ids": [
+        "S004",
+        "S006",
+        "S010",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S004",
+          "page": 6,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S004",
+          "page": 7,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S004",
+          "page": 8,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S004",
+          "page": 11,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S006",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S006",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S006",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S010",
+          "page": 46,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S010",
+          "page": 47,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S010",
+          "page": 48,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S010",
+          "page": 49,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C003",
+      "name": "Shagang v Daewoo",
+      "citation": "[2015] EWHC 194 (Comm)",
+      "trigger_words": "香港与伦敦仲裁冲突",
+      "core_rule": "结合整个合同及具体约定判断仲裁条款",
+      "excerpt": "结合整个合同及具体约定判断仲裁条款",
+      "topics": [
+        "02",
+        "03",
+        "12"
+      ],
+      "course": "Class11案例笔记",
+      "source_id": "S075",
+      "page": null,
+      "source_ids": [
+        "S075"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S075",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C004",
+      "name": "Septo Trading v Tintrade",
+      "citation": "[2021] EWCA Civ 718",
+      "trigger_words": "Recap与标准条款冲突",
+      "core_rule": "尽可能协调合同条款，无法协调时分析特别约定与被援引条款的优先关系",
+      "excerpt": "尽可能协调合同条款，无法协调时分析特别约定与被援引条款的优先关系",
+      "topics": [
+        "02",
+        "12"
+      ],
+      "course": "Class11判决文件",
+      "source_id": "S081",
+      "page": 1,
+      "source_ids": [
+        "S081"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S081",
+          "page": 1,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 2,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 3,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 5,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 6,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 7,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 8,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 9,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 10,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 11,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 12,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 13,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 14,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 15,
+          "page_kind": "PDF 物理页"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C005",
+      "name": "Halliburton v Chubb",
+      "citation": "[2020] UKSC 48",
+      "trigger_words": "重复任命、披露",
+      "core_rule": "披露义务与表面偏颇分别判断，并考虑行业惯例",
+      "excerpt": "披露义务与表面偏颇分别判断，并考虑行业惯例",
+      "topics": [
+        "05"
+      ],
+      "course": "Class5",
+      "source_id": "S028",
+      "page": null,
+      "source_ids": [
+        "S028",
+        "S030",
+        "S031",
+        "S032",
+        "S034",
+        "S035",
+        "S036",
+        "S037",
+        "S105",
+        "S001",
+        "S003",
+        "S008",
+        "S040"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S028",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S030",
+          "page": 3,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 47,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 53,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 55,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 58,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 63,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 64,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 67,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 68,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S031",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S032",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S032",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S034",
+          "page": 4,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S034",
+          "page": 5,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S034",
+          "page": 17,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S034",
+          "page": 20,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S034",
+          "page": 24,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S034",
+          "page": 31,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S035",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S035",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S036",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S037",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S001",
+          "page": 13,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S003",
+          "page": 5,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S003",
+          "page": 6,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S008",
+          "page": 13,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S040",
+          "page": 42,
+          "page_kind": "PDF 物理页"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C006",
+      "name": "V & N v K",
+      "citation": "[2025] EWHC 1423 (Comm)",
+      "trigger_words": "同一律所重复任命",
+      "core_rule": "重复任命及未披露不必然构成偏颇",
+      "excerpt": "重复任命及未披露不必然构成偏颇",
+      "topics": [
+        "05"
+      ],
+      "course": "Class5",
+      "source_id": "S030",
+      "page": 2,
+      "source_ids": [
+        "S030",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S030",
+          "page": 2,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 45,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 46,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 47,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 48,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 49,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 50,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 51,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 52,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 53,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 54,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 55,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 56,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 57,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 58,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 59,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 60,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 61,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 62,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 63,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C007",
+      "name": "Song Lihua v Lee Chee Hon",
+      "citation": "[2023] HKCFI 1954",
+      "trigger_words": "强制仲裁员作证",
+      "core_rule": "仲裁员就履行裁判职能享有相应司法豁免",
+      "excerpt": "仲裁员就履行裁判职能享有相应司法豁免",
+      "topics": [
+        "05"
+      ],
+      "course": "Class5",
+      "source_id": "S030",
+      "page": 75,
+      "source_ids": [
+        "S030",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S030",
+          "page": 75,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S030",
+          "page": 76,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C008",
+      "name": "FIMBank v KCH Shipping (The Giant Ace)",
+      "citation": "[2024] UKSC 38",
+      "trigger_words": "卸货后错误交货",
+      "core_rule": "海牙—维斯比规则一年期限可以适用于卸货后的错误交货",
+      "excerpt": "海牙—维斯比规则一年期限可以适用于卸货后的错误交货",
+      "topics": [
+        "06"
+      ],
+      "course": "Class6",
+      "source_id": "S038",
+      "page": null,
+      "source_ids": [
+        "S038",
+        "S040",
+        "S041",
+        "S105",
+        "S001",
+        "S008"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S038",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S040",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S040",
+          "page": 8,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S040",
+          "page": 9,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S040",
+          "page": 14,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S040",
+          "page": 15,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S040",
+          "page": 16,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S041",
+          "page": 2,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S041",
+          "page": 5,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S041",
+          "page": 10,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S001",
+          "page": 8,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S008",
+          "page": 8,
+          "page_kind": "PDF 物理页"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C009",
+      "name": "Tanga Pharmaceuticals v Emirates Shipping Line (The Alion)",
+      "citation": "[2025] EWHC 368 (Comm)",
+      "trigger_words": "短期合同索赔期限",
+      "core_rule": "分析Clause Paramount、公约强制性和冲突合同条款",
+      "excerpt": "分析Clause Paramount、公约强制性和冲突合同条款",
+      "topics": [
+        "02",
+        "06"
+      ],
+      "course": "Class6",
+      "source_id": "S038",
+      "page": null,
+      "source_ids": [
+        "S038",
+        "S040",
+        "S041",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S038",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S040",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S040",
+          "page": 12,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S041",
+          "page": 10,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C010",
+      "name": "Batavia Eximp v Pedregal Maritime (The Taikoo Brilliance)",
+      "citation": "[2026] EWCA Civ 1158",
+      "trigger_words": "扣船、一年时效、甲板货",
+      "core_rule": "单纯为担保而扣船不等于启动实体索赔程序；甲板货例外涉及合同声明及实际装载条件",
+      "excerpt": "单纯为担保而扣船不等于启动实体索赔程序；甲板货例外涉及合同声明及实际装载条件",
+      "topics": [
+        "06",
+        "07"
+      ],
+      "course": "Class6、Class7",
+      "source_id": "S040",
+      "page": 17,
+      "source_ids": [
+        "S040",
+        "S105",
+        "S044",
+        "S045",
+        "S047",
+        "S048",
+        "S072",
+        "S104"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S040",
+          "page": 17,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S044",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S045",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S047",
+          "page": 2,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S047",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S047",
+          "page": 36,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S048",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S048",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S048",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S048",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S072",
+          "page": 1,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S072",
+          "page": 11,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S104",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S104",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C011",
+      "name": "The Evangelismos",
+      "citation": "用户未提供完整引注；不得补造",
+      "trigger_words": "错误扣船",
+      "core_rule": "误扣损害赔偿涉及恶意或严重过失的较高门槛",
+      "excerpt": "误扣损害赔偿涉及恶意或严重过失的较高门槛",
+      "topics": [
+        "07"
+      ],
+      "course": "Class7",
+      "source_id": "S047",
+      "page": 22,
+      "source_ids": [
+        "S047",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S047",
+          "page": 22,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C012",
+      "name": "The Hong Ming '64",
+      "citation": "用户未提供完整引注；不得补造",
+      "trigger_words": "错误扣船",
+      "core_rule": "撤销扣船令与损害赔偿的相关分析",
+      "excerpt": "撤销扣船令与损害赔偿的相关分析",
+      "topics": [
+        "07"
+      ],
+      "course": "Class7",
+      "source_id": "S047",
+      "page": 23,
+      "source_ids": [
+        "S047",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S047",
+          "page": 23,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C013",
+      "name": "The Jimrise '65",
+      "citation": "用户未提供完整引注；不得补造",
+      "trigger_words": "错误扣船",
+      "core_rule": "错误扣船相关标准",
+      "excerpt": "错误扣船相关标准",
+      "topics": [
+        "07"
+      ],
+      "course": "Class7",
+      "source_id": "S047",
+      "page": 23,
+      "source_ids": [
+        "S047",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S047",
+          "page": 23,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C014",
+      "name": "The Moschanthy",
+      "citation": "用户未提供完整引注；不得补造",
+      "trigger_words": "担保金额",
+      "core_rule": "合理可争辩的最佳案情及担保金额",
+      "excerpt": "合理可争辩的最佳案情及担保金额",
+      "topics": [
+        "07"
+      ],
+      "course": "Class7",
+      "source_id": "S047",
+      "page": 24,
+      "source_ids": [
+        "S047",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S047",
+          "page": 24,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C015",
+      "name": "The Hua Tian Long",
+      "citation": "用户未提供完整引注；不得补造",
+      "trigger_words": "过高担保",
+      "core_rule": "海事担保金额的合理性",
+      "excerpt": "海事担保金额的合理性",
+      "topics": [
+        "07"
+      ],
+      "course": "Class7",
+      "source_id": "S047",
+      "page": 24,
+      "source_ids": [
+        "S047",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S047",
+          "page": 24,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C016",
+      "name": "The Kombos",
+      "citation": "[2014] HKCU 1698",
+      "trigger_words": "裁决后扣船",
+      "core_rule": "已取得未获偿裁决后仍可能依法通过扣船取得保障",
+      "excerpt": "已取得未获偿裁决后仍可能依法通过扣船取得保障",
+      "topics": [
+        "07",
+        "09"
+      ],
+      "course": "Class7",
+      "source_id": "S047",
+      "page": 25,
+      "source_ids": [
+        "S047",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S047",
+          "page": 25,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C017",
+      "name": "UniCredit v RusChemAlliance",
+      "citation": "[2024] UKSC 30",
+      "trigger_words": "外国仲裁地、禁诉令",
+      "core_rule": "英国法院可在特定条件下支持外国仲裁地的仲裁协议",
+      "excerpt": "英国法院可在特定条件下支持外国仲裁地的仲裁协议",
+      "topics": [
+        "03",
+        "08"
+      ],
+      "course": "Class8",
+      "source_id": "S055",
+      "page": null,
+      "source_ids": [
+        "S055",
+        "S056",
+        "S057",
+        "S105"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S055",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S056",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S057",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C018",
+      "name": "Linde v RusChemAlliance",
+      "citation": "[2023] HKCFI 2409",
+      "trigger_words": "外国诉讼、制裁",
+      "core_rule": "香港法院支持仲裁协议的禁诉救济",
+      "excerpt": "香港法院支持仲裁协议的禁诉救济",
+      "topics": [
+        "08"
+      ],
+      "course": "Class8",
+      "source_id": "S055",
+      "page": null,
+      "source_ids": [
+        "S055",
+        "S056",
+        "S057",
+        "S105",
+        "S046"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S055",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S056",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S056",
+          "page": 40,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S057",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S057",
+          "page": 37,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S046",
+          "page": 34,
+          "page_kind": "PDF 物理页"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C019",
+      "name": "London Steam-Ship Owners' Mutual Insurance Association v Trico Maritime",
+      "citation": "[2024] EWHC 884 (Comm)",
+      "trigger_words": "P&I Club、第三方保险请求",
+      "core_rule": "分析合同受益及相应仲裁义务",
+      "excerpt": "分析合同受益及相应仲裁义务",
+      "topics": [
+        "02",
+        "08"
+      ],
+      "course": "Class8",
+      "source_id": "S055",
+      "page": null,
+      "source_ids": [
+        "S055",
+        "S056",
+        "S057",
+        "S105",
+        "S046"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S055",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S056",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S056",
+          "page": 41,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S056",
+          "page": 44,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S057",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S057",
+          "page": 38,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S057",
+          "page": 41,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S046",
+          "page": 3,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S046",
+          "page": 35,
+          "page_kind": "PDF 物理页"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C020",
+      "name": "Kingdom of Spain v London Steam-Ship Owners' Mutual Insurance Association (The Prestige No 2)",
+      "citation": "[2026] UKSC 36",
+      "trigger_words": "第三方合同利益、仲裁义务",
+      "core_rule": "受益附负担原则",
+      "excerpt": "受益附负担原则",
+      "topics": [
+        "02",
+        "08"
+      ],
+      "course": "Class8",
+      "source_id": "S055",
+      "page": null,
+      "source_ids": [
+        "S055",
+        "S056",
+        "S057",
+        "S059",
+        "S105",
+        "S022",
+        "S042",
+        "S052"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S055",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S056",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S056",
+          "page": 44,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S056",
+          "page": 45,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S057",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S057",
+          "page": 41,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S057",
+          "page": 42,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S059",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S059",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S022",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S042",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S052",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C021",
+      "name": "C v D",
+      "citation": "[2023] HKCFA 16",
+      "trigger_words": "未履行仲裁前协商",
+      "core_rule": "区分管辖权与可受理性",
+      "excerpt": "区分管辖权与可受理性",
+      "topics": [
+        "02",
+        "09",
+        "10"
+      ],
+      "course": "Class9",
+      "source_id": "S060",
+      "page": null,
+      "source_ids": [
+        "S060",
+        "S061",
+        "S062",
+        "S063",
+        "S105",
+        "S068",
+        "S070",
+        "S071",
+        "S072",
+        "S074"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S060",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S061",
+          "page": 10,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S062",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S062",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S063",
+          "page": 11,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S068",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S070",
+          "page": 4,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S071",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S072",
+          "page": 1,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S072",
+          "page": 7,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S072",
+          "page": 9,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S074",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C022",
+      "name": "CI v IU",
+      "citation": "[2025] HKCFI 4397",
+      "trigger_words": "香港仲裁、英国实体法、法律问题上诉",
+      "core_rule": "分析Schedule 2、外国法问题及上诉许可门槛",
+      "excerpt": "分析Schedule 2、外国法问题及上诉许可门槛",
+      "topics": [
+        "03",
+        "09"
+      ],
+      "course": "Class9",
+      "source_id": "S060",
+      "page": null,
+      "source_ids": [
+        "S060",
+        "S061",
+        "S062",
+        "S063",
+        "S105",
+        "S024"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S060",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S061",
+          "page": 12,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S062",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S062",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S062",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S063",
+          "page": 1,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S063",
+          "page": 13,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S063",
+          "page": 14,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S063",
+          "page": 15,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S063",
+          "page": 16,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S063",
+          "page": 17,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S063",
+          "page": 18,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S063",
+          "page": 19,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S063",
+          "page": 20,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S024",
+          "page": 10,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S024",
+          "page": 16,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S024",
+          "page": 19,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C023",
+      "name": "Sharp Corp v Viterra BV",
+      "citation": "[2024] UKSC 14",
+      "trigger_words": "法律问题上诉",
+      "core_rule": "不得借法律问题上诉重新认定事实或扩大原争议",
+      "excerpt": "不得借法律问题上诉重新认定事实或扩大原争议",
+      "topics": [
+        "09"
+      ],
+      "course": "Class9",
+      "source_id": "S060",
+      "page": null,
+      "source_ids": [
+        "S060",
+        "S062",
+        "S105",
+        "S019",
+        "S021",
+        "S024",
+        "S026",
+        "S056",
+        "S057",
+        "S081"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S060",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S062",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S062",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S105",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S019",
+          "page": 6,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S019",
+          "page": 14,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S021",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S021",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S021",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S024",
+          "page": 10,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S024",
+          "page": 19,
+          "page_kind": "PPTX 幻灯片（已核对 presentation.xml 页序）"
+        },
+        {
+          "source_id": "S026",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S026",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S026",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S056",
+          "page": 45,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S057",
+          "page": 42,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S081",
+          "page": 8,
+          "page_kind": "PDF 物理页"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    },
+    {
+      "id": "C024",
+      "name": "Churchill v Merthyr Tydfil",
+      "citation": "[2023] EWCA Civ 1416",
+      "trigger_words": "法院推动ADR",
+      "core_rule": "法院可在比例性及司法救济权保障的条件下推动ADR",
+      "excerpt": "法院可在比例性及司法救济权保障的条件下推动ADR",
+      "topics": [
+        "10"
+      ],
+      "course": "Class10",
+      "source_id": "S068",
+      "page": null,
+      "source_ids": [
+        "S068",
+        "S070",
+        "S073",
+        "S074"
+      ],
+      "occurrences": [
+        {
+          "source_id": "S068",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S070",
+          "page": 3,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S070",
+          "page": 44,
+          "page_kind": "PDF 物理页"
+        },
+        {
+          "source_id": "S073",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        },
+        {
+          "source_id": "S074",
+          "page": null,
+          "page_kind": "DOCX 段落分块（非可靠页码）"
+        }
+      ],
+      "verified": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+      "official_judgment_verified": false,
+      "locator_status": "原文关键词匹配"
+    }
+  ],
+  "legislation": [
+    {
+      "id": "L001",
+      "name": "New York Convention",
+      "reference": "Art. II",
+      "question": "仲裁协议及中止诉讼",
+      "excerpt": "仲裁协议及中止诉讼",
+      "topics": [
+        "01",
+        "02",
+        "08"
+      ],
+      "source_id": "S010",
+      "source_ids": [
+        "S010",
+        "S046",
+        "S056",
+        "S057",
+        "S102"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/conventions/foreign_arbitral_awards",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article II Art. II section II s. II Rule II"
+    },
+    {
+      "id": "L002",
+      "name": "New York Convention",
+      "reference": "Arts. III–IV",
+      "question": "裁决认可执行及申请文件",
+      "excerpt": "裁决认可执行及申请文件",
+      "topics": [
+        "09"
+      ],
+      "source_id": "S061",
+      "source_ids": [
+        "S061"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/conventions/foreign_arbitral_awards",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article III Art. III section III s. III Rule III Article IV Art. IV section IV s. IV Rule IV"
+    },
+    {
+      "id": "L003",
+      "name": "New York Convention",
+      "reference": "Arts. V–VI",
+      "question": "拒绝执行及暂缓执行",
+      "excerpt": "拒绝执行及暂缓执行",
+      "topics": [
+        "09"
+      ],
+      "source_id": "S061",
+      "source_ids": [
+        "S061"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/conventions/foreign_arbitral_awards",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article V Art. V section V s. V Rule V Article VI Art. VI section VI s. VI Rule VI"
+    },
+    {
+      "id": "L004",
+      "name": "Model Law",
+      "reference": "Art. 3",
+      "question": "书面通信送达",
+      "excerpt": "书面通信送达",
+      "topics": [
+        "06"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/modellaw/commercial_arbitration",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 3 Art. 3 section 3 s. 3 Rule 3"
+    },
+    {
+      "id": "L005",
+      "name": "Model Law",
+      "reference": "Arts. 7–9",
+      "question": "仲裁协议、中止诉讼、法院临时措施",
+      "excerpt": "仲裁协议、中止诉讼、法院临时措施",
+      "topics": [
+        "02",
+        "08"
+      ],
+      "source_id": "S010",
+      "source_ids": [
+        "S010",
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/modellaw/commercial_arbitration",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 7 Art. 7 section 7 s. 7 Rule 7 Article 8 Art. 8 section 8 s. 8 Rule 8 Article 9 Art. 9 section 9 s. 9 Rule 9"
+    },
+    {
+      "id": "L006",
+      "name": "Model Law",
+      "reference": "Arts. 10–14",
+      "question": "仲裁庭组成、任命及挑战",
+      "excerpt": "仲裁庭组成、任命及挑战",
+      "topics": [
+        "05"
+      ],
+      "source_id": "S030",
+      "source_ids": [
+        "S030"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/modellaw/commercial_arbitration",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 10 Art. 10 section 10 s. 10 Rule 10 Article 11 Art. 11 section 11 s. 11 Rule 11 Article 12 Art. 12 section 12 s. 12 Rule 12 Article 13 Art. 13 section 13 s. 13 Rule 13 Article 14 Art. 14 section 14 s. 14 Rule 14"
+    },
+    {
+      "id": "L007",
+      "name": "Model Law",
+      "reference": "Art. 16",
+      "question": "管辖权自裁、独立性",
+      "excerpt": "管辖权自裁、独立性",
+      "topics": [
+        "02"
+      ],
+      "source_id": "S010",
+      "source_ids": [
+        "S010"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/modellaw/commercial_arbitration",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 16 Art. 16 section 16 s. 16 Rule 16"
+    },
+    {
+      "id": "L008",
+      "name": "Model Law",
+      "reference": "Arts. 17–17J",
+      "question": "临时措施及初步命令",
+      "excerpt": "临时措施及初步命令",
+      "topics": [
+        "08"
+      ],
+      "source_id": "S046",
+      "source_ids": [
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/modellaw/commercial_arbitration",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 17 Art. 17 section 17 s. 17 Rule 17 Article 17A Art. 17A section 17A s. 17A Rule 17A Article 17B Art. 17B section 17B s. 17B Rule 17B Article 17C Art. 17C section 17C s. 17C Rule 17C Article 17D Art. 17D section 17D s. 17D Rule 17D Article 17E Art. 17E section 17E s. 17E Rule 17E Article 17F Art. 17F section 17F s. 17F Rule 17F Article 17G Art. 17G section 17G s. 17G Rule 17G Article 17H Art. 17H section 17H s. 17H Rule 17H Article 17I Art. 17I section 17I s. 17I Rule 17I Article 17J Art. 17J section 17J s. 17J Rule 17J"
+    },
+    {
+      "id": "L009",
+      "name": "Model Law",
+      "reference": "Arts. 18–19",
+      "question": "程序平等及程序规则",
+      "excerpt": "程序平等及程序规则",
+      "topics": [
+        "01",
+        "04"
+      ],
+      "source_id": "S102",
+      "source_ids": [
+        "S102",
+        "S103"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/modellaw/commercial_arbitration",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 18 Art. 18 section 18 s. 18 Rule 18 Article 19 Art. 19 section 19 s. 19 Rule 19"
+    },
+    {
+      "id": "L010",
+      "name": "Model Law",
+      "reference": "Arts. 21、25",
+      "question": "仲裁启动及当事人缺席",
+      "excerpt": "仲裁启动及当事人缺席",
+      "topics": [
+        "06"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/modellaw/commercial_arbitration",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 21 Art. 21 section 21 s. 21 Rule 21 Article 25 Art. 25 section 25 s. 25 Rule 25"
+    },
+    {
+      "id": "L011",
+      "name": "Model Law",
+      "reference": "Arts. 34–36",
+      "question": "撤销、认可执行",
+      "excerpt": "撤销、认可执行",
+      "topics": [
+        "09"
+      ],
+      "source_id": "S061",
+      "source_ids": [
+        "S061"
+      ],
+      "page": null,
+      "official_url": "https://uncitral.un.org/en/texts/arbitration/modellaw/commercial_arbitration",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 34 Art. 34 section 34 s. 34 Rule 34 Article 35 Art. 35 section 35 s. 35 Rule 35 Article 36 Art. 36 section 36 s. 36 Rule 36"
+    },
+    {
+      "id": "L012",
+      "name": "Hong Kong Arbitration Ordinance Cap.609",
+      "reference": "s.10",
+      "question": "书面通信接收",
+      "excerpt": "书面通信接收",
+      "topics": [
+        "06"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 10 Art. 10 section 10 s. 10 Rule 10"
+    },
+    {
+      "id": "L013",
+      "name": "Cap.609",
+      "reference": "s.14",
+      "question": "时效",
+      "excerpt": "时效",
+      "topics": [
+        "06"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 14 Art. 14 section 14 s. 14 Rule 14"
+    },
+    {
+      "id": "L014",
+      "name": "Cap.609",
+      "reference": "s.19",
+      "question": "仲裁协议定义与形式",
+      "excerpt": "仲裁协议定义与形式",
+      "topics": [
+        "02"
+      ],
+      "source_id": "S010",
+      "source_ids": [
+        "S010"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 19 Art. 19 section 19 s. 19 Rule 19"
+    },
+    {
+      "id": "L015",
+      "name": "Cap.609",
+      "reference": "s.20",
+      "question": "法院中止诉讼及保留扣船担保",
+      "excerpt": "法院中止诉讼及保留扣船担保",
+      "topics": [
+        "02",
+        "07",
+        "08"
+      ],
+      "source_id": "S010",
+      "source_ids": [
+        "S010",
+        "S046",
+        "S047",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 20 Art. 20 section 20 s. 20 Rule 20"
+    },
+    {
+      "id": "L016",
+      "name": "Cap.609",
+      "reference": "s.21",
+      "question": "法院临时措施",
+      "excerpt": "法院临时措施",
+      "topics": [
+        "08"
+      ],
+      "source_id": "S046",
+      "source_ids": [
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 21 Art. 21 section 21 s. 21 Rule 21"
+    },
+    {
+      "id": "L017",
+      "name": "Cap.609",
+      "reference": "ss.22A–22B",
+      "question": "紧急仲裁救济",
+      "excerpt": "紧急仲裁救济",
+      "topics": [
+        "06",
+        "08"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040",
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 22A Art. 22A section 22A s. 22A Rule 22A Article 22B Art. 22B section 22B s. 22B Rule 22B"
+    },
+    {
+      "id": "L018",
+      "name": "Cap.609",
+      "reference": "ss.23–24",
+      "question": "仲裁员人数及任命",
+      "excerpt": "仲裁员人数及任命",
+      "topics": [
+        "05"
+      ],
+      "source_id": "S030",
+      "source_ids": [
+        "S030"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 23 Art. 23 section 23 s. 23 Rule 23 Article 24 Art. 24 section 24 s. 24 Rule 24"
+    },
+    {
+      "id": "L019",
+      "name": "Cap.609",
+      "reference": "ss.25–27",
+      "question": "仲裁员挑战及不能履职",
+      "excerpt": "仲裁员挑战及不能履职",
+      "topics": [
+        "05"
+      ],
+      "source_id": "S030",
+      "source_ids": [
+        "S030"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 25 Art. 25 section 25 s. 25 Rule 25 Article 26 Art. 26 section 26 s. 26 Rule 26 Article 27 Art. 27 section 27 s. 27 Rule 27"
+    },
+    {
+      "id": "L020",
+      "name": "Cap.609",
+      "reference": "ss.35–45",
+      "question": "临时措施及初步命令",
+      "excerpt": "临时措施及初步命令",
+      "topics": [
+        "08"
+      ],
+      "source_id": "S046",
+      "source_ids": [
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 35 Art. 35 section 35 s. 35 Rule 35 Article 36 Art. 36 section 36 s. 36 Rule 36 Article 37 Art. 37 section 37 s. 37 Rule 37 Article 38 Art. 38 section 38 s. 38 Rule 38 Article 39 Art. 39 section 39 s. 39 Rule 39 Article 40 Art. 40 section 40 s. 40 Rule 40 Article 41 Art. 41 section 41 s. 41 Rule 41 Article 42 Art. 42 section 42 s. 42 Rule 42 Article 43 Art. 43 section 43 s. 43 Rule 43 Article 44 Art. 44 section 44 s. 44 Rule 44 Article 45 Art. 45 section 45 s. 45 Rule 45"
+    },
+    {
+      "id": "L021",
+      "name": "Cap.609",
+      "reference": "ss.46–47",
+      "question": "公平程序与程序规则",
+      "excerpt": "公平程序与程序规则",
+      "topics": [
+        "04"
+      ],
+      "source_id": "S103",
+      "source_ids": [
+        "S103"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 46 Art. 46 section 46 s. 46 Rule 46 Article 47 Art. 47 section 47 s. 47 Rule 47"
+    },
+    {
+      "id": "L022",
+      "name": "Cap.609",
+      "reference": "s.49",
+      "question": "仲裁启动",
+      "excerpt": "仲裁启动",
+      "topics": [
+        "06"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 49 Art. 49 section 49 s. 49 Rule 49"
+    },
+    {
+      "id": "L023",
+      "name": "Cap.609",
+      "reference": "s.53",
+      "question": "当事人缺席",
+      "excerpt": "当事人缺席",
+      "topics": [
+        "06"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 53 Art. 53 section 53 s. 53 Rule 53"
+    },
+    {
+      "id": "L024",
+      "name": "Cap.609",
+      "reference": "s.56",
+      "question": "费用担保",
+      "excerpt": "费用担保",
+      "topics": [
+        "08"
+      ],
+      "source_id": "S046",
+      "source_ids": [
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 56 Art. 56 section 56 s. 56 Rule 56"
+    },
+    {
+      "id": "L025",
+      "name": "Cap.609",
+      "reference": "s.61",
+      "question": "仲裁庭命令的执行",
+      "excerpt": "仲裁庭命令的执行",
+      "topics": [
+        "08"
+      ],
+      "source_id": "S046",
+      "source_ids": [
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 61 Art. 61 section 61 s. 61 Rule 61"
+    },
+    {
+      "id": "L026",
+      "name": "Cap.609",
+      "reference": "s.81",
+      "question": "撤销裁决",
+      "excerpt": "撤销裁决",
+      "topics": [
+        "09"
+      ],
+      "source_id": "S061",
+      "source_ids": [
+        "S061"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 81 Art. 81 section 81 s. 81 Rule 81"
+    },
+    {
+      "id": "L027",
+      "name": "Cap.609",
+      "reference": "Part 10，ss.84–98D",
+      "question": "裁决执行制度",
+      "excerpt": "裁决执行制度",
+      "topics": [
+        "09"
+      ],
+      "source_id": "S061",
+      "source_ids": [
+        "S061"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 10 Art. 10 section 10 s. 10 Rule 10 Article 84 Art. 84 section 84 s. 84 Rule 84 Article 85 Art. 85 section 85 s. 85 Rule 85 Article 86 Art. 86 section 86 s. 86 Rule 86 Article 87 Art. 87 section 87 s. 87 Rule 87 Article 88 Art. 88 section 88 s. 88 Rule 88 Article 89 Art. 89 section 89 s. 89 Rule 89 Article 90 Art. 90 section 90 s. 90 Rule 90 Article 91 Art. 91 section 91 s. 91 Rule 91 Article 92 Art. 92 section 92 s. 92 Rule 92 Article 93 Art. 93 section 93 s. 93 Rule 93 Article 94 Art. 94 section 94 s. 94 Rule 94 Article 95 Art. 95 section 95 s. 95 Rule 95 Article 96 Art. 96 section 96 s. 96 Rule 96 Article 97 Art. 97 section 97 s. 97 Rule 97 Article 98 Art. 98 section 98 s. 98 Rule 98 Article 98D Art. 98D section 98D s. 98D Rule 98D"
+    },
+    {
+      "id": "L028",
+      "name": "Cap.609",
+      "reference": "Schedule 2",
+      "question": "选择适用的额外司法审查",
+      "excerpt": "选择适用的额外司法审查",
+      "topics": [
+        "09"
+      ],
+      "source_id": "S061",
+      "source_ids": [
+        "S061"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap609",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 2 Art. 2 section 2 s. 2 Rule 2"
+    },
+    {
+      "id": "L029",
+      "name": "High Court Ordinance Cap.4",
+      "reference": "ss.12A–12B",
+      "question": "海事管辖及扣船资格",
+      "excerpt": "海事管辖及扣船资格",
+      "topics": [
+        "07"
+      ],
+      "source_id": "S047",
+      "source_ids": [
+        "S047"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap4",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 12A Art. 12A section 12A s. 12A Rule 12A Article 12B Art. 12B section 12B s. 12B Rule 12B"
+    },
+    {
+      "id": "L030",
+      "name": "Rules of High Court Cap.4A",
+      "reference": "Order 75",
+      "question": "扣船程序",
+      "excerpt": "扣船程序",
+      "topics": [
+        "07"
+      ],
+      "source_id": "S047",
+      "source_ids": [
+        "S047"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap4A",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 75 Art. 75 section 75 s. 75 Rule 75"
+    },
+    {
+      "id": "L031",
+      "name": "Bills of Lading and Analogous Shipping Documents Ordinance Cap.440",
+      "reference": "相关条文",
+      "question": "提单权利义务转移",
+      "excerpt": "提单权利义务转移",
+      "topics": [
+        "02"
+      ],
+      "source_id": "S010",
+      "source_ids": [
+        "S010"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap440",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": ""
+    },
+    {
+      "id": "L032",
+      "name": "Carriage of Goods by Sea Ordinance Cap.462",
+      "reference": "Hague-Visby Rules",
+      "question": "海上货物运输责任",
+      "excerpt": "海上货物运输责任",
+      "topics": [
+        "02",
+        "06"
+      ],
+      "source_id": "S010",
+      "source_ids": [
+        "S010",
+        "S040"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap462",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": ""
+    },
+    {
+      "id": "L033",
+      "name": "Limitation Ordinance Cap.347",
+      "reference": "相关条文",
+      "question": "香港法定时效",
+      "excerpt": "香港法定时效",
+      "topics": [
+        "06"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap347",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": ""
+    },
+    {
+      "id": "L034",
+      "name": "Hague-Visby Rules",
+      "reference": "Art. I(c)",
+      "question": "甲板货例外",
+      "excerpt": "甲板货例外",
+      "topics": [
+        "06",
+        "07"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040",
+        "S047"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article I Art. I section I s. I Rule I"
+    },
+    {
+      "id": "L035",
+      "name": "Hague-Visby Rules",
+      "reference": "Art. III r.6",
+      "question": "一年时效",
+      "excerpt": "一年时效",
+      "topics": [
+        "06",
+        "07"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040",
+        "S047"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 6 Art. 6 section 6 s. 6 Rule 6 Article III Art. III section III s. III Rule III"
+    },
+    {
+      "id": "L036",
+      "name": "Hague-Visby Rules",
+      "reference": "Art. III rr.6bis、8",
+      "question": "追偿及责任减免相关问题",
+      "excerpt": "追偿及责任减免相关问题",
+      "topics": [
+        "06"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 6b Art. 6b section 6b s. 6b Rule 6b Article 8 Art. 8 section 8 s. 8 Rule 8 Article III Art. III section III s. III Rule III"
+    },
+    {
+      "id": "L037",
+      "name": "Hague-Visby Rules",
+      "reference": "Art. X",
+      "question": "适用范围",
+      "excerpt": "适用范围",
+      "topics": [
+        "02",
+        "06"
+      ],
+      "source_id": "S010",
+      "source_ids": [
+        "S010",
+        "S040"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article X Art. X section X s. X Rule X"
+    },
+    {
+      "id": "L038",
+      "name": "UK Arbitration Act 1996 as amended",
+      "reference": "s.6A",
+      "question": "仲裁协议准据法",
+      "excerpt": "仲裁协议准据法",
+      "topics": [
+        "03"
+      ],
+      "source_id": "S014",
+      "source_ids": [
+        "S014"
+      ],
+      "page": null,
+      "official_url": "https://www.legislation.gov.uk/ukpga/1996/23",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 6A Art. 6A section 6A s. 6A Rule 6A"
+    },
+    {
+      "id": "L039",
+      "name": "UK Arbitration Act",
+      "reference": "s.9",
+      "question": "中止法院诉讼",
+      "excerpt": "中止法院诉讼",
+      "topics": [
+        "02",
+        "08"
+      ],
+      "source_id": "S010",
+      "source_ids": [
+        "S010",
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://www.legislation.gov.uk/ukpga/1996/23",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 9 Art. 9 section 9 s. 9 Rule 9"
+    },
+    {
+      "id": "L040",
+      "name": "UK Arbitration Act",
+      "reference": "s.23A",
+      "question": "披露义务",
+      "excerpt": "披露义务",
+      "topics": [
+        "05"
+      ],
+      "source_id": "S030",
+      "source_ids": [
+        "S030"
+      ],
+      "page": null,
+      "official_url": "https://www.legislation.gov.uk/ukpga/1996/23",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 23A Art. 23A section 23A s. 23A Rule 23A"
+    },
+    {
+      "id": "L041",
+      "name": "UK Arbitration Act",
+      "reference": "ss.24、29",
+      "question": "仲裁员撤换及豁免",
+      "excerpt": "仲裁员撤换及豁免",
+      "topics": [
+        "05"
+      ],
+      "source_id": "S030",
+      "source_ids": [
+        "S030"
+      ],
+      "page": null,
+      "official_url": "https://www.legislation.gov.uk/ukpga/1996/23",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 24 Art. 24 section 24 s. 24 Rule 24 Article 29 Art. 29 section 29 s. 29 Rule 29"
+    },
+    {
+      "id": "L042",
+      "name": "UK Arbitration Act",
+      "reference": "ss.38–39",
+      "question": "仲裁庭权力及临时性裁决",
+      "excerpt": "仲裁庭权力及临时性裁决",
+      "topics": [
+        "08"
+      ],
+      "source_id": "S046",
+      "source_ids": [
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://www.legislation.gov.uk/ukpga/1996/23",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 38 Art. 38 section 38 s. 38 Rule 38 Article 39 Art. 39 section 39 s. 39 Rule 39"
+    },
+    {
+      "id": "L043",
+      "name": "UK Arbitration Act",
+      "reference": "ss.41A、44",
+      "question": "紧急仲裁及法院支持",
+      "excerpt": "紧急仲裁及法院支持",
+      "topics": [
+        "06",
+        "08"
+      ],
+      "source_id": "S040",
+      "source_ids": [
+        "S040",
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": "https://www.legislation.gov.uk/ukpga/1996/23",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 41A Art. 41A section 41A s. 41A Rule 41A Article 44 Art. 44 section 44 s. 44 Rule 44"
+    },
+    {
+      "id": "L044",
+      "name": "UK Arbitration Act",
+      "reference": "ss.67–69",
+      "question": "裁决挑战及法律问题上诉",
+      "excerpt": "裁决挑战及法律问题上诉",
+      "topics": [
+        "09"
+      ],
+      "source_id": "S061",
+      "source_ids": [
+        "S061"
+      ],
+      "page": null,
+      "official_url": "https://www.legislation.gov.uk/ukpga/1996/23",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 67 Art. 67 section 67 s. 67 Rule 67 Article 68 Art. 68 section 68 s. 68 Rule 68 Article 69 Art. 69 section 69 s. 69 Rule 69"
+    },
+    {
+      "id": "L045",
+      "name": "UK Carriage of Goods by Sea Act 1992",
+      "reference": "相关条文",
+      "question": "提单权利义务",
+      "excerpt": "提单权利义务",
+      "topics": [
+        "02"
+      ],
+      "source_id": "S010",
+      "source_ids": [
+        "S010"
+      ],
+      "page": null,
+      "official_url": "https://www.legislation.gov.uk/ukpga/1992/50",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": ""
+    },
+    {
+      "id": "L046",
+      "name": "中国仲裁法",
+      "reference": "Arts.81–82",
+      "question": "仲裁地与特殊临时仲裁",
+      "excerpt": "仲裁地与特殊临时仲裁",
+      "topics": [
+        "03",
+        "04"
+      ],
+      "source_id": "S014",
+      "source_ids": [
+        "S014",
+        "S103"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 81 Art. 81 section 81 s. 81 Rule 81 Article 82 Art. 82 section 82 s. 82 Rule 82"
+    },
+    {
+      "id": "L047",
+      "name": "2019年内地—香港保全安排",
+      "reference": "相关条文",
+      "question": "跨境仲裁保全",
+      "excerpt": "跨境仲裁保全",
+      "topics": [
+        "08"
+      ],
+      "source_id": "S046",
+      "source_ids": [
+        "S046",
+        "S056",
+        "S057"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": ""
+    },
+    {
+      "id": "L048",
+      "name": "1999年内地—香港裁决互执安排",
+      "reference": "相关条文",
+      "question": "裁决执行",
+      "excerpt": "裁决执行",
+      "topics": [
+        "09"
+      ],
+      "source_id": "S061",
+      "source_ids": [
+        "S061"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": ""
+    },
+    {
+      "id": "L049",
+      "name": "2020年补充安排",
+      "reference": "相关条文",
+      "question": "裁决互执及两地执行",
+      "excerpt": "裁决互执及两地执行",
+      "topics": [
+        "09"
+      ],
+      "source_id": "S061",
+      "source_ids": [
+        "S061"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": ""
+    },
+    {
+      "id": "L050",
+      "name": "Mediation Ordinance Cap.620",
+      "reference": "ss.3、4、8",
+      "question": "调解目的、定义及保密",
+      "excerpt": "调解目的、定义及保密",
+      "topics": [
+        "10"
+      ],
+      "source_id": "S070",
+      "source_ids": [
+        "S070"
+      ],
+      "page": null,
+      "official_url": "https://www.elegislation.gov.hk/hk/cap620",
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 3 Art. 3 section 3 s. 3 Rule 3 Article 4 Art. 4 section 4 s. 4 Rule 4 Article 8 Art. 8 section 8 s. 8 Rule 8"
+    },
+    {
+      "id": "L051",
+      "name": "HKMAG Terms 2021",
+      "reference": "para.26",
+      "question": "Schedule 2 opt-in",
+      "excerpt": "Schedule 2 opt-in",
+      "topics": [
+        "09"
+      ],
+      "source_id": "S061",
+      "source_ids": [
+        "S061"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 26 Art. 26 section 26 s. 26 Rule 26"
+    },
+    {
+      "id": "L052",
+      "name": "HKMAG Small Claims Procedure 2021",
+      "reference": "Rule 1(a)",
+      "question": "小额索赔适用条件",
+      "excerpt": "小额索赔适用条件",
+      "topics": [
+        "04"
+      ],
+      "source_id": "S103",
+      "source_ids": [
+        "S103"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": "Article 1 Art. 1 section 1 s. 1 Rule 1"
+    },
+    {
+      "id": "L053",
+      "name": "BIMCO Mediation/ADR Clause 2021",
+      "reference": "相关条款",
+      "question": "海事调解安排",
+      "excerpt": "海事调解安排",
+      "topics": [
+        "10",
+        "11"
+      ],
+      "source_id": "S070",
+      "source_ids": [
+        "S070",
+        "S077"
+      ],
+      "page": null,
+      "official_url": null,
+      "verified": "用户提供法条映射；官方法律原文待核验；不是最新版本独立核验",
+      "official_original_verified": false,
+      "search_terms": ""
+    }
+  ],
+  "issue_spotting": [
+    {
+      "trigger": "Bill of Lading、提单受让人",
+      "issue": "仲裁条款是否被有效纳入",
+      "knowledge_ids": [
+        "T02.04",
+        "T02.05"
+      ]
+    },
+    {
+      "trigger": "Recap、Rider、冲突条款",
+      "issue": "合同整体解释及仲裁地",
+      "knowledge_ids": [
+        "T02.07",
+        "T03"
+      ]
+    },
+    {
+      "trigger": "English Law、Hong Kong Arbitration",
+      "issue": "区分不同准据法及程序规则",
+      "knowledge_ids": [
+        "T03.01",
+        "T03.02"
+      ]
+    },
+    {
+      "trigger": "Repeat Appointment、Disclosure",
+      "issue": "仲裁员披露与表面偏颇",
+      "knowledge_ids": [
+        "T05.04",
+        "T05.05",
+        "T05.06"
+      ]
+    },
+    {
+      "trigger": "Misdelivery、One Year",
+      "issue": "海牙—维斯比规则一年期限",
+      "knowledge_ids": [
+        "T06.02",
+        "T06.03"
+      ]
+    },
+    {
+      "trigger": "Arrest but no Arbitration",
+      "issue": "扣船是否中断实体请求时效",
+      "knowledge_ids": [
+        "T06.04",
+        "T07.08"
+      ]
+    },
+    {
+      "trigger": "Time Charterer、Bunker Debt",
+      "issue": "有关责任人及扣船资格",
+      "knowledge_ids": [
+        "T07.03",
+        "T07.04"
+      ]
+    },
+    {
+      "trigger": "Sister Ship、Associated Company",
+      "issue": "姊妹船与关联船区别",
+      "knowledge_ids": [
+        "T07.04"
+      ]
+    },
+    {
+      "trigger": "LOU、P&I Club",
+      "issue": "海事请求担保及释放船舶",
+      "knowledge_ids": [
+        "T07.07"
+      ]
+    },
+    {
+      "trigger": "Assets in Mainland China",
+      "issue": "内地—香港仲裁保全安排",
+      "knowledge_ids": [
+        "T08.07"
+      ]
+    },
+    {
+      "trigger": "Foreign Court Proceedings",
+      "issue": "中止诉讼或禁诉令",
+      "knowledge_ids": [
+        "T02.08",
+        "T08.05"
+      ]
+    },
+    {
+      "trigger": "Defaulting Respondent",
+      "issue": "送达、缺席及公平程序",
+      "knowledge_ids": [
+        "T06.05",
+        "T06.06"
+      ]
+    },
+    {
+      "trigger": "No Prior Negotiation",
+      "issue": "管辖权与可受理性",
+      "knowledge_ids": [
+        "T09.10"
+      ]
+    },
+    {
+      "trigger": "Hong Kong Award in Mainland",
+      "issue": "内地—香港裁决互执",
+      "knowledge_ids": [
+        "T09.09"
+      ]
+    },
+    {
+      "trigger": "Error of English Law",
+      "issue": "法律问题上诉及Schedule 2",
+      "knowledge_ids": [
+        "T09.06",
+        "T09.07"
+      ]
+    },
+    {
+      "trigger": "Small Claim",
+      "issue": "小额程序及成本相称性",
+      "knowledge_ids": [
+        "T04.04",
+        "T04.08"
+      ]
+    },
+    {
+      "trigger": "Multiple Contracts",
+      "issue": "多合同仲裁及合并程序",
+      "knowledge_ids": [
+        "T04.05"
+      ]
+    },
+    {
+      "trigger": "Draft Arbitration Clause",
+      "issue": "法律及仲裁制度选择",
+      "knowledge_ids": [
+        "T11.03"
+      ]
+    },
+    {
+      "trigger": "Refusal to Mediate",
+      "issue": "调解条款、司法支持及费用",
+      "knowledge_ids": [
+        "T10.06",
+        "T10.10"
+      ]
+    },
+    {
+      "trigger": "Expert Determination",
+      "issue": "多层次争议解决",
+      "knowledge_ids": [
+        "T11.06"
+      ]
+    }
+  ],
+  "distinctions": [
+    {
+      "terms": "Seat vs Venue",
+      "explanation": "法律上的仲裁地与实际开庭地点。"
+    },
+    {
+      "terms": "Governing Law vs Lex Arbitri",
+      "explanation": "合同实体法与仲裁程序法。"
+    },
+    {
+      "terms": "Law of Arbitration Agreement vs Arbitration Rules",
+      "explanation": "决定仲裁协议法律效力的准据法与约定程序规则。"
+    },
+    {
+      "terms": "Model Law vs Arbitration Rules",
+      "explanation": "国内立法示范文本与可约定的程序规则。"
+    },
+    {
+      "terms": "Appointing Authority vs Administering Institution",
+      "explanation": "任命仲裁员与管理仲裁程序。"
+    },
+    {
+      "terms": "Ad Hoc vs Institutional Arbitration",
+      "explanation": "临时仲裁与机构管理仲裁。"
+    },
+    {
+      "terms": "Jurisdiction vs Admissibility",
+      "explanation": "仲裁庭有没有权审理与请求是否适宜被审理。"
+    },
+    {
+      "terms": "Independence vs Impartiality",
+      "explanation": "独立性与公正性。"
+    },
+    {
+      "terms": "Disclosure vs Apparent Bias",
+      "explanation": "披露义务与表面偏颇。"
+    },
+    {
+      "terms": "Limitation Period vs Contractual Time Bar",
+      "explanation": "法定时效与合同期限。"
+    },
+    {
+      "terms": "Action in Rem vs Action in Personam",
+      "explanation": "对物诉讼与对人诉讼。"
+    },
+    {
+      "terms": "Sister Ship vs Associated Ship",
+      "explanation": "同一相关所有权下的姊妹船与特定法域允许的关联船。"
+    },
+    {
+      "terms": "Security for Claim vs Security for Costs",
+      "explanation": "实体请求担保与费用担保。"
+    },
+    {
+      "terms": "Ship Arrest vs Freezing Injunction",
+      "explanation": "海事特别扣押救济与一般财产冻结。"
+    },
+    {
+      "terms": "Interim Measure vs Preliminary Order",
+      "explanation": "临时措施与防止措施落空的初步命令。"
+    },
+    {
+      "terms": "Setting Aside vs Refusal of Enforcement",
+      "explanation": "撤销裁决与拒绝认可执行。"
+    },
+    {
+      "terms": "Primary Jurisdiction vs Secondary Jurisdiction",
+      "explanation": "主要监督管辖与执行等次级管辖。"
+    },
+    {
+      "terms": "Interim Measures Arrangement vs Enforcement Arrangement",
+      "explanation": "裁决前保全与裁决认可执行。"
+    },
+    {
+      "terms": "Mediation vs Arbitration",
+      "explanation": "协助双方和解与作出有约束力的裁决。"
+    }
+  ],
+  "mapping_requests": [
+    [
+      "01",
+      "LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md"
+    ],
+    [
+      "01",
+      "LEC01/Course information.docx.md"
+    ],
+    [
+      "01",
+      "LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md"
+    ],
+    [
+      "01",
+      "LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md"
+    ],
+    [
+      "01",
+      "LEC02/Reading1-中英互译.docx.md"
+    ],
+    [
+      "02",
+      "LEC02/CLASS 2 Reading List.docx.md"
+    ],
+    [
+      "02",
+      "LEC02/Case分析-OCBC_KaiSen.docx.md"
+    ],
+    [
+      "02",
+      "LEC02/6328_Group 2_final version.pptx.md"
+    ],
+    [
+      "02",
+      "LEC02/Pre-BIMCO Dispute Resolution 2.0.pptx.md"
+    ],
+    [
+      "02",
+      "LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md"
+    ],
+    [
+      "02",
+      "LEC11/Case study-note.docx.md"
+    ],
+    [
+      "02",
+      "LEC11/Court of Appeal case how to read inconsistent incorporated contract clauses.pdf.md"
+    ],
+    [
+      "03",
+      "LEC03/CLASS 3 Reading List.docx.md"
+    ],
+    [
+      "03",
+      "LEC03/Class 3 - SMA-Arbitrator-Vol-56-Number-1-July-2026.pdf.md"
+    ],
+    [
+      "03",
+      "LEC03/Class 3 Presentations.docx.md"
+    ],
+    [
+      "03",
+      "LEC03/Class3_3Files_Bilingual_Notes.docx.md"
+    ],
+    [
+      "03",
+      "LEC03/Group 4-China Arbitration Law Reform.pdf.md"
+    ],
+    [
+      "03",
+      "LEC03/LLAW6328_Class3_Required_Readings_Bilingual_Notes.docx.md"
+    ],
+    [
+      "03",
+      "LEC03/LLAW6328_Class3_Slides_中英互译PPT.docx.md"
+    ],
+    [
+      "03",
+      "LEC03/maritime arbitration in China (1).pdf.md"
+    ],
+    [
+      "03",
+      "LEC03/同传转写导出/上半节课.docx.md"
+    ],
+    [
+      "03",
+      "LEC03/同传转写导出/下半节课.docx.md"
+    ],
+    [
+      "03",
+      "LEC04/0.课堂笔记.docx.md"
+    ],
+    [
+      "03",
+      "LEC04/同传转写导出_20261008_1609/仲裁地法律适用研讨会.docx.md"
+    ],
+    [
+      "03",
+      "LEC04/同传转写导出_20261008_1609/海事仲裁统计数据研讨.docx.md"
+    ],
+    [
+      "03",
+      "笔记/3.LLAW6328_Class3_课后复习笔记_录音Reading整合版.docx.md"
+    ],
+    [
+      "04",
+      "LEC04/CLASS 4 Reading List.docx.md"
+    ],
+    [
+      "04",
+      "LEC04/Group 6 LMAA vs HKMAG.pptx.md"
+    ],
+    [
+      "04",
+      "LEC04/g7-LMAA and SCMA Compared.pptx.md"
+    ],
+    [
+      "04",
+      "LEC04/0.课堂笔记.docx.md"
+    ],
+    [
+      "04",
+      "LEC05/Class 5 (ASIA) ARIAS Arbitration Rules (2025) Draft July 2025.docx.md"
+    ],
+    [
+      "04",
+      "LEC05/Group 9-ARIAS Asia.pdf.md"
+    ],
+    [
+      "04",
+      "LEC08/Group 14 – CMAC v LMAA rules.pptx.md"
+    ],
+    [
+      "04",
+      "LEC11/Task-费用计算.docx.md"
+    ],
+    [
+      "04",
+      "LEC11/可能使用的计算资料/SIAC-Arbitration-Costs-2025.pdf.md"
+    ],
+    [
+      "04",
+      "LEC11/Class 11_Reading.docx.md"
+    ],
+    [
+      "04",
+      "LEC11/Case study-note.docx.md"
+    ],
+    [
+      "05",
+      "LEC05/CLASS 5 Reading List.docx.md"
+    ],
+    [
+      "05",
+      "LEC05/Class 5 Presentations.docx.md"
+    ],
+    [
+      "05",
+      "LEC05/Group 8_ComparisonTable.docx.md"
+    ],
+    [
+      "05",
+      "LEC05/Group8_ENv.HK_Slides.pptx.md"
+    ],
+    [
+      "05",
+      "LEC05/Group 9-ARIAS Asia.pdf.md"
+    ],
+    [
+      "05",
+      "LEC05/预习笔记.docx.md"
+    ],
+    [
+      "05",
+      "LEC05/同传转写导出_20261119_0335/Class5 录音 (1).docx.md"
+    ],
+    [
+      "05",
+      "LEC05/同传转写导出_20261119_0335/Class5 录音 (2).docx.md"
+    ],
+    [
+      "06",
+      "LEC06/CLASS 6_Reading_List.docx.md"
+    ],
+    [
+      "06",
+      "LEC06/Group 10 ― Commencing Maritime Arbitration.pptx.md"
+    ],
+    [
+      "06",
+      "LEC06/Class 6 Group 11 - Emergency Arbitration by Sandra Quintaje  Gu Lifei.pptx.md"
+    ],
+    [
+      "06",
+      "LEC06/同传转写导出_20261119_0347/Class6-录音转写 (1).docx.md"
+    ],
+    [
+      "06",
+      "LEC06/同传转写导出_20261119_0347/Class6-录音转写 (2).docx.md"
+    ],
+    [
+      "06",
+      "LEC07/Class7_Notes.docx.md"
+    ],
+    [
+      "06",
+      "LEC11/Case study-note.docx.md"
+    ],
+    [
+      "07",
+      "LEC07/CLASS 7_Reading_List.docx.md"
+    ],
+    [
+      "07",
+      "LEC07/Class 7 - Presentations.docx.md"
+    ],
+    [
+      "07",
+      "LEC07/Class7_Notes.docx.md"
+    ],
+    [
+      "07",
+      "LEC07/Ship Arrest.pptx.md"
+    ],
+    [
+      "07",
+      "LEC07/同传转写导出_20261119_0355/Class7 同传 (1).docx.md"
+    ],
+    [
+      "07",
+      "LEC07/同传转写导出_20261119_0355/Class7 同传 (2).docx.md"
+    ],
+    [
+      "07",
+      "LEC07/同传转写导出_20261119_0355/Class7 同传 (3).docx.md"
+    ],
+    [
+      "08",
+      "LEC08/Class 8 Amos Article.docx.md"
+    ],
+    [
+      "08",
+      "LEC08/Class 8 Reading .docx.md"
+    ],
+    [
+      "08",
+      "LEC08/Class 8_Slides as uploaded .pdf.md"
+    ],
+    [
+      "08",
+      "LEC08/Class 8 Group3 Security for Costs Application.pptx.md"
+    ],
+    [
+      "08",
+      "LEC08/Group 14 – CMAC v LMAA rules.pptx.md"
+    ],
+    [
+      "08",
+      "LEC08/录音转写稿.docx.md"
+    ],
+    [
+      "08",
+      "LEC06/Class 6 Group 11 - Emergency Arbitration by Sandra Quintaje  Gu Lifei.pptx.md"
+    ],
+    [
+      "08",
+      "LEC07/Class 7 Slides Tribunal and Court Support.pdf.md"
+    ],
+    [
+      "09",
+      "LEC09/Class 9 Reading.docx.md"
+    ],
+    [
+      "09",
+      "LEC09/Class9_Reading_Notes（读书笔记精读）.docx.md"
+    ],
+    [
+      "09",
+      "LEC09/Class9_Slides_Bilingual（PPT翻译）.pdf.md"
+    ],
+    [
+      "09",
+      "LEC09/同传转写导出_20261119_0422/Class9-转写 (1).docx.md"
+    ],
+    [
+      "09",
+      "LEC09/同传转写导出_20261119_0422/Class9-转写 (2).docx.md"
+    ],
+    [
+      "09",
+      "作业/6328/Class9_Translation.docx.md"
+    ],
+    [
+      "09",
+      "作业/6328/Class_9_Presentations_pink_amendments.docx.md"
+    ],
+    [
+      "09",
+      "作业/6328/Group16_CSH_Enforcement_Process.pptx.md"
+    ],
+    [
+      "09",
+      "作业/6328/Group16_CSH_Legal_Check.md.md"
+    ],
+    [
+      "09",
+      "作业/6328/Group16_CSH_Slide_Notes.md.md"
+    ],
+    [
+      "09",
+      "作业/6328/Group16_CSH_Slides_Review.pdf.md"
+    ],
+    [
+      "09",
+      "作业/6328/其他组员的部分.pdf.md"
+    ],
+    [
+      "09",
+      "作业/6328/初稿/初稿V1.docx.md"
+    ],
+    [
+      "09",
+      "作业/6328/初稿/口述稿V2-带翻页.docx.md"
+    ],
+    [
+      "09",
+      "作业/6328/初稿/口述稿V2.docx.md"
+    ],
+    [
+      "09",
+      "作业/6328/初稿/我的部分ppt V1.pptx.md"
+    ],
+    [
+      "09",
+      "作业/6328/初稿/我的部分ppt V2.pptx.md"
+    ],
+    [
+      "10",
+      "LEC10/Class 10 Reading.docx.md"
+    ],
+    [
+      "10",
+      "LEC10/Class 10 Mayer The_Dynamics_of_Conflict_A_Guide_to_Engagement_and..._----_(Chapter_10_Mediation).pdf.md"
+    ],
+    [
+      "10",
+      "LEC10/Class 10 Reyes 2026 ADR Support_26_11_16_17_57_56.pdf.md"
+    ],
+    [
+      "10",
+      "LEC10/11.18-Maritime-Arbitration-Presentation.pptx.md"
+    ],
+    [
+      "10",
+      "LEC10/Class_10_Presentations_reviewed.docx.md"
+    ],
+    [
+      "10",
+      "LEC10/Group 17_presentation.pptx.md"
+    ],
+    [
+      "10",
+      "LEC10/同传转写导出_20261128_2102/6328-Lec10（下）.docx.md"
+    ],
+    [
+      "10",
+      "LEC10/同传转写导出_20261128_2102/6328-lec10（上）.docx.md"
+    ],
+    [
+      "11",
+      "LEC11/Class 11_Reading.docx.md"
+    ],
+    [
+      "12",
+      "LEC11/Class 11_Reading.docx.md"
+    ],
+    [
+      "11",
+      "LEC11/Class 11 Presentations.docx.md"
+    ],
+    [
+      "12",
+      "LEC11/Class 11 Presentations.docx.md"
+    ],
+    [
+      "11",
+      "LEC11/Class_11_Slides_中文完整翻译.pdf.md"
+    ],
+    [
+      "12",
+      "LEC11/Class_11_Slides_中文完整翻译.pdf.md"
+    ],
+    [
+      "11",
+      "LEC11/Case study-note.docx.md"
+    ],
+    [
+      "12",
+      "LEC11/Case study-note.docx.md"
+    ],
+    [
+      "11",
+      "LEC11/Class_11_Team_Sian_notes.pdf.md"
+    ],
+    [
+      "12",
+      "LEC11/Class_11_Team_Sian_notes.pdf.md"
+    ],
+    [
+      "11",
+      "LEC11/Court of Appeal case how to read inconsistent incorporated contract clauses.pdf.md"
+    ],
+    [
+      "12",
+      "LEC11/Court of Appeal case how to read inconsistent incorporated contract clauses.pdf.md"
+    ],
+    [
+      "11",
+      "LEC11/Task-费用计算.docx.md"
+    ],
+    [
+      "12",
+      "LEC11/Task-费用计算.docx.md"
+    ],
+    [
+      "11",
+      "LEC11/同传转写导出_20261128_2103/lec11-6328-1 (1).docx.md"
+    ],
+    [
+      "12",
+      "LEC11/同传转写导出_20261128_2103/lec11-6328-1 (1).docx.md"
+    ],
+    [
+      "11",
+      "LEC11/同传转写导出_20261128_2103/lec11-6328-1 (2).docx.md"
+    ],
+    [
+      "12",
+      "LEC11/同传转写导出_20261128_2103/lec11-6328-1 (2).docx.md"
+    ],
+    [
+      "01",
+      "笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    [
+      "02",
+      "笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    [
+      "03",
+      "笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    [
+      "04",
+      "笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    [
+      "05",
+      "笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    [
+      "06",
+      "笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    [
+      "07",
+      "笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    [
+      "08",
+      "笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    [
+      "09",
+      "笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    [
+      "01",
+      "作业/6328/Class1_Class8_课程材料.docx.md"
+    ],
+    [
+      "02",
+      "作业/6328/Class1_Class8_课程材料.docx.md"
+    ],
+    [
+      "03",
+      "作业/6328/Class1_Class8_课程材料.docx.md"
+    ],
+    [
+      "04",
+      "作业/6328/Class1_Class8_课程材料.docx.md"
+    ],
+    [
+      "05",
+      "作业/6328/Class1_Class8_课程材料.docx.md"
+    ],
+    [
+      "06",
+      "作业/6328/Class1_Class8_课程材料.docx.md"
+    ],
+    [
+      "07",
+      "作业/6328/Class1_Class8_课程材料.docx.md"
+    ],
+    [
+      "08",
+      "作业/6328/Class1_Class8_课程材料.docx.md"
+    ],
+    [
+      "00",
+      "考试/LLAW6328 Instructions for take-home exam.pdf.md"
+    ],
+    [
+      "14",
+      "考试/LLAW6328 Instructions for take-home exam.pdf.md"
+    ],
+    [
+      "00",
+      "作业/LLAW6328 Instructions for take-home exam (1).pdf.md"
+    ],
+    [
+      "14",
+      "作业/LLAW6328 Instructions for take-home exam (1).pdf.md"
+    ]
+  ],
+  "teacher_pages": [
+    [
+      "01",
+      "幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "13-34"
+    ],
+    [
+      "02",
+      "LEC02/Slides.pdf.md",
+      "6-20,24-30,34-52"
+    ],
+    [
+      "03",
+      "LEC03/Class 3 Slides as uploaded Where are maritime arbitrations being heard and under what law.pdf.md",
+      "全文"
+    ],
+    [
+      "04",
+      "幻灯片合集/Class 4 Slides as uploaded The procedural rules, guidelines etc.pdf.md",
+      "全文"
+    ],
+    [
+      "05",
+      "LEC05/Class 5 22 Octber 2026 as uploaded.pdf.md",
+      "27-78"
+    ],
+    [
+      "06",
+      "LEC06/Class 6 Slides Time as uploaded.pdf.md",
+      "7-42"
+    ],
+    [
+      "07",
+      "LEC07/Class 7# Slides Security as correctly uploaded .pdf.md",
+      "7-36"
+    ],
+    [
+      "08",
+      "LEC08/Class 8_Slides added examples of clauses and highlights.pdf.md",
+      "全文"
+    ],
+    [
+      "09",
+      "LEC09/Class 9_Slides As Uploaded.pdf.md",
+      "4-42"
+    ],
+    [
+      "10",
+      "LEC10/Class 10_Slides_Mediation (as uploaded).pdf.md",
+      "6-49"
+    ],
+    [
+      "11",
+      "LEC11/Class 11 Slides.pdf.md",
+      "4-16"
+    ],
+    [
+      "12",
+      "LEC11/Class 11 Slides.pdf.md",
+      "4-16"
+    ]
+  ]
+}

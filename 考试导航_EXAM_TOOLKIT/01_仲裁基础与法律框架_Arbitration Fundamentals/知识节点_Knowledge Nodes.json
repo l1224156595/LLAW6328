@@ -1,0 +1,4390 @@
+[
+  {
+    "id": "T01",
+    "name_zh": "仲裁基础与法律框架",
+    "name_en": "Arbitration Fundamentals",
+    "legal_question": "为什么选择仲裁？仲裁的法律效力从何而来？",
+    "keywords_zh": [
+      "仲裁基础与法律框架"
+    ],
+    "keywords_en": [
+      "Arbitration",
+      "Fundamentals"
+    ],
+    "level": 1,
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "见所列二级、三级知识点；课程总逻辑：取得仲裁权 → 选择仲裁制度 → 有效启动程序 → 保护请求权及财产 → 取得并实现裁决 → 从商业角度优化争议解决方案。",
+    "related_nodes": [],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01"
+  },
+  {
+    "id": "T01.01",
+    "name_zh": "常见争议解决方式",
+    "name_en": "Dispute resolution methods",
+    "legal_question": "如何分析“常见争议解决方式”这一法律问题？",
+    "keywords_zh": [
+      "常见争议解决方式",
+      "谈判（Negotiation）",
+      "调解（Mediation）",
+      "专家决定（Expert Determination）",
+      "仲裁（Arbitration）",
+      "诉讼（Litigation）",
+      "比较第三方角色、结果约束力、保密性、成本及跨境执行。"
+    ],
+    "keywords_en": [
+      "Dispute resolution methods ",
+      "Negotiation",
+      "Mediation",
+      "Expert Determination",
+      "Arbitration",
+      "Litigation"
+    ],
+    "level": 2,
+    "parent_id": "T01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "谈判（Negotiation）；调解（Mediation）；专家决定（Expert Determination）；仲裁（Arbitration）；诉讼（Litigation）；比较第三方角色、结果约束力、保密性、成本及跨境执行。",
+    "points": [
+      "谈判（Negotiation）",
+      "调解（Mediation）",
+      "专家决定（Expert Determination）",
+      "仲裁（Arbitration）",
+      "诉讼（Litigation）",
+      "比较第三方角色、结果约束力、保密性、成本及跨境执行。"
+    ],
+    "related_nodes": [],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.01",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.01"
+  },
+  {
+    "id": "T01.01.01",
+    "name_zh": "谈判（Negotiation）",
+    "name_en": "Negotiation",
+    "legal_question": "在“常见争议解决方式”中如何分析：谈判（Negotiation）",
+    "keywords_zh": [
+      "常见争议解决方式",
+      "谈判（Negotiation）"
+    ],
+    "keywords_en": [
+      "Negotiation"
+    ],
+    "level": 3,
+    "parent_id": "T01.01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "谈判（Negotiation）",
+    "related_nodes": [
+      "T01.01"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.01.01",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.01.01"
+  },
+  {
+    "id": "T01.01.02",
+    "name_zh": "调解（Mediation）",
+    "name_en": "Mediation",
+    "legal_question": "在“常见争议解决方式”中如何分析：调解（Mediation）",
+    "keywords_zh": [
+      "常见争议解决方式",
+      "调解（Mediation）"
+    ],
+    "keywords_en": [
+      "Mediation"
+    ],
+    "level": 3,
+    "parent_id": "T01.01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "调解（Mediation）",
+    "related_nodes": [
+      "T01.01"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.01.02",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.01.02"
+  },
+  {
+    "id": "T01.01.03",
+    "name_zh": "专家决定（Expert Determination）",
+    "name_en": "Expert Determination",
+    "legal_question": "在“常见争议解决方式”中如何分析：专家决定（Expert Determination）",
+    "keywords_zh": [
+      "常见争议解决方式",
+      "专家决定（Expert Determination）"
+    ],
+    "keywords_en": [
+      "Expert Determination"
+    ],
+    "level": 3,
+    "parent_id": "T01.01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "专家决定（Expert Determination）",
+    "related_nodes": [
+      "T01.01"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.01.03",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.01.03"
+  },
+  {
+    "id": "T01.01.04",
+    "name_zh": "仲裁（Arbitration）",
+    "name_en": "Arbitration",
+    "legal_question": "在“常见争议解决方式”中如何分析：仲裁（Arbitration）",
+    "keywords_zh": [
+      "常见争议解决方式",
+      "仲裁（Arbitration）"
+    ],
+    "keywords_en": [
+      "Arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "仲裁（Arbitration）",
+    "related_nodes": [
+      "T01.01"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.01.04",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.01.04"
+  },
+  {
+    "id": "T01.01.05",
+    "name_zh": "诉讼（Litigation）",
+    "name_en": "Litigation",
+    "legal_question": "在“常见争议解决方式”中如何分析：诉讼（Litigation）",
+    "keywords_zh": [
+      "常见争议解决方式",
+      "诉讼（Litigation）"
+    ],
+    "keywords_en": [
+      "Litigation"
+    ],
+    "level": 3,
+    "parent_id": "T01.01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "诉讼（Litigation）",
+    "related_nodes": [
+      "T01.01"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.01.05",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.01.05"
+  },
+  {
+    "id": "T01.01.06",
+    "name_zh": "比较第三方角色、结果约束力、保密性、成本及跨境执行。",
+    "name_en": "Dispute resolution methods",
+    "legal_question": "在“常见争议解决方式”中如何分析：比较第三方角色、结果约束力、保密性、成本及跨境执行。",
+    "keywords_zh": [
+      "常见争议解决方式",
+      "比较第三方角色、结果约束力、保密性、成本及跨境执行。"
+    ],
+    "keywords_en": [
+      "Dispute resolution methods"
+    ],
+    "level": 3,
+    "parent_id": "T01.01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "比较第三方角色、结果约束力、保密性、成本及跨境执行。",
+    "related_nodes": [
+      "T01.01"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.01.06",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.01.06"
+  },
+  {
+    "id": "T01.02",
+    "name_zh": "为什么选择仲裁",
+    "name_en": "Reasons for arbitration",
+    "legal_question": "如何分析“为什么选择仲裁”这一法律问题？",
+    "keywords_zh": [
+      "为什么选择仲裁",
+      "当事人同意（Party Consent）",
+      "当事人自治（Party Autonomy）",
+      "程序灵活性（Procedural Flexibility）",
+      "仲裁员专业性",
+      "保密性与非公开性",
+      "跨境执行能力",
+      "仲裁并非必然比诉讼便宜。"
+    ],
+    "keywords_en": [
+      "Reasons for arbitration ",
+      "Party Consent",
+      "Party Autonomy",
+      "Procedural Flexibility"
+    ],
+    "level": 2,
+    "parent_id": "T01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "当事人同意（Party Consent）；当事人自治（Party Autonomy）；程序灵活性（Procedural Flexibility）；仲裁员专业性；保密性与非公开性；跨境执行能力；仲裁并非必然比诉讼便宜。",
+    "points": [
+      "当事人同意（Party Consent）",
+      "当事人自治（Party Autonomy）",
+      "程序灵活性（Procedural Flexibility）",
+      "仲裁员专业性",
+      "保密性与非公开性",
+      "跨境执行能力",
+      "仲裁并非必然比诉讼便宜。"
+    ],
+    "related_nodes": [],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.02",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.02"
+  },
+  {
+    "id": "T01.02.01",
+    "name_zh": "当事人同意（Party Consent）",
+    "name_en": "Party Consent",
+    "legal_question": "在“为什么选择仲裁”中如何分析：当事人同意（Party Consent）",
+    "keywords_zh": [
+      "为什么选择仲裁",
+      "当事人同意（Party Consent）"
+    ],
+    "keywords_en": [
+      "Party Consent"
+    ],
+    "level": 3,
+    "parent_id": "T01.02",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "当事人同意（Party Consent）",
+    "related_nodes": [
+      "T01.02"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.02.01",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.02.01"
+  },
+  {
+    "id": "T01.02.02",
+    "name_zh": "当事人自治（Party Autonomy）",
+    "name_en": "Party Autonomy",
+    "legal_question": "在“为什么选择仲裁”中如何分析：当事人自治（Party Autonomy）",
+    "keywords_zh": [
+      "为什么选择仲裁",
+      "当事人自治（Party Autonomy）"
+    ],
+    "keywords_en": [
+      "Party Autonomy"
+    ],
+    "level": 3,
+    "parent_id": "T01.02",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "当事人自治（Party Autonomy）",
+    "related_nodes": [
+      "T01.02"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.02.02",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.02.02"
+  },
+  {
+    "id": "T01.02.03",
+    "name_zh": "程序灵活性（Procedural Flexibility）",
+    "name_en": "Procedural Flexibility",
+    "legal_question": "在“为什么选择仲裁”中如何分析：程序灵活性（Procedural Flexibility）",
+    "keywords_zh": [
+      "为什么选择仲裁",
+      "程序灵活性（Procedural Flexibility）"
+    ],
+    "keywords_en": [
+      "Procedural Flexibility"
+    ],
+    "level": 3,
+    "parent_id": "T01.02",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "程序灵活性（Procedural Flexibility）",
+    "related_nodes": [
+      "T01.02"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.02.03",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.02.03"
+  },
+  {
+    "id": "T01.02.04",
+    "name_zh": "仲裁员专业性",
+    "name_en": "Reasons for arbitration",
+    "legal_question": "在“为什么选择仲裁”中如何分析：仲裁员专业性",
+    "keywords_zh": [
+      "为什么选择仲裁",
+      "仲裁员专业性"
+    ],
+    "keywords_en": [
+      "Reasons for arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.02",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "仲裁员专业性",
+    "related_nodes": [
+      "T01.02"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.02.04",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.02.04"
+  },
+  {
+    "id": "T01.02.05",
+    "name_zh": "保密性与非公开性",
+    "name_en": "Reasons for arbitration",
+    "legal_question": "在“为什么选择仲裁”中如何分析：保密性与非公开性",
+    "keywords_zh": [
+      "为什么选择仲裁",
+      "保密性与非公开性"
+    ],
+    "keywords_en": [
+      "Reasons for arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.02",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "保密性与非公开性",
+    "related_nodes": [
+      "T01.02"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.02.05",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.02.05"
+  },
+  {
+    "id": "T01.02.06",
+    "name_zh": "跨境执行能力",
+    "name_en": "Reasons for arbitration",
+    "legal_question": "在“为什么选择仲裁”中如何分析：跨境执行能力",
+    "keywords_zh": [
+      "为什么选择仲裁",
+      "跨境执行能力"
+    ],
+    "keywords_en": [
+      "Reasons for arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.02",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "跨境执行能力",
+    "related_nodes": [
+      "T01.02"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.02.06",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.02.06"
+  },
+  {
+    "id": "T01.02.07",
+    "name_zh": "仲裁并非必然比诉讼便宜。",
+    "name_en": "Reasons for arbitration",
+    "legal_question": "在“为什么选择仲裁”中如何分析：仲裁并非必然比诉讼便宜。",
+    "keywords_zh": [
+      "为什么选择仲裁",
+      "仲裁并非必然比诉讼便宜。"
+    ],
+    "keywords_en": [
+      "Reasons for arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.02",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "仲裁并非必然比诉讼便宜。",
+    "related_nodes": [
+      "T01.02"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.02.07",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.02.07"
+  },
+  {
+    "id": "T01.03",
+    "name_zh": "仲裁制度三大支柱",
+    "name_en": "Three pillars of arbitration",
+    "legal_question": "如何分析“仲裁制度三大支柱”这一法律问题？",
+    "keywords_zh": [
+      "仲裁制度三大支柱",
+      "1958年纽约公约（New York Convention）：国际认可与执行框架。",
+      "UNCITRAL示范法（Model Law）：国内仲裁立法的示范文本。",
+      "UNCITRAL仲裁规则（Arbitration Rules）：当事人可以选择的程序规则。",
+      "三者性质及法律效力不同，不得混淆。"
+    ],
+    "keywords_en": [
+      "Three pillars of arbitration 1958",
+      "New York Convention",
+      "UNCITRAL",
+      "Model Law",
+      "UNCITRAL",
+      "Arbitration Rules"
+    ],
+    "level": 2,
+    "parent_id": "T01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "1958年纽约公约（New York Convention）：国际认可与执行框架。；UNCITRAL示范法（Model Law）：国内仲裁立法的示范文本。；UNCITRAL仲裁规则（Arbitration Rules）：当事人可以选择的程序规则。；三者性质及法律效力不同，不得混淆。",
+    "points": [
+      "1958年纽约公约（New York Convention）：国际认可与执行框架。",
+      "UNCITRAL示范法（Model Law）：国内仲裁立法的示范文本。",
+      "UNCITRAL仲裁规则（Arbitration Rules）：当事人可以选择的程序规则。",
+      "三者性质及法律效力不同，不得混淆。"
+    ],
+    "related_nodes": [],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.03",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.03"
+  },
+  {
+    "id": "T01.03.01",
+    "name_zh": "1958年纽约公约（New York Convention）：国际认可与执行框架。",
+    "name_en": "New York Convention",
+    "legal_question": "在“仲裁制度三大支柱”中如何分析：1958年纽约公约（New York Convention）：国际认可与执行框架。",
+    "keywords_zh": [
+      "仲裁制度三大支柱",
+      "1958年纽约公约（New York Convention）：国际认可与执行框架。"
+    ],
+    "keywords_en": [
+      "New York Convention"
+    ],
+    "level": 3,
+    "parent_id": "T01.03",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "1958年纽约公约（New York Convention）：国际认可与执行框架。",
+    "related_nodes": [
+      "T01.03"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.03.01",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.03.01"
+  },
+  {
+    "id": "T01.03.02",
+    "name_zh": "UNCITRAL示范法（Model Law）：国内仲裁立法的示范文本。",
+    "name_en": "UNCITRAL / Model Law",
+    "legal_question": "在“仲裁制度三大支柱”中如何分析：UNCITRAL示范法（Model Law）：国内仲裁立法的示范文本。",
+    "keywords_zh": [
+      "仲裁制度三大支柱",
+      "UNCITRAL示范法（Model Law）：国内仲裁立法的示范文本。"
+    ],
+    "keywords_en": [
+      "UNCITRAL / Model Law"
+    ],
+    "level": 3,
+    "parent_id": "T01.03",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "UNCITRAL示范法（Model Law）：国内仲裁立法的示范文本。",
+    "related_nodes": [
+      "T01.03"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.03.02",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.03.02"
+  },
+  {
+    "id": "T01.03.03",
+    "name_zh": "UNCITRAL仲裁规则（Arbitration Rules）：当事人可以选择的程序规则。",
+    "name_en": "UNCITRAL / Arbitration Rules",
+    "legal_question": "在“仲裁制度三大支柱”中如何分析：UNCITRAL仲裁规则（Arbitration Rules）：当事人可以选择的程序规则。",
+    "keywords_zh": [
+      "仲裁制度三大支柱",
+      "UNCITRAL仲裁规则（Arbitration Rules）：当事人可以选择的程序规则。"
+    ],
+    "keywords_en": [
+      "UNCITRAL / Arbitration Rules"
+    ],
+    "level": 3,
+    "parent_id": "T01.03",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "UNCITRAL仲裁规则（Arbitration Rules）：当事人可以选择的程序规则。",
+    "related_nodes": [
+      "T01.03"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.03.03",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.03.03"
+  },
+  {
+    "id": "T01.03.04",
+    "name_zh": "三者性质及法律效力不同，不得混淆。",
+    "name_en": "Three pillars of arbitration",
+    "legal_question": "在“仲裁制度三大支柱”中如何分析：三者性质及法律效力不同，不得混淆。",
+    "keywords_zh": [
+      "仲裁制度三大支柱",
+      "三者性质及法律效力不同，不得混淆。"
+    ],
+    "keywords_en": [
+      "Three pillars of arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.03",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "三者性质及法律效力不同，不得混淆。",
+    "related_nodes": [
+      "T01.03"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.03.04",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.03.04"
+  },
+  {
+    "id": "T01.04",
+    "name_zh": "仲裁的组织模式",
+    "name_en": "Forms of arbitration",
+    "legal_question": "如何分析“仲裁的组织模式”这一法律问题？",
+    "keywords_zh": [
+      "仲裁的组织模式",
+      "临时仲裁（Ad Hoc Arbitration）",
+      "机构仲裁（Institutional Arbitration）",
+      "任命机构（Appointing Authority）",
+      "仲裁管理机构（Administering Institution）"
+    ],
+    "keywords_en": [
+      "Forms of arbitration ",
+      "Ad Hoc Arbitration",
+      "Institutional Arbitration",
+      "Appointing Authority",
+      "Administering Institution"
+    ],
+    "level": 2,
+    "parent_id": "T01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "临时仲裁（Ad Hoc Arbitration）；机构仲裁（Institutional Arbitration）；任命机构（Appointing Authority）；仲裁管理机构（Administering Institution）",
+    "points": [
+      "临时仲裁（Ad Hoc Arbitration）",
+      "机构仲裁（Institutional Arbitration）",
+      "任命机构（Appointing Authority）",
+      "仲裁管理机构（Administering Institution）"
+    ],
+    "related_nodes": [],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.04",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.04"
+  },
+  {
+    "id": "T01.04.01",
+    "name_zh": "临时仲裁（Ad Hoc Arbitration）",
+    "name_en": "Ad Hoc Arbitration",
+    "legal_question": "在“仲裁的组织模式”中如何分析：临时仲裁（Ad Hoc Arbitration）",
+    "keywords_zh": [
+      "仲裁的组织模式",
+      "临时仲裁（Ad Hoc Arbitration）"
+    ],
+    "keywords_en": [
+      "Ad Hoc Arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.04",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "临时仲裁（Ad Hoc Arbitration）",
+    "related_nodes": [
+      "T01.04"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.04.01",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.04.01"
+  },
+  {
+    "id": "T01.04.02",
+    "name_zh": "机构仲裁（Institutional Arbitration）",
+    "name_en": "Institutional Arbitration",
+    "legal_question": "在“仲裁的组织模式”中如何分析：机构仲裁（Institutional Arbitration）",
+    "keywords_zh": [
+      "仲裁的组织模式",
+      "机构仲裁（Institutional Arbitration）"
+    ],
+    "keywords_en": [
+      "Institutional Arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.04",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "机构仲裁（Institutional Arbitration）",
+    "related_nodes": [
+      "T01.04"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.04.02",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.04.02"
+  },
+  {
+    "id": "T01.04.03",
+    "name_zh": "任命机构（Appointing Authority）",
+    "name_en": "Appointing Authority",
+    "legal_question": "在“仲裁的组织模式”中如何分析：任命机构（Appointing Authority）",
+    "keywords_zh": [
+      "仲裁的组织模式",
+      "任命机构（Appointing Authority）"
+    ],
+    "keywords_en": [
+      "Appointing Authority"
+    ],
+    "level": 3,
+    "parent_id": "T01.04",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "任命机构（Appointing Authority）",
+    "related_nodes": [
+      "T01.04"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.04.03",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.04.03"
+  },
+  {
+    "id": "T01.04.04",
+    "name_zh": "仲裁管理机构（Administering Institution）",
+    "name_en": "Administering Institution",
+    "legal_question": "在“仲裁的组织模式”中如何分析：仲裁管理机构（Administering Institution）",
+    "keywords_zh": [
+      "仲裁的组织模式",
+      "仲裁管理机构（Administering Institution）"
+    ],
+    "keywords_en": [
+      "Administering Institution"
+    ],
+    "level": 3,
+    "parent_id": "T01.04",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "仲裁管理机构（Administering Institution）",
+    "related_nodes": [
+      "T01.04"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.04.04",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.04.04"
+  },
+  {
+    "id": "T01.05",
+    "name_zh": "海事仲裁的特殊性",
+    "name_en": "Features of maritime arbitration",
+    "legal_question": "如何分析“海事仲裁的特殊性”这一法律问题？",
+    "keywords_zh": [
+      "海事仲裁的特殊性",
+      "海事专业知识",
+      "BIMCO标准合同",
+      "多层租船合同结构",
+      "提单流转与第三方",
+      "临时仲裁传统",
+      "P&I Club的实务作用"
+    ],
+    "keywords_en": [
+      "Features of maritime arbitration ",
+      "BIMCO",
+      "P&I Club"
+    ],
+    "level": 2,
+    "parent_id": "T01",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "海事专业知识；BIMCO标准合同；多层租船合同结构；提单流转与第三方；临时仲裁传统；P&I Club的实务作用",
+    "points": [
+      "海事专业知识",
+      "BIMCO标准合同",
+      "多层租船合同结构",
+      "提单流转与第三方",
+      "临时仲裁传统",
+      "P&I Club的实务作用"
+    ],
+    "related_nodes": [],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.05",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.05"
+  },
+  {
+    "id": "T01.05.01",
+    "name_zh": "海事专业知识",
+    "name_en": "Features of maritime arbitration",
+    "legal_question": "在“海事仲裁的特殊性”中如何分析：海事专业知识",
+    "keywords_zh": [
+      "海事仲裁的特殊性",
+      "海事专业知识"
+    ],
+    "keywords_en": [
+      "Features of maritime arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.05",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "海事专业知识",
+    "related_nodes": [
+      "T01.05"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.05.01",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.05.01"
+  },
+  {
+    "id": "T01.05.02",
+    "name_zh": "BIMCO标准合同",
+    "name_en": "BIMCO",
+    "legal_question": "在“海事仲裁的特殊性”中如何分析：BIMCO标准合同",
+    "keywords_zh": [
+      "海事仲裁的特殊性",
+      "BIMCO标准合同"
+    ],
+    "keywords_en": [
+      "BIMCO"
+    ],
+    "level": 3,
+    "parent_id": "T01.05",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "BIMCO标准合同",
+    "related_nodes": [
+      "T01.05"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.05.02",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.05.02"
+  },
+  {
+    "id": "T01.05.03",
+    "name_zh": "多层租船合同结构",
+    "name_en": "Features of maritime arbitration",
+    "legal_question": "在“海事仲裁的特殊性”中如何分析：多层租船合同结构",
+    "keywords_zh": [
+      "海事仲裁的特殊性",
+      "多层租船合同结构"
+    ],
+    "keywords_en": [
+      "Features of maritime arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.05",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "多层租船合同结构",
+    "related_nodes": [
+      "T01.05"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.05.03",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.05.03"
+  },
+  {
+    "id": "T01.05.04",
+    "name_zh": "提单流转与第三方",
+    "name_en": "Features of maritime arbitration",
+    "legal_question": "在“海事仲裁的特殊性”中如何分析：提单流转与第三方",
+    "keywords_zh": [
+      "海事仲裁的特殊性",
+      "提单流转与第三方"
+    ],
+    "keywords_en": [
+      "Features of maritime arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.05",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "提单流转与第三方",
+    "related_nodes": [
+      "T01.05"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.05.04",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.05.04"
+  },
+  {
+    "id": "T01.05.05",
+    "name_zh": "临时仲裁传统",
+    "name_en": "Features of maritime arbitration",
+    "legal_question": "在“海事仲裁的特殊性”中如何分析：临时仲裁传统",
+    "keywords_zh": [
+      "海事仲裁的特殊性",
+      "临时仲裁传统"
+    ],
+    "keywords_en": [
+      "Features of maritime arbitration"
+    ],
+    "level": 3,
+    "parent_id": "T01.05",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "临时仲裁传统",
+    "related_nodes": [
+      "T01.05"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.05.05",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.05.05"
+  },
+  {
+    "id": "T01.05.06",
+    "name_zh": "P&I Club的实务作用",
+    "name_en": "P&I Club",
+    "legal_question": "在“海事仲裁的特殊性”中如何分析：P&I Club的实务作用",
+    "keywords_zh": [
+      "海事仲裁的特殊性",
+      "P&I Club的实务作用"
+    ],
+    "keywords_en": [
+      "P&I Club"
+    ],
+    "level": 3,
+    "parent_id": "T01.05",
+    "related_topics": [
+      "01"
+    ],
+    "core_rule_summary": "P&I Club的实务作用",
+    "related_nodes": [
+      "T01.05"
+    ],
+    "sources": [
+      "S102",
+      "S001",
+      "S002",
+      "S003",
+      "S008",
+      "S009",
+      "S087",
+      "S105"
+    ],
+    "lectures": [
+      "LEC01",
+      "LEC02",
+      "LEC03",
+      "LEC04",
+      "LEC05",
+      "LEC06",
+      "LEC07",
+      "LEC08",
+      "LEC09"
+    ],
+    "case_ids": [],
+    "law_ids": [
+      "L001",
+      "L009"
+    ],
+    "original_paths": [
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx"
+    ],
+    "markdown_paths": [
+      "AI_READABLE/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf.md",
+      "AI_READABLE/LEC01/Course information.docx.md",
+      "AI_READABLE/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf.md",
+      "AI_READABLE/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf.md",
+      "AI_READABLE/LEC02/Reading1-中英互译.docx.md",
+      "AI_READABLE/作业/6328/Class1_Class8_课程材料.docx.md",
+      "AI_READABLE/幻灯片合集/Class 1 Slides as uploaded (2026).pdf.md",
+      "AI_READABLE/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx.md"
+    ],
+    "source_types": [
+      "嘉宾观点",
+      "复习笔记",
+      "学生展示",
+      "指定阅读",
+      "老师课件"
+    ],
+    "conversion_status": {
+      "S001": "部分转换",
+      "S002": "完整转换",
+      "S003": "部分转换",
+      "S008": "部分转换",
+      "S009": "完整转换",
+      "S087": "完整转换",
+      "S102": "部分转换",
+      "S105": "部分转换"
+    },
+    "teacher_slide_pages": [
+      {
+        "source_id": "S102",
+        "topic_id": "01",
+        "page_ranges": [
+          [
+            13,
+            34
+          ]
+        ],
+        "reliability": "用户指定重点页码，已核对原 PDF 页数"
+      }
+    ],
+    "content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+    "official_original_verified": false,
+    "ocr_limitations": [
+      {
+        "source_id": "S001",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S003",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S008",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S102",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": []
+      },
+      {
+        "source_id": "S105",
+        "status": "转换限制详见 source.reliability_issues",
+        "flags": [
+          "含 2026 年香港仲裁条例改革建议/咨询；非生效法律"
+        ]
+      }
+    ],
+    "chapter_locator": "T01.05.06",
+    "knowledge_path": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.html#T01.05.06"
+  }
+]

@@ -1,0 +1,5663 @@
+{
+  "engine": "Windows.Media.Ocr",
+  "language": "zh-Hans-CN (Chinese and Latin text)",
+  "method": "Native text kept; image content hashes deduplicated; OCR appended as original supplementary text. No redaction, translation or summarization.",
+  "results": [
+    {
+      "id": "001387f6bfef54be65fc5667a0f433088d11e6f3e1e283d6030e7487c681fc28",
+      "status": "ok",
+      "characters": 5233,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "00482959ad4fef452b27d4abe72dd322250701895e3aa2f6f9082f1d24f0a237",
+      "status": "ok",
+      "characters": 248,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "004e15d5d6fff0ddd848dc45a393aee1432a4f81dd3bb6e2babf25a942841b6f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0076f7cee5b31efd09c6abe8dca5f8f71aadea7f81d0f2ca647890c92a27f849",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "00ab4377fe3c9a1537a3a539ce18736c5cca35c36a3f78900c72b76a763556c5",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "00d278b1e2dc71d616986a926c45acd3eda15238c5c7f1a9da9b46e340175748",
+      "status": "ok",
+      "characters": 322,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "01308522a97fb8a23074706fa9e86bd40e82022db5cd1a741100792e73ea6deb",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0190e15c3882899adb732671a3fb8e29a4acb539389b5280a35cd5e7574cf2be",
+      "status": "ok",
+      "characters": 9,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "01a1cf8da7b5af24810d542c0f97c3c184907823eee8f2a444ea077ba38fd9d8",
+      "status": "ok",
+      "characters": 786,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "01b67cb03d765752c64fa717f8b36d8be995ecb77d2f12461be1db097c2bb8d4",
+      "status": "ok",
+      "characters": 806,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "02ca7a19149de00228bb83758535e85b47e89a6f5dcf20b7bfb06b5a7ab7633b",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "032a51698bce5d194efa96201788dcae41149c8445334c02202dd9924648203d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0344b62a184ead99efee035ced7ff44b813720b76b7360008ad4da3e9fbca3c8",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0368690e221cbf6903340b6bfe72907b644cae08a63035c0209a3bd2e87c61cc",
+      "status": "ok",
+      "characters": 383,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "03d5563e1cc09bc2a6657d05b26cd72b635f07d23737d33682b7b765e01ac755",
+      "status": "ok",
+      "characters": 931,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "04c29e8212272881e2540ddfc11607ef100dd612cc9953a7b9ef63412603999c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "05100ed717325e825d70bc3ccf5ac2017ae1d68b2e0389dbe14efab2b47bb0ac",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "057093161fc895dba39cf600ca670ca25d08c7f63a128dbc86b7b523699bc15b",
+      "status": "ok",
+      "characters": 1529,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "05c5ca3e045a25be7b84e196ea362f40fd5149eebcc5fdd1bcc1c9a210fb2750",
+      "status": "ok",
+      "characters": 1438,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "063d966042d161bd05ff640b2a7dc33b59c3a26ed3d857cc40e2ae09275d8a87",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0726df56b9942d188134999b7b010d458266fd0ccfdee314fd87d6e51f0bd9d4",
+      "status": "ok",
+      "characters": 1203,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "074c35d474bf49556ffc84a01b6680501219436f4be0f35550ca62c15bd57175",
+      "status": "ok",
+      "characters": 840,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "076331681487b8cfb686bc6de32f3561d80c8d2e615fc313d0f2b7b27a6509b9",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "07af118714feaf8e1d1aa105a1f95012b64f0057acd8bcbeca5510ebd672545a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "07e8a06f1e8e0f62ce7fccda7f20894614866dab2de6a4533cf5bf4029c301f9",
+      "status": "ok",
+      "characters": 27,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "086e483dfd5cfe44138103e0c02abfcd1cad532d18b8f896b742cb506794d68c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "08d4f89b3935db0db42b200af371e80b79bb9f4148236afc58d13ab05b716865",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "08d8a926d37846a2923ac743b5f671f368590659032a71ac0f8d9e6ab21eb63d",
+      "status": "ok",
+      "characters": 35,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "09780f64935a27f80c1db445fb6b9e67d57c5947b8fb4d09618bc116d0b7ee0b",
+      "status": "ok",
+      "characters": 619,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "097a07019c115a14c85b24fe8a60af44cd2e5f50f2f6898eaa291bf582869ed7",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "099f31f855fdb86c1dbfba65a27406b3108b7da025260b7f42dcbed2dc0dd695",
+      "status": "ok",
+      "characters": 218,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "09b4ba39ca06bfaf0c15fe3583f513874eca3cae457c974581253aae82ff9ab3",
+      "status": "ok",
+      "characters": 636,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "09c88f635005741aaf11c8d9f7eef4b487b7756f81ac05817e182dd671c1a68b",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "09d0e83b73c7d5e1b0ed5f84b9b955884c7e9251fdb0a1fff190f47b1fc261a1",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "09f0ca23131fcd3f2cde84c353937c1f689344d8b847e60e7a65a75781e83eb2",
+      "status": "ok",
+      "characters": 463,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0a539524a733662332c179a6815f2f23aabfe355fba30d64f36f5dde44e5298d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0a8135bc82b4bf627162ad00798735785db0418b5503bdc80f501276ff712b65",
+      "status": "ok",
+      "characters": 750,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0a839275e558ddb9010d374c70fe719d2225a330873b83fbe0ca6d3772b8e33c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0a94898b777e2366ced65d003c2527ad04911f36b5aeb6ca39a9979752c9dbba",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0b52d288c4fd57d421472be7ed22b8496ccc296886fa1f0dbd99865039d44403",
+      "status": "ok",
+      "characters": 385,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0b6bd28e5e62558bc40cb9745ed2dd0ad0f77b0973217995e5ed4a1401f37ac2",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0bea190f24125e2f761cbcd990c09909401d296d03fdb38e90b26741e6b67010",
+      "status": "ok",
+      "characters": 263,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0c382deaf20f028cbed84ec14a82f4d4f57ec6fa5f38bca868765e067106e690",
+      "status": "ok",
+      "characters": 903,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0ced2d3c17e608e52c2ad9b390f1df181f496eaa4a4ce22f3eb0b7e38ceee6dc",
+      "status": "ok",
+      "characters": 104,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0dfe72d32433f15c583fb3e849b5b8f273de3e83b889b5f4ac89d2814d1c971b",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0e57224ad97b98a704829fb8e61e02f7e9a4acaf76875a47ad1c04985426e826",
+      "status": "ok",
+      "characters": 709,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0e65e6a02d53eb2cb4b2eff4aaea7ec307f8b016d5d7bf22d1cf2083b28a0a90",
+      "status": "ok",
+      "characters": 95,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0ef1f2e23f4692f553262ec1219a1f1ec693344926102e26a4c0a845984dc2b7",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0f042952d0ad1b644aae312e26855406d09d7e156a5ec77b46f78beef68a8f71",
+      "status": "ok",
+      "characters": 679,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0f6dcf51f510e5f4c0e8662504d355482ab6b42a9298e1884e834291afeb4bb1",
+      "status": "ok",
+      "characters": 1426,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "0f7df3c8594981eba8ddc63abaf2eee99ac2b0d364c7dd10ba6aa74f2a6a4adf",
+      "status": "ok",
+      "characters": 757,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "106fdb4bf7e413740de33777b362b4fe80222048c21fe01d58cee4283cf4f030",
+      "status": "ok",
+      "characters": 1209,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "10b20bb8a690693c14c5adf82348ec36fd9fdc4d808795c5289e0dbbe6f46066",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "10b31fa7ff5fa26609999862bb4a50115cecf0561a05ca863e48109ed4d637f1",
+      "status": "ok",
+      "characters": 1394,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "10f322a1aaa5233c8e35ef0369c28e772b42ac42b80c0c774830801c9b91e20e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "113fd087db645b93aa66f30a64ec3641fda049ac3adb464acf61ed776b91781a",
+      "status": "ok",
+      "characters": 504,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1164b6382c4f1a57ba6bc9b0a8c542bbd31a2a081e5f0c490baf3a22c753069f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "11d6e0649850fd39f8b8bd32a799abc4043e00e1facd75932cd3227fd9046342",
+      "status": "ok",
+      "characters": 445,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "125342c146e691557b600bd558271437d570b9a9df3ac55a3be409752fe6a94f",
+      "status": "ok",
+      "characters": 245,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "12b5a6a1e4f074acce89ee18ab16651c622b361084af302513da0d8252bf1f4f",
+      "status": "ok",
+      "characters": 425,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "13c6911647c215139e36bbf082bd75daa28770c1c65a92334354cc3a89285cb6",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "13c6f2bf8a0e687f12e1bf604a871aa1fa3ebc186e017687f2f1ab80c3745994",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "13e6a97a26de0792ac77acf18cf7f313bffbbfb9cab5fef217e4bdbcb1449955",
+      "status": "ok",
+      "characters": 1025,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "13eb9f16da8270c3a6404a7adee352f13fcfebf1d03f3abb99a94d066b270c54",
+      "status": "ok",
+      "characters": 854,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "14075c83fa3658c04a650af32ac3f456cf8330c139538ed0eff4164d2eddd45e",
+      "status": "ok",
+      "characters": 243,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "14137186728c9fd706ea84f164523a4d6be208803a1f3ec75fb983bef79e96da",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "14fcf00f424c922c21b4fcfd0f228ee51fc4748aedbd9ef1847d66e610a0de98",
+      "status": "ok",
+      "characters": 1678,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1514dde281aecbcdb8c08862029c0ec5be051ef8fc886d124f965dfccb2660fd",
+      "status": "ok",
+      "characters": 35,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "158c1d3c515b5c02747107e8d0098f8b6389a8e835076787d3f4f07adc14ee0c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "15b4faa3bcd0020a7bb9d70717da7ed86b48c4d612fd002243741ee7321ab1cc",
+      "status": "ok",
+      "characters": 180,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "16eb4b6fb40606c4230151396a0c71ce609f368c6b454ef108da8afb14098be1",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "171d3997cdf86eb546903736ba4ce99139f71d9c792a3767aa21b7356e92c9fb",
+      "status": "ok",
+      "characters": 188,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "172d56d46229dac11dcaad2b31bcea9d368fec5f834a31666c891baeb8c0657b",
+      "status": "ok",
+      "characters": 92,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "17815b0d331f160953e23439de93fc5e0ba2df508f54f3edd6c1a57cfbba026a",
+      "status": "ok",
+      "characters": 545,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "180b156098737e8102a818a01a1674231e73381f6b1b09c5f4ab75eed5717457",
+      "status": "ok",
+      "characters": 362,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1851f16aec19774c47a6415ab13f23257fc6bc46f8e8d70cd26b616c7c1af07b",
+      "status": "ok",
+      "characters": 429,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "188168304583c5c45893fe217995cef8d5c3440b46a13be1e7fd2e551efa64a6",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1916e3c0593568d060f38042c7530687023e6b93c289de64f8d97d9502927bb9",
+      "status": "ok",
+      "characters": 1329,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1939819244488b3aab2900c1dfe0f7fffb4a621a4b8bb32362aa3d23725eddec",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "194333592ff9aabb9cb9493075130031f666af40f801faa0fca000115d4dc672",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "195d83425e9b817d69d3cab770586607bda1dc29cc7791285f574ea0e824c157",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "19f352431514e6ce52cb7421cf1fa929c62f9a5a1eb5ca304376d21878ffcf5b",
+      "status": "ok",
+      "characters": 516,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1a4ab673cedc60afb1624d3312bb57ff3d67bc89dd666e88391dbe44edd91375",
+      "status": "ok",
+      "characters": 1,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1a4d2ab38059b89c534f57b63e758280227a5a7dc33f321d62c403a6ba2149ba",
+      "status": "ok",
+      "characters": 10,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1a6114275080913f2afb07df508c702ef164882923651f0e3df7f57323375c9d",
+      "status": "ok",
+      "characters": 686,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1af4a5ed0b442b95fb7d32f78f9584ab0c0cb9c3ac0f17236839c6686825c67e",
+      "status": "ok",
+      "characters": 342,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1c4678bd4f75550e7e361b4717f77b1e45a97ba42b05995eb3e822e1a0b329e5",
+      "status": "ok",
+      "characters": 816,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1c8dc3a03356834176a73eab2b877e3602f62b9d3b9557a98de0a0d4bcc7a941",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1d8810d43682123158a0a6751927963ef1499eaab25d97dbe50d947decb5cad0",
+      "status": "ok",
+      "characters": 788,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1d9bc4c359062f3397938054f118c1e6359818959b4842d87961995e57d3e697",
+      "status": "ok",
+      "characters": 81,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1e3b421cb1879e469f17afbd2035f78be26fd6010eaf8d0cd8b53ff98a1325af",
+      "status": "ok",
+      "characters": 1203,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1e553c664aff659cf69f003176c5e61f5e06e0d92b4d733002e8e32e907137e7",
+      "status": "ok",
+      "characters": 137,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1ea69d46dbecc7efc54a2ce7c35ea5772d4cd842bd6e8e5f32c6196c9761e241",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1fbbbcfb1d76a49c8cf02e6440874b6ea18f2f322b848f29866100346d3fc5fc",
+      "status": "ok",
+      "characters": 48,
+      "detail_file": "OCR_DETAILS/batch-001.json",
+      "error": null
+    },
+    {
+      "id": "1fd72ba9d4732c44c7eb0c3cb8efb3f52fdef0a78a95511968ebac6a999e6a35",
+      "status": "ok",
+      "characters": 1909,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "1fe07496507e2337bc6c2b1e7134b762366d1844c6375be07a5200e090a0f5a7",
+      "status": "ok",
+      "characters": 663,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "20338eff60c5e9f11aa36afe1076dc752866f1974893f04d1d220ca584e78b90",
+      "status": "ok",
+      "characters": 245,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "20533dc4902ec5e8ffc2dcdbd980fb56103a24b686e98528798213f157e9fd19",
+      "status": "ok",
+      "characters": 382,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "208a69984619d729891a3c0626094fbdbf011a7c2884041855617036e836ed57",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "212653610f45386a51e9f979771466c60a8a3268b1849c8bf19aa229f55f4b87",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "220310fa41fdd2abd0fd2ec03e70dca00f4e1f42982a5ee0d324d8a7d8a5c816",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2275ed470370105023dbd48831d4f29914df7560727b12e76571a23bdfc6badc",
+      "status": "ok",
+      "characters": 45,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2382a8f9c3dc11ab7b51ad1a0dc6f7fd8e8d9184866e1ff2a6ce1630d2f749ce",
+      "status": "ok",
+      "characters": 106,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "23aab8365ab87ece4696ae752578457e34b84acd0df4758b93fe2c728a635553",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "23af989c80ed7dcab18bb349080bb26fb77b4e78104abce445061bb422cee8c0",
+      "status": "ok",
+      "characters": 915,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2446ccb1c665930afa6940890e5008a23ebe0fd8dea0017296556b808aa4ddc0",
+      "status": "ok",
+      "characters": 197,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "244c0a5f55f883ef4b7798259ac808e87ba4b26e37dc45755f5116e3b79a6e88",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "25551f372843bdafd17c9a844e0bba8484ed64de45d1804ca1afcdc337207105",
+      "status": "ok",
+      "characters": 38,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "25981754b6abed3c19d57fd037150ff890061ed852d50a758e3717a41c7e03b1",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "25a1aa95312da1421381d4c5513213e288345193f357f6a65ecc0c346cc6671d",
+      "status": "ok",
+      "characters": 125,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "26495877b399380f6a1fec69f4461c02d599a2bbfbd215d2fbd192bd36fb0c9f",
+      "status": "ok",
+      "characters": 336,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "26b527235d19272b44d4302712ccc6e50c01a471556999201ed2d97e917112aa",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "26e736eb8b7fb54b6fcf9a681bc7092aed59ff711acff4886ce668383ad0d060",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "27daa08ad427584b88e9d0702d114871373d3195b1fb340d0fd5b8e18dd7f840",
+      "status": "ok",
+      "characters": 532,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "280726fbd9bb57db4bf5993f389054e2791746ce57fac6f1b3fcf26d18fbe78a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "281cc5d9634653b7c2a28d1a8d5117ca12845e870e0a5ec3e9c70da2dfe63107",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "28bcfb1aca85327fe5939be43dea3a997c8b9d48bcaa1c0a8b8263b6736dc081",
+      "status": "ok",
+      "characters": 522,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2966dc90adae842159f8ba6d10e45276cd0e7bc3e7b0ab8786d60372e089b435",
+      "status": "ok",
+      "characters": 296,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2a0d8d5acd7d198dfb768ec220f3783cf83194f004f11d220a0c682afc92f768",
+      "status": "ok",
+      "characters": 3720,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2a12cf370636d0d482ebfe5daf604cc42f252e6ee4f1f922f3fbc96067ba5d20",
+      "status": "ok",
+      "characters": 2574,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2b9a0228f96d510818d741d7fc5a9ec2e74b3d4510d80ac28f0e8aa507cfa78f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2ba62821e96822f0415371ad893b71df5505f592f36757c8e7d38c19044b5b6c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2bd998e4503aaf68c853be2217590a4d6d72287aabb098265d95bbfe5b1b535c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2c18a4ac9802615178c6cc8022e00b9248adad7f08e1d998080c6e5e4f032ddb",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2c79b0e664633593338703a98a5c95881c19af3058ba3b5c6b79eb48628dc094",
+      "status": "ok",
+      "characters": 254,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2d38cb1a817e9b88c1cb5060076ae8727366d77213f986d0ba1730e13959bd40",
+      "status": "ok",
+      "characters": 164,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2df935453d7bfa6904d6ec21286198da141fb40594697cdcc8855b2b553e06f0",
+      "status": "ok",
+      "characters": 684,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2ecb95b8e287f2fe66b8508a0283b982e655760e0c311154c9fb5e44b9746aa9",
+      "status": "ok",
+      "characters": 412,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2ee0cf18ffb696b6bf4da3f13dc8f0872b45d94b6e7a13d21a93becfff530942",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2f471a26a88fee4a5084e3b0ce1ba12df565e8678daee2ba48b114a044a24d56",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "2f5047ce7c1cf1db16fb7f1ac24ea84c739f2d058a13f7283040d9052c4dc3f8",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3004b7c58774c2781ba30d054d11aa6df6e16f8788a9dd843b90a20874d165f6",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "30cb2883acffd25828cbb8ebaeb8dc5fa0e43933e2f69993e4dee15a68ba0935",
+      "status": "ok",
+      "characters": 564,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "30fbf14a6593a2cbb1b1a258e2f865f9f995eeebb3ec2ef700a7437a833dcc21",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "31236abde63109625017dd1eef3a19c9d24f3ac3b7bbf240d9ec393d3e2092cc",
+      "status": "ok",
+      "characters": 1543,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "312575cbde9c99c4ede438a00a08d89691b2f1f75c101fa1a0add7fe92e6951e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3186dbc8d3a3909dc0c205680bf8fa1774d1b93b20e5487a1a9e1fa25c6a5cfd",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "31b94f1062c0497a408150bc5cd98d006f3f605bef39053d002baaa6f2772d2f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "31eb6e404970339f6ec8b265a921a1d18fb346e633bb4d4180d81806a2130caa",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "31f8f2d4b6d9dcbad9012e958c7abdce80101c6b98ff57940b54285972c4ae36",
+      "status": "ok",
+      "characters": 313,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "31fe4752a248d961071d45f1d3bf1b68343e9843c629b6fc0eb5969677a0a3cd",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "321da436a9507f7976f49da4f5b7556af53caa823d0fdb9c7213c042f6f0b55a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "32510980ca99c0b45e70f9d9932a1b8029279ae6d30683708c5d1ac488dad5e6",
+      "status": "ok",
+      "characters": 280,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "32b8a4309b9123ddada3ff115b63be341c35ae7077111efffe6d5106e88e923e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "33b03ec09d9719a66713b3a23b2a9e4c44007014e70e08e50320d57d87a0546d",
+      "status": "ok",
+      "characters": 37,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "33d3a824d355abf692b11263e711869715fc19bcc783422efe8d0c618cd12764",
+      "status": "ok",
+      "characters": 656,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3418ec7095e706e4797d5d4f03eae199ae326ccabe629b2023ea0af548467cfa",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "344e170453d0801c07183ff8b2b5f564041ca01590ae8dc66ed4acb025f19848",
+      "status": "ok",
+      "characters": 588,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "34943f3ff9b544752a2d7c05ec9f97ca99fa4bf4796851a5e8adfbefa1c840ee",
+      "status": "ok",
+      "characters": 1172,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "353a99b4a7209b5ef7ce9febfc9832005a4960ac1151cc296e04ae8fad769570",
+      "status": "ok",
+      "characters": 507,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3545cf10a1b51951759a6aa527e672761857762014028dfd50faea8a36546ad4",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3580c41aeddb52b55dc25b3e1701718fd97da4a1d75014e0ef7b7f76422b2f22",
+      "status": "ok",
+      "characters": 243,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "359bf374f796faab3dcb80319ebc92f90bb82909e0ad559a9986fe73c71c1d03",
+      "status": "ok",
+      "characters": 692,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "35ff9eca4956f07b3fff7c7bf54d5b41754974232703fc4387fdb8a220fbd7d0",
+      "status": "ok",
+      "characters": 999,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3661b91b50f4c57b4e0c866dad57417e14df3f6b7fb82eb765ec6d42cef89add",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "366387df41cd2dccf25934c8ebe7086864603b869fcb128c4775f033556df6d3",
+      "status": "ok",
+      "characters": 1442,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "36ec1bf0ba0baeb3d02bf80d696ba2eace1ce8fc835f771d69b9d13e9cee0576",
+      "status": "ok",
+      "characters": 37,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "374f21559b85c23bf19c57e77463f318b512d6cb407e0c29b6d6c4919b712aa7",
+      "status": "ok",
+      "characters": 615,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "374f9592770b0fc1930e418592fd6b5c9021580421f7e5ccb306acacfdabac61",
+      "status": "ok",
+      "characters": 611,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "375498cdb42d937793578cfff7622acb78e41cac9deeadc46cd247d2afd35ad1",
+      "status": "ok",
+      "characters": 434,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "375d2435906dc1d9c23f605c8d611859f9566659075ac526c47d5ef2bd5b5df7",
+      "status": "ok",
+      "characters": 2238,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "37994bab2a6a4cd65249cca534ad6fa9e4c0a92387e2b125474d2d42ebfda14a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "37a62635789bb82dea0b73fad19f338fc4d55ad97562f18bdcba919afbe34a66",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "37c256eb2b80a517fa12ded902c602dd2e10dd5d2fbd339d0c3e580de4ae8de0",
+      "status": "ok",
+      "characters": 1080,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "37c68ee859f10c82009f900aa3d24d2ec7f66aaa0a387820b117ecc56893d591",
+      "status": "ok",
+      "characters": 447,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "37de5c74ec953a5dbfb4bb50567dc8266c0e46c31575e6360502705f385f634f",
+      "status": "ok",
+      "characters": 619,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3807cfc6560790f6bfc48a4857a1c420651eef5a0aa0386fa33d0172ed830cf1",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3808c1bd0cd42525e84c6bdb3abc63d2f902e6540989822068f1b2f456bfc248",
+      "status": "ok",
+      "characters": 1094,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "38462ad6626d945e95132d8cfa88ccb1ee39d464083f6e21ad082d582d9b537f",
+      "status": "ok",
+      "characters": 786,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "38e1c411068427c58790e29a3329c4ea151e26d0edc9dad8cfe2c4577315a293",
+      "status": "ok",
+      "characters": 869,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "39c26016554895c3c90ac7b756d8a49847d1e0f9287bb52ebc75edd01175f861",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "39ce22e3e57ac3e65da897bab6f929172a1a117f27a18897c5b79d054a5c3f23",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "39d67902e660fff366887ab9c1476c679dbd89c9838bbed319e74583e112fbd4",
+      "status": "ok",
+      "characters": 1437,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3a2a0418f8cd53c2c0736b9a67eb67993184f4c19d553fce5efae9adf547b7e7",
+      "status": "ok",
+      "characters": 1467,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3acbaa976e2c76f9c76d469d2f07d883e63f308505528e1f7e1369b7104f816e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3b6a42ba85aeb5cd1adf25f8ada2293f5b5fe756c1b3b046949f1b321c5a5ecb",
+      "status": "ok",
+      "characters": 392,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3b90c538025736884c70684f96c0dd23affefd41a6195ba98eba915b417fa44c",
+      "status": "ok",
+      "characters": 510,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3bc7fa1dba96781ed2c6b74cd45074fe3d9e55da79cb4a7973c81947c027b197",
+      "status": "ok",
+      "characters": 26,
+      "detail_file": "OCR_DETAILS/batch-002.json",
+      "error": null
+    },
+    {
+      "id": "3ca40c7c9050113ce56e972835a4389246242cbed10cb618e5a76b4de34f52b7",
+      "status": "ok",
+      "characters": 1090,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3ce1416748ce9fd3a42c63a975332ada054039a8c103df67abd932958be02f76",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3d05482eebc53bade06d69d2a49d139c1508e248ebf0d5b2048a822679805c32",
+      "status": "ok",
+      "characters": 4303,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3d66b54387054cdd1bf0b9fbed01ebaa8e6f6ba119407618e04dc045b4501055",
+      "status": "ok",
+      "characters": 216,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3d8921c65abf92b9bb774768edc90d5bd37b855ce0783f55f02bca6f8b0076ac",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3d959cf08a68351098c298bc5fb229d095903f601eb4faa7d9b2aac07e85ecee",
+      "status": "ok",
+      "characters": 794,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3da5dbcc71bbe700337eb90a12d71b109496195c0ab30d479ceda2b7af6df0dc",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3e091fedefca4116a0c526c3b0f822029486ffb25c5558f9d0931ee28d918790",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3e9e57bd949d6ff86e59d5782aecb6d5fd2401174b6e5c4c2cc651ebcebcbe33",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3eb7dc1574ba5acdfcce3c998e366550ab7a117b48d0f54a1071af011b861501",
+      "status": "ok",
+      "characters": 195,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3ef32f3f82bb9fa265e1101a92096cb01ffc9780b61f91acb503576595e4420f",
+      "status": "ok",
+      "characters": 35,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3f0fdab7e03a5daa77afcc2cd0e4227f71abb89afbd5f51d739a40dabb50f3f6",
+      "status": "ok",
+      "characters": 2320,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "3ff72da20a8d3e554d97bea8e2106a65346484727a5f78304cc8c9a14e3c1dfb",
+      "status": "ok",
+      "characters": 157,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "40eebb7883caa72906a068807986e0eb925ee1da71bb3a60bb7d15a59c6a80fc",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "411b28a165dbbe756944556920a1ffd259e77f4d87623c1b046ada85b07386ac",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "41fb92350ce86b3b52d6a4293fdbc5de0d196c0a6d3456cbc7c97a07cb8c6b74",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "420ab5ace6ba0ef44134a0dbf1e9bf0153a7ea37d11482908e8a857c274f275f",
+      "status": "ok",
+      "characters": 12,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4294daf464c653992e3df1cea6f397cb93d694c6e6382a66d97df91a9e65f424",
+      "status": "ok",
+      "characters": 370,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "438652571f1bd9e9d12fcdba676034e28ee0637fe9a300ff82d3a30624db75a0",
+      "status": "ok",
+      "characters": 678,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4449f48cc8c318caa5660c7eeb00064d4e5391adab962fdbee4908750c9cadd2",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "44d5bd1bce1707a41e2df5e88e2a2c849fdcdb8afa04bef53075877c8aa33ad4",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4516e4cf984de3f907394fb7336dc20f8685e84e5d6b17581023c695a8e22893",
+      "status": "ok",
+      "characters": 145,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "45ac7b405e9d379e0453c33cd9456dedd5913222b37e7f0013286b58696ca97d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "45eca0499452da586b0374931019be5b64847c421a8e63b0fd2a599bd5f76ab2",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "46137372f7cd5cc518d36a37e0a8e9d17beca623b8488e29968ab351aea8a8c1",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4673162be223dbcea0fdd1f0d845e8b98120b6d5cac8177f7ca462127ef87d8f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "46e11d5e89dce2b550535bbd5fd1ef2d718c59060af894aef517ef20ca2a9014",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "472399a8bec01f80244febc886014413421bcd471b2606d3fe8e688c2101771a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4755de58fdfc4720ea1808af74d289bd9b6f3c6a2b53269848c5342e90a3252e",
+      "status": "ok",
+      "characters": 406,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "487dd2e781cbc8a3c24850615d4c0d82ed669184d6b3fb2472aa5a2d53f4e8d5",
+      "status": "ok",
+      "characters": 219,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4916120ca00babf1a78bc8ac3c4efe92c33c41e3131f4d6d77ad947e72bd3288",
+      "status": "ok",
+      "characters": 665,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "495e1d3f45a69b5701186d41a5fabe627e645ebb2bed6cd8e3f195bd23bd1c81",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "49cf788dd69006efd0fffe43ba8ff596e372c245ceffd3e78f37d7e3bee47069",
+      "status": "ok",
+      "characters": 427,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4a31c545db3b845e1d9098b8f6502a9277fe07eee3dcc2cb3cf2302d76bd14b2",
+      "status": "ok",
+      "characters": 828,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4a34eab01b6e7769a4d6923f1084a1f3118428095cf9ac6fb536cb890bc5b715",
+      "status": "ok",
+      "characters": 175,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4ab18f20b0d3cc8e45728ddafde71cc9bbd01ff5b5eb1dc0cec4c226128bdfae",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4b4788feb9ee3cdb9f886d6f21d5f517e34b8af18f98f7bdb2cad0695ef9ff6d",
+      "status": "ok",
+      "characters": 276,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4ba1446286b597796f0daa1423209d9faa758c2322d032864b7f4f91ce8917f7",
+      "status": "ok",
+      "characters": 4998,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4ba6608265136ca99aa3faace7f401fa88d88057192e1c8c44224dbaf5fd2ef0",
+      "status": "ok",
+      "characters": 18,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4c04f65f1cacabbadc12fa03ee5aa40d61788b493dd993f3c784cc6ace9627a2",
+      "status": "ok",
+      "characters": 18,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4d5b63659f76c56eaf07aecaee588c644a3447537aaa8ddd820425e76e493aa0",
+      "status": "ok",
+      "characters": 346,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4d99766034fbc53363fbfa52667101f939a4059727f26a30c40131ddc88b8019",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4e7092ae226d04d2e0f0fb4376fcf223581ed997db50e3c9d94dba075e4429ba",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4e73aa54f8123c6c8a6b6f44c3d5c61dfaba825cfe2591b5f578fa00025301ac",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4ea16f6fb5dc46958bc94d656ee6bf2f4de6785dc6b970ccfd7dd68a87056bf2",
+      "status": "ok",
+      "characters": 524,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4ec103de0cd71ce9e4f8f752c5afbb5d79975fe7ddf6a2204d351f4a323a526e",
+      "status": "ok",
+      "characters": 244,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4f64186e2c39f95017c4c6767a8f22a3a2b2a591803f17c36a564d11c70a53b8",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4f702cf59b4e20bd6d576a0e4e7e22b64801b7198f6f01dedb169f1a2d6ed88b",
+      "status": "ok",
+      "characters": 123,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "4ff013d93db71a5f447df4d6757a2e0bc0d17f77457b2f1f93c7916acc7bbcd9",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5004d49a18cb4a3844ce76f2535effbc6778cee61f71768345cf5fbae2cea125",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "50c111c92172cf27a771a990cf7b51f3d6d5783e9ad82c32bd4f1fec2aac0934",
+      "status": "ok",
+      "characters": 232,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "513fde230df208bdc33066da2b605488e9b1a52859526f9acea5b11fd044b635",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "516661881cffcd6d7ffd96bd6eca5ad617483a4da5a4fad3bedcb2df6a7bee40",
+      "status": "ok",
+      "characters": 4,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "51d3a9fe7a9132ef49b4760477530e5a9d8bda623f1beacd2166bfedc45c6507",
+      "status": "ok",
+      "characters": 2005,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "52135ad4bf9fd88845c9ad077dbe466c4a006448cfd68ab596514530d7a37103",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5238540c921e8f50b2812de691f4631cb2124c90097e7205def37a317d5285a8",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "52632dc56cfd08335ed4e474e9fbab62b1e85cc5167109d1b5562b9a25335483",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "53386bda7b725e904bda868bed16f60340df096103700e582ada7356ccfe134f",
+      "status": "ok",
+      "characters": 584,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "53c7f76ea350d4c535e88287dfb66181c2d0a98ec4894b4f05e8b6b8ac8c9eb3",
+      "status": "ok",
+      "characters": 638,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5426551ab4923129ed5114d28a7ff0601641f637085aa84e900aafd1d8952ee1",
+      "status": "ok",
+      "characters": 7,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "54b78d692cbd3f3dab534272ff9e8abba8c0427b919c9b4d31171bcc60fcb6af",
+      "status": "ok",
+      "characters": 1055,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "54e87ba8580a1784568491e02414cd3fe2cf5f8486db962c496538e8dd2f180c",
+      "status": "ok",
+      "characters": 22,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "55911495231b9d3d42eda5e2984beb50b4054f09c25f57de113e1313dd87dd20",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "55e478d08f8bcf5d11ae10334b124051c1951faf6f6ea60f60d5559cebf34c83",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "55f251ad1ffee635a24be47d45973ab4fca1e7ed5f8b77de5791e2ca37ac0dec",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "560c3caea4ad1178954bd756349cbdb184f1df57e593c77ef8baef4ed08f7188",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "56e1aebea31f264cc186dec1c26f4d6b3d8ec7414c6ff0e3c2af743106460802",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "56e8ff081882ca80bc32f0501cece400cf3f6be484ff82e333e05a553445b757",
+      "status": "ok",
+      "characters": 20,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "56ef20fd84eb857eb92e4c5dcbde2dff1604111ecb3222c18efd19986fc26620",
+      "status": "ok",
+      "characters": 7,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "57627e117dab04083b1a85a163da0fd636c3b9793509e23acc9752e8861653d2",
+      "status": "ok",
+      "characters": 180,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "57d0f53c4ee18d2adaa5a4840a8e78c125d01e0f8e445d77152b3ccfa5447f66",
+      "status": "ok",
+      "characters": 568,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "586c04fb5e772c332e3371f9e4e4b5c1c8552fbe68cd153a6b15d216be4dfcdb",
+      "status": "ok",
+      "characters": 1133,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "588bcad640673e5dcd791f75e85875be54e0e5dc4abab4d256cb0a9ef476b5b0",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "58a66c6daeb3c4a3d998bbc463aa7723bf87da6936a83077b50d019c8afb7c13",
+      "status": "ok",
+      "characters": 574,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5921f73547e621383b0fc7f663bd3abaad357c2d19f76ef71ff60c8ebbf784d4",
+      "status": "ok",
+      "characters": 755,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5a0ffd7da8405e1a33bfd688f7172bf49e5dc5027c0fa73ded66a5ea00fce17f",
+      "status": "ok",
+      "characters": 165,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5ac72447d332c8c2a8e91c8709773f091ff138de724c199e21e4ff8fe1334b7b",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5ac78aea5b134801d63dc1ec819199f20b618bf603f7e1655f2421bdc311cbd5",
+      "status": "ok",
+      "characters": 799,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5bb5a44ab84f5665c230b6556b7c84b502b4086c496724371505b2d4a6b220e9",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5c2db20efcd5eff4862c996ce47a9b51cf0c5d73721ec8f63412e142dcb9dce5",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5c9d3ecb0197822b9007f695ef619b4d3cfea17e58ad6c99f43adea2f8f868cd",
+      "status": "ok",
+      "characters": 713,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5d54fcb70c5b527caa13d50c6c9cccb6808aab46c6c385ae11f87c21db47293e",
+      "status": "ok",
+      "characters": 412,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5d90b1eec2c6d9b1e04b1497f1ae7196e849098efb71b02ce358f1ff32ac5320",
+      "status": "ok",
+      "characters": 645,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5daddc944b767e94f52a67b4d00bfeb42b19351c3978fb343019a362064deedd",
+      "status": "ok",
+      "characters": 1078,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5e429d9baf27dc89a867dfa3ae3b1417620f29cc2883d61ac87218edc638f4e8",
+      "status": "ok",
+      "characters": 629,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5e82fed7b2218fa728de88667c5a843e3ebcc675a15a82cd362a8939d139e219",
+      "status": "ok",
+      "characters": 11,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5ef2d42d28ba9dd3307fea60ba96f974edaab58167ac8e4a7ee7c557337731a4",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5f36e61469d2b008e03e19af74c92682718cbac3ededa218de7ba07702c027e5",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "5fdccef9f78a10b790808ca3b10fffd5005a3b74e58b7e9b7d032f82caa9cb28",
+      "status": "ok",
+      "characters": 800,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "6023e0c42999bc7d996efa2b8aa05d0eef7334ba9d5f15ffb1b93ca5522cc213",
+      "status": "ok",
+      "characters": 262,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "608dbef30b75cfd1d4d902eb853c9753de4a341858a25bd0fbc1284d79f023a0",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "60997a18f1b5423599fcc1ca7b52ac3a0292686a311cb1c984154122975fce44",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "61577b5bf9929d8441bdc0dc7da5ab56e415c4ebb1ba112a74107720d63e1aaa",
+      "status": "ok",
+      "characters": 424,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "615baf31bc1b4e75d92f0be107a9b461bc730da90db9a1f4d2bbaae1e767db33",
+      "status": "ok",
+      "characters": 286,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "61754ad47f785a3b33d9e60aed01a29fa06aa06dbad5141c097a904c68057368",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "61891803c516cb44e368a272f21be96873f6e7dccf0b4af5fe6ca3f6539545ae",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "618929af8b5bfddb42315d341e00f9efdf287ff02f81b22c72a843e661ceb6b8",
+      "status": "ok",
+      "characters": 518,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "61dd2eeb61c02fddbf904849b56db693064215097baba358105e5cb15f3a5a5b",
+      "status": "ok",
+      "characters": 188,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "62346069911bf518c62b9d6f4f8f9d6a3af625087e01447b6b44ffda53aefd74",
+      "status": "ok",
+      "characters": 70,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "625e5ad9492bd5e1cfe80148a3c71d2bd43002ab77d59fef20fbc4d4ab083783",
+      "status": "ok",
+      "characters": 421,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "629199a8bb4597122a5eab10ac14667dd24521701eeed8ae7bd718a8ce7a4c44",
+      "status": "ok",
+      "characters": 19,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "62f79b53783ab771b3c3c3c4b1f216cf2a969ead8270ca4624a9337677ba67dc",
+      "status": "ok",
+      "characters": 643,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "634c550edb2fea2eba6c1dfdd23c46e32d2ed907ea718bc1cb616e86c80e4eef",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "6357aed986b677c250b7c7bbe78b17ca47f69614409ce98638b5faedc7c4c84d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "6367189b3089bd206944b7ae09e17825555eeb273c11eb332847e7dd45d2fb46",
+      "status": "ok",
+      "characters": 399,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "6388c4c5598585a65893e863fea2ecebbdbf5e427c5955eb39ef83f3e6cc03a8",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "6390226bd4a9df86a5077eb963078fa16beea08932b690875fab008f61c5d213",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "646aaabb752a3aedb4833ea9962f6815dff786da7c886b7d32edeef433651b44",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "64a4f66fd7bb887d92aed2c2ee81288673921ae5dc0939affbeb1fc0affd2caf",
+      "status": "ok",
+      "characters": 74,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "64d9be7f3215066edd914094ddaf144c9acb2507502b330ded127cf6896d5b01",
+      "status": "ok",
+      "characters": 904,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "654a062da2a1843f0c19933230e4a3f1ee227741e7ad2881fc040cc6c3b22b40",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "659991c66fd6c9819519c5611c9db34c2fb3116cfa87861ffd9466434c61c183",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-003.json",
+      "error": null
+    },
+    {
+      "id": "65a7792ff615812bcbf76a74cb7cb523b0b20fd80ee22cddf88f2969e7202c58",
+      "status": "ok",
+      "characters": 3005,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6603c249afe4a0d4a30c8ce22efb1f3cfd81f2bc459c3d2389a884547c4456b8",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "662f400ab945ca2460ce1c8434b1d4b542550635901a50f3e5b9044ef09fed3e",
+      "status": "ok",
+      "characters": 1011,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "674cc41cd644118b8307338142fa09e8d14191f9e16286921f261b47f308d739",
+      "status": "ok",
+      "characters": 2309,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6784c812a27a8ae3a4be1ba31f228d8d4582c1194bcd5819e87a8b46f9475344",
+      "status": "ok",
+      "characters": 373,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "67b671c9544233f0f3293c0f56e0e79a3a3aaf1481a9b3853b98cbd9aa41311d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "68c507d05ece6831d96a21240c73af47b05873e09a539be1839bda27baed7916",
+      "status": "ok",
+      "characters": 943,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "692469fd837fa42e6daab528310c06b84ce0a577e4ce15580adbfe1d48eea260",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6937a70ca193a348b24ba32f4b358c644ab97310554853dab5a0c586230a6323",
+      "status": "ok",
+      "characters": 782,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "695e43bee091421eed12ddefe2ef9b3d9ade4245e690546bca85ae38a67f2d45",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "69a4f31b99cc67ad502f1e2caacfad88257d6f76d6e438ccd7e74b79dc83d4cc",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6a00d5dff9aff56a4ac262a4533a3e553e2d008d773ca8ff47f51d20cd8ea970",
+      "status": "ok",
+      "characters": 1436,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6a4515e1651c7043c16ef74e6e46c97d33b6d34e9671959c4bb8dc3cd310e81e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6aef161a19721147eb77d8e8f206973ceb4491cc3f1c1c22016017b3cc4afdfb",
+      "status": "ok",
+      "characters": 133,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6b197d782ded6c9a3f05281cf836bfeb194a68bb9171cb70c7a11a66f7140b7c",
+      "status": "ok",
+      "characters": 316,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6b4974cd787b17f321b8769f15684f6dd3ee786524aec317fab81df6c3d44afc",
+      "status": "ok",
+      "characters": 746,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6bb46c1ed5ecc9237cf2db7bc45417fe6229e74d8d6019492f85e85a6bcc8dba",
+      "status": "ok",
+      "characters": 431,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6cc59a1d17c2d3a01455cd020130bae11d7ad21dfcdc8791debfbd6ae2a5ddf9",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6ce2e621e2a14c8a6e690a4c419f09b45956d0fa4935c15837335ce935da78d1",
+      "status": "ok",
+      "characters": 170,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6d93bd8aff511f10c59e38f7a55e7408f740e5c3b72a0353a54f6ab8b0b42bdd",
+      "status": "ok",
+      "characters": 35,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6dd68f6665c27bdc919862e2dc694d72a22e14a16e18dcc1ad8858eb722c345f",
+      "status": "ok",
+      "characters": 35,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6dd85d694190ccc6bb45f9c490d467d60faffc0c0e831713f81a126ebb16d8bf",
+      "status": "ok",
+      "characters": 1056,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6e4ae63b885a4ccdf4a0a77eeb329761e0b0d62e799be428829aa3bbb50702d2",
+      "status": "ok",
+      "characters": 726,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "6fe753246add021c0b810c0ece57afb71959fe56ceb067f356ca0db7b9268f08",
+      "status": "ok",
+      "characters": 1225,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "702fd4ff2414c7820e082a21cbf894773cb2cfbf599d1432fbdc55f0cab9cbd7",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7047e855f049d4c9533691000be588d6354e82f21d58f52e9ae1f91309948b44",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "704e75dcb792bee8f376eabe5317c28ff2f2de01cb5f8b2821efec73f5143fb3",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7178a6e1d1a3684e4429e3f3772054fe8370be028408b63525ac3432f6c9d315",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "71ae2241bca0fb99179ad99d5b475f5641db851d3c88055234f83a5a49bea67d",
+      "status": "ok",
+      "characters": 32,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "72607075f552318a3343197cf77c7d577addaec9f774a26cccac88272e06af27",
+      "status": "ok",
+      "characters": 239,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "72c93c2a1ea262cd98e6b1817106b5dd2d2f01d261684e5205bfb86594d0cc16",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "72effbbc1dde64e472ef5f012e1ddc824273ef61f2767d06fda348e17959c89f",
+      "status": "ok",
+      "characters": 528,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "72f5256ea71bf01c0c4d9c08e014b2853a8a5ccae4fd3eafe91f5da9b765ac8f",
+      "status": "ok",
+      "characters": 8,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "735c019e9751fc729e4873970260103ac2624568416b13c08bec0271839fb1a4",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "73abe04881be4f362f76666ee9912221a3657d3b26c3a9abbdb0419c54d54a2a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "74165ed5978ba5573c266f739bdf40f23c87303a1abf82a0087c110dc26ca7f3",
+      "status": "ok",
+      "characters": 122,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "749afeebba486bd084d18760e9fef5509f94ac787d9a12ffe929d5efd9ac6bd6",
+      "status": "ok",
+      "characters": 874,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "74c1e464c1a4ec90129efaf95beb92ee0d2046c31dda8244909295576ed1ac44",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "752fac176dbe1e78e4a03d9b7d49874ba013cdb30b2f810e59dc3f0d985d8f58",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "752fef8b6474699187725b71474213ecd808621c4e5c84425e4489d3a03880fa",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "758ac31f28560dd32ffd44d3cb4da7bde2467338adbec3ede778e5f3c65dbf9d",
+      "status": "ok",
+      "characters": 4792,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "76a3428541dc922175711e9bc8a2ad36baadd8de1812bf83ad0033ffe95edbe1",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "76d1be66e59185d44f7d692e6af4cfe53cbd9d5c850d7b0e10b262e682f6d9da",
+      "status": "ok",
+      "characters": 1518,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "76e21fca8a3342c7032b5041dbb944308562941b42991850b3d10c8b75f496ad",
+      "status": "ok",
+      "characters": 400,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7784d711ed757749f38b02c26399606af03eaa3ed5487e99d1d56712fb6988e5",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "77e6d64341d1d11e4d62ecae1959d0579095982cfae9ba069e59b893fc930f74",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "78012158c142e9017eee8e1a734ad2a6c176791208c1af2ad2a3f6c7da7b358f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7858a71523668449087e2d42850e8f96be31084ab7e1da8eaf59e0ff2920cf46",
+      "status": "ok",
+      "characters": 848,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "78d2a2b0431a1073c3ba9155a414059c1e6baff8ac53c3256b6bbb0ffb6689a7",
+      "status": "ok",
+      "characters": 981,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "79b62c7e668ffc9694eb17c25671e1a6238b51e62453c3e5ec12813d7dc81f4d",
+      "status": "ok",
+      "characters": 3,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7a3c1ccd7cc2e5fb07f75ca38a03aa888abfabaec622e2e8cfc964cffdaa4595",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7a74ff72ba1571d4d8c7e2e20d9a4e70ae8420dd7f0bb0b8afadde6182c2e109",
+      "status": "ok",
+      "characters": 525,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7a9cec30908e22fe9c7af8e3a2c3fabe446f331a21df1e4a386a725320fcd7e9",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7ace5b4218190b3a3824daa7f9462c43a2cbff2a6092d223bd7bc0a661d08ad3",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7b0c9718c5320d690ac0b59cfd92f165fad5d0d0e93316900f71001ed6959d55",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7b9622f8b543ceed93fc62b1bdb21f4439243afe769dce180074218260b80d1f",
+      "status": "ok",
+      "characters": 392,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7b9935e3d04448c570b897eaa797c01b0d46009ccbf7471ec2f58c567164ea29",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7c62fd7695277cda0d35633635ab9ebcc6c36d598f7d2e3a91101eeb8f55cd81",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7d39607c383b8cf3f2493caa4df03866d3a6834c434b375e9a34e48b72c4df7a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7e5301d58e205671c611abe123551cf21428547dbfbb8122c2a3be88aceaef6b",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "7e72284e7a504cddcfee21af7b177ab4d519b35f94b47e7f3003a5f81d66e0e9",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "808708c65700e9c28b9a733ddb4a6adfc6ea26b84dbc6bd97c40277dce70ab02",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "8094640e63224b989902d49bd2399687f28cba84d65b8076bfb1919385e5bc1d",
+      "status": "ok",
+      "characters": 557,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "80dfda22aa4a7a168caa6925f60bd4448e702baac372bb7093c8f394d2c19e90",
+      "status": "ok",
+      "characters": 217,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "8178097c3c6521372cb37c24a1d7a960d74ae63481431f508a1ef42fff1cce70",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "82946c47521afd7c7d56cf4329bdfa970f1db4d15005c3c2cbb9bac36e0426de",
+      "status": "ok",
+      "characters": 151,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "82b429ca9dbe90a6f744bd6d3560fbfbc9b3c582c84199fb3318b91901c91e8c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "82d56ed4f721a6c9d15f16ea8deb3efb0eeacbb7d4b18c8763f93774db4712b4",
+      "status": "ok",
+      "characters": 248,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "833359ec04d2f8c6be9be42c2f108c27d0e7f1d36bee31d5ddf6ba8ad34bdedb",
+      "status": "ok",
+      "characters": 707,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "83efa4d375cadc3c34afb10ba2fda82d9f28bb67582fdf7b12fc82775e21ff0e",
+      "status": "ok",
+      "characters": 687,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "84257b6fbcf65f48e744599217c30f8b5109bb3821febd59f5c8ee09fae740ca",
+      "status": "ok",
+      "characters": 1103,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "846e8d42fcfa0895bff331d4a2ae3326d0edee92e8aec7360f6c1e609a8e1be8",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "8480bdd140a70c57d1cc7f8504bb3243053543c1294372bc0a5d5f249fc6841b",
+      "status": "ok",
+      "characters": 323,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "84d743c674fd0f01a72d6493fa86e9b2f5c43dc25ed54c9f1c4f5aef03ecc45d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "852adf178d00993d1ab7f69715ede7a06d8b5232a9c525e6ea35c562bcd88aa5",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "855410ca469dbf3f2481b167e627b78feb63c59d5232b62b9f397463103037d6",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "85ddb94a807c2808ee55b73071579cde9aee8483e80d3688d7c96cb3bb161d02",
+      "status": "ok",
+      "characters": 78,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "85f4beb87f6d1237d27ecf59930dee9a8f1d02c99dbfc5a6a2591cfd0bad0dd9",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "8626b95ea6897cf7747bbcb160b4a296557f9b9d4c9a1c565d772b41d007fa6b",
+      "status": "ok",
+      "characters": 58,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "865a565d348db757e277e1f799f17f64a9a8f9aac96028fae65e5a637dca744e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "86bb0af831d2bf211e58ca39e56a0cf677ba96548b9a76fff5161b411588fff3",
+      "status": "ok",
+      "characters": 883,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "86c5d7159cda52d50680afe360aa852267ae93d98b936169769c14f32e1819cc",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "86f32473b25a70dfe9a55696bae00cb05b4d29f810f5ccd4372502217319ca3b",
+      "status": "ok",
+      "characters": 450,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "87311bd4f055ad30c79af6340ac54182496dee280e1bd8f1be01aba15fa2f488",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "87e062ad24917d9148e671a53cbd9f68e8f2707207c7e3ff8d4f62851a7a2819",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "883b77c877194c686f6ccf9e7b313440144ba423958e58353da7f631cb6adc00",
+      "status": "ok",
+      "characters": 2257,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "88546d32a8918edac64e1462e59d1959ac7bcb402e27fde0e891982be73e1099",
+      "status": "ok",
+      "characters": 1433,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "88c58e89ab2b302233715624569e5b28ccd90a404801c9c700aec11558c570bf",
+      "status": "ok",
+      "characters": 626,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "89f005e73017fcc3005f0d98f378f5321c5249b9d8f5d71eaa0aac262fe05427",
+      "status": "ok",
+      "characters": 367,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "89f6743fc664e5ac87a72fc0b183d32ec1bc8420182637d177e87bfad11207ff",
+      "status": "ok",
+      "characters": 1650,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "89f8c200c9d241a07071407b7c9e53b121b8d127ecc30630e204306b6c88cf5f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "8ad4fbc8e76f6ce165cf3084a31ebccf56c2dc67923e1b74253dd3752acfa179",
+      "status": "ok",
+      "characters": 273,
+      "detail_file": "OCR_DETAILS/batch-004.json",
+      "error": null
+    },
+    {
+      "id": "8b2c2eef767f1e14ab53a2983fc7a282c0a4f7a7692ee883728d417a973fc739",
+      "status": "ok",
+      "characters": 1350,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8bd5533f2e05c180090373a4dcb20348cbe250c075b8da889cede4099023ff03",
+      "status": "ok",
+      "characters": 911,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8c4c76ca6691e48805ce40f1c865316d9b646538e4a43c41e06994020fe127ef",
+      "status": "ok",
+      "characters": 1234,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8c55fea9163f7fe36614a3f7a352e6a84abac6eca0abe21143854af1f9995edb",
+      "status": "ok",
+      "characters": 78,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8c6f7b42bad8cf2d2bc65f94e2b3b213772b64ca901524b02f12a26fd04735a0",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8d48100f4b57f8da64b3f7cd39824478556125d92eaf6666037efd54b65b60ba",
+      "status": "ok",
+      "characters": 5,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8d6aa9a4fe374dab544f61c09fce008978c35314eb328a7065eacde4e7ed5e63",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8da5b4254f571fb5bde84a5ac0ff67b98914beb9e41dfed0f8cd9725a46be7e1",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8dc2960545617ec8a450fd28703a6fe23cb6ed91237a473bf895a61cf563c7ed",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8e19998457def0b2eeea0078b601df227b90ec48a14c386b126c602a7f2b665f",
+      "status": "ok",
+      "characters": 330,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8e5d8c0f906dd4229867028707fda57f2dcb64e4f3f3d74d7b0954db5f2aa852",
+      "status": "ok",
+      "characters": 676,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8f012248e08ff3df22944592869528ceab7f8ae2cd35f480cc176edbe224699a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8f1819b5cf2f3b6adfce057c3ad8013a337d40fefecc9ac306eb458ad075fd64",
+      "status": "ok",
+      "characters": 136,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8f23540f117434f8b4b3ff5b3ffa856b635bb186e7e3728999dc1e6e7c2ee963",
+      "status": "ok",
+      "characters": 389,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8f2b5954d7d1289c188d3490b01b50289a354b33fa96b06b23b5d7b9b7194841",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8f2ea8300d8b464d485646f1c5cd0ba52654dfe0de8ddb96ec9b6de2f20525fc",
+      "status": "ok",
+      "characters": 147,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8f53a38dbc7011fdb8c606309a471f9b3e1fa32b77cdf48942700252e787a404",
+      "status": "ok",
+      "characters": 943,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8f6ee64584f3bcc8151627ed7a775d17bb14fd52d94ad79a76b9c7061157a028",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8f76a6f39a07e2e287a2b4285f2831ae7b42d82d1938fea3157e88d70171f325",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8f8cfd38233f4363314d79af9a59643da131b86891af439c60fb5eabb6c96901",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8f8dc192ca1bde98798ba984e99471e529a2ea3f30b968fed6a3d7ab01e3d5c8",
+      "status": "ok",
+      "characters": 153,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "8fd810e9ec8719806f28ca759356ae6d05fa550365106fbf6801156612eecd4a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "900e799c5b3875848443abe851e78f156870d795ee3d4312b27c2e9e007834f7",
+      "status": "ok",
+      "characters": 1191,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "903df019df574d465c62d3403e1a9b8f07323f7c43f8bd36a8ef6a3d4ef45ca7",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "90ceda8b9eb492a20866c6dc413b15a52b13ba609a52c98f22388a858697e9ce",
+      "status": "ok",
+      "characters": 491,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "90d455c437d72bddf1d54c216664f6d6dd41b3f43950bc3929af599f89a3e4b8",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "910faa201857633b3b5050ac6b05fa8ab44955fb0c89a52b068723d7765c1812",
+      "status": "ok",
+      "characters": 139,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "911721b324912b7da3db8d19c21521da08aa26bb90669138bb063caccb90d354",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9183c447cf9c98dbe0658cf6010998a484ae189ad5b8620375e383c63b4789e7",
+      "status": "ok",
+      "characters": 552,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9209c3500368f0dae30abe7414c7c9e1d73129812ee7d78c45ff20d3544ac7c3",
+      "status": "ok",
+      "characters": 75,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "928b298ada17c33abbccef028ddc9bb4be6be4d5105d638ae30c9c951c19a481",
+      "status": "ok",
+      "characters": 617,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "930a7769df763d4d4937db0dfb8d9ce3f1f640427178a3341337ce181d202aaa",
+      "status": "ok",
+      "characters": 29,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9345c55e715140f1dd0803e555966b6d0ace7060537ebffdd5b3eef9368c5b04",
+      "status": "ok",
+      "characters": 997,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "938157ba4697acc37e7374b63793c02b6f159eddd669962b00f29cca7600403d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "93ad181c63b2b66a09a8cf36724b293855ce67bb44ec4b61698637b3745ac13a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "93e1d71af44a7776dfa84b943c16146a5e3d4aeb0dd73d11a3b01dcb1e843a1f",
+      "status": "ok",
+      "characters": 1883,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "941544950311a0af7f581178068a324f6dd1fe7167c7bf13418a331e8fb65496",
+      "status": "ok",
+      "characters": 1155,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "94738c35e72162f96a27771ca65e6c2155812ce34fdd95cbd66902e5035d75ef",
+      "status": "ok",
+      "characters": 591,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "94d6a7c115a82a05cb82550d115559f9bd7e6f12f1d5fef9b47895509ba79869",
+      "status": "ok",
+      "characters": 39,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9573594b160d4a52c592f04c28fd0e95456c45875c5d219794b29fc02da06fee",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "961227b014178a2e927be54f2a43651488ff6e22ac0b3a828c0ae55ace711c89",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "962163074b2cd65756af0db4e053b1e25599cca8397818aa5810840d32d2e742",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9628c726bbe31af0f4b8a637ad7ad15f5596c790db3c533d278cbed7c2fbd767",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "962e9b640e38afd0b3b720effcfc72c3e37cab6eab1a55e7e203298c9635880a",
+      "status": "ok",
+      "characters": 421,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "96615232d0bf683beebcc7e29e7d75af50445846f0b59a270c4facb35142b438",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "970b584cb0ff119fccaef0497b45e49fe2dcb4225bdfcea109ba47af7aa8d5ba",
+      "status": "ok",
+      "characters": 720,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "974ceade4d4caabc1c475452e4029e831329e7c57cb0a8854305da6b89d72f94",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "974f67b87b7c5038476ea9d0db44e66ed60f455d8459bea1edafcafa27fe9355",
+      "status": "ok",
+      "characters": 1780,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9762beeaff6eb11a22d33bc2a51c67c9443d90b4663dc1e7e5ab7f604545b390",
+      "status": "ok",
+      "characters": 1886,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9806ebca64413710cf886b2ea8c2d14099190c6a1fe5784ed77f481ee448b783",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "98ad3abf61edf5c554ffe1da58a384a4ffaf63fd9bf03d1c8adf6752e152a666",
+      "status": "ok",
+      "characters": 370,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "98b51fee9243be35a2563cf125b03e890196e9c442b2e08cb6520fe397a61374",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "98cc5c73bb01f10ed80f1803047b12899d0fd9298ac94425eb2d68dda640684c",
+      "status": "ok",
+      "characters": 550,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "99149e6ad4857d9c2f5d285536086d3794db5fc0421475efa3595b31971fbc53",
+      "status": "ok",
+      "characters": 360,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "991f908503b9f85f9367291e13e22cee1c6ba11f0a101befa833affc34008e59",
+      "status": "ok",
+      "characters": 184,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9980cd2690394bbfb4e48f21b3372e398eedd5e4421f51682a540bf11e905852",
+      "status": "ok",
+      "characters": 193,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9a41ba942f93ee8cb4f058a6dc22174d12822b2c694bdceba3adfbc56c4ce2c1",
+      "status": "ok",
+      "characters": 542,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9a55fbd0d8fcdeca0d7cf09b211a031fcf9d2e7d6ea80a7fbbb470b971672303",
+      "status": "ok",
+      "characters": 178,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9a919e08a0013d24679462e4ba0989ead68933ded195995e4734d27f904ce574",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9abf30dcb1a6f777208742a8aa6dc2e41f8fcd9ee2b3b4a6983e2d90177e5802",
+      "status": "ok",
+      "characters": 256,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9aed0b2df985bfee2153577cfc43ac2c486398ffc7280731dbdcbe8770957451",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9af0fa9892a7acf34a883d0121f7a74614add893183357922713add9277db198",
+      "status": "ok",
+      "characters": 226,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9b3585f37b5a6328ce033ff59a5c0017a39ec6d83c2504e1ab7a2cd9813feffe",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9b3d998cc4d2645d2c33240063063e1b430fa715b462758e0824c35c0199896c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9b7a33c94d457b75be61a3bcc9c983d97a464e351b8889591d906ae64c725c8a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9c16a824762f0a6a0d87b4be38cde5c31de380a99ebf7d74069ddd938d3fb803",
+      "status": "ok",
+      "characters": 41,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9c616001a7e05a070a0df63c657488976372aa0665168264c92da6ca127d67d5",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9cc8d4a65b28aa0664c76fd6477ffede2f510b135f848d77a18696b5e1a00bb8",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9ce187b057f61c222a3ff704b172222a60c727442fa92e1ef550add40e208e33",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9d2da2ddf10514d199dce113eeedad179967acce56e616becd57c90fcf232028",
+      "status": "ok",
+      "characters": 800,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9d4c3535e652f6a1c7abac7e0102ce68e4c51033682e6605241398ed77eb7aa6",
+      "status": "ok",
+      "characters": 354,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9db65bda4fe89cb6dadc72886869d8a2dc7fc4969b56800b907eafdd096306bc",
+      "status": "ok",
+      "characters": 631,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9e5094437baccc061384f0155d9a2ea0d2b965c0110267bec493c1d767f44620",
+      "status": "ok",
+      "characters": 70,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9e63a4f839c7cbde992f4be6efbab34d0b8b34052fc96b67f87d02513f2ee01a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9ead91375ede47d4f4f0a9ac0f5672013b7a61f5c3a824aa100399154e36b112",
+      "status": "ok",
+      "characters": 380,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9eca215b50590d1c0d106e6729bc2a32d3e7ca2390cb57f7a962b0e594667635",
+      "status": "ok",
+      "characters": 502,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9f8c1fc460120abae06ff311670f61e8c06aa9c9eda04cbe70dcdbb73b6883b6",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "9fe78f073e6ddfc19373e58a42db9be1bd21a6b1d00c5eb7cee670404447dd46",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a0b059dcd0b084b954490c42a16726ab8fff71cca6d0d56c9f54c6748b0df004",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a0f27f3e4c9c2ce402ebae464d4b8bb2903bc26da5a6fbb3d5d0ac785329338c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a1a153441b7cd61d533e9f6e205585328662c04f1e0a2161d2e9fd95420d2acb",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a202fba237a81c2c47cff758a61d32f93ebca2e60bd8cbcf8409b4f45fb1d4ea",
+      "status": "ok",
+      "characters": 330,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a2045a0fc14caab3f09a87e93b0d2a85d4868fd4643f7ea507afda80ac2e1891",
+      "status": "ok",
+      "characters": 27,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a2428cf41f5d989b6d4d013a8e9fcfc2fc009fdf7cdc1ecbfe14e8e05e3012f9",
+      "status": "ok",
+      "characters": 14,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a27eb7f6c4f2c5d2682a2dd226cd69572e99d5c7f47320de499323793cbb9de3",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a28d4371cdb6bd95fd83db3e58b24f4f6fdb285864c68df1ac1cefef0202ce6f",
+      "status": "ok",
+      "characters": 320,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a2d086f267720b3e2bb102737abbcf2e698be11b31eec1208422446880b23077",
+      "status": "ok",
+      "characters": 37,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a2eed0f0cc7415841f1e592e8bad3d87a2e38f1a6c5bd51b3a91fa94d8639688",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a2f71452cf356cf8a73ce0c40e591a73107ae79ae0a782a50536e370bb7932c7",
+      "status": "ok",
+      "characters": 531,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a36f9c829ef6bac4766c923bb88f068688e5da2a950b30f82b5177e067a6ad2b",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a37102306458fc951321d470a90cca5e90f031907da0764321a90cdbca6e545c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a3ba539a7d38af5f64d9b145aa7963379b06d8a285a1a6d32f4ead1385ac387d",
+      "status": "ok",
+      "characters": 578,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a3dc45561784f59d6f6f446376f4ad214271387556612e8d00344c4dd8ffceb3",
+      "status": "ok",
+      "characters": 504,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a3df403a0ec511cbca4356cbb222f74afe8741ff0f92ed587f365862238f20ca",
+      "status": "ok",
+      "characters": 2031,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a410517038d9010a0612f13c3071eb19e28cee2e35b1ce7db49b364671489c8e",
+      "status": "ok",
+      "characters": 2860,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a4f6a00b4a13cb9baad86c1aa6a5e69c375b9c7a117d5f004a669aa66e2708b0",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a50e359d44d8ff4ddb7843431bf36350c7d519d2e26c49f8731f88b1f53a64b4",
+      "status": "ok",
+      "characters": 33,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a52b2a1068c6cbc978eba3cf71a66ed3e9f752bf57d6817131e56301a49582ea",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a58390c20fd8144164a65b310a5584acbd9d8305148eb06b901631efec3ee286",
+      "status": "ok",
+      "characters": 1252,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a5b83cbacceeae35c68d5226f8694d5d9114d4d1a3a393471805ee786283a896",
+      "status": "ok",
+      "characters": 968,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a5ba51dbc50e3bec342c84bf077b113d31da8a6931a1ce09c323cb6e2ff792bb",
+      "status": "ok",
+      "characters": 829,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a618e6d97457c84384b6a9acfa3f9c8342e182c33b4900f9d6d74d7dd59a4356",
+      "status": "ok",
+      "characters": 80,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a625b82a1b948eac203995a21b57b839bee8b469e1a3aa4d1bce2e4f07b3d055",
+      "status": "ok",
+      "characters": 11,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a677d0eeec5568d8c79728314116b77a7cf84afe32355d93c408c5552b8c5b7f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a6931e34a58b47736bebfdc868b6f05ac3c368fd3884b241c4568730b0164e9c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a6ee0f35cd69359a9d55dc895b0706efe960c97f7c9cc6d881a6a97ebc6005ae",
+      "status": "ok",
+      "characters": 324,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a7c2368362cfed48061048c2f38bdc3332bd23e0083878eb15dad3065a41574e",
+      "status": "ok",
+      "characters": 462,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a7df56f96344e2a92332491f0522283ffc1d482d168bbb6439580731e3fea990",
+      "status": "ok",
+      "characters": 305,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a82066abcf8af7f65028d81c47f1187f426d833c931519bb0581ac46b7e84872",
+      "status": "ok",
+      "characters": 85,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a8782b234a7ed4a4d53db84594e8f8275ae330f3eb32aa4158d933f70dfc1771",
+      "status": "ok",
+      "characters": 184,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a89f6f12a0c8d35ef8a218cd723ade8554f7caca11d704578470b44fafb41862",
+      "status": "ok",
+      "characters": 422,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a8a573a1266a23cf1434c62ac3dbddbad786dcff66a6039fe8e0d0b1c77d5809",
+      "status": "ok",
+      "characters": 329,
+      "detail_file": "OCR_DETAILS/batch-005.json",
+      "error": null
+    },
+    {
+      "id": "a8cc310fe2ea4acfd763ea60e94b44f373dd8da415928ad76c53760d08d101bb",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "a8ee21c4ae2b7d6fff7eb8a59cfd89d0a9b92baae20010f6691081bb496c16d7",
+      "status": "ok",
+      "characters": 485,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "a97fb70714bc0c51455a667048f5bdafb03189813b1b0a7abfe2a7c20eaa9e2e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "a9855b9b199137637c983d0a210b8ca9a79a65ccf5127b67b2c752dcbf3598aa",
+      "status": "ok",
+      "characters": 1716,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "a9a82c62dd2f6923f32a0baacc4ff73d3bf254e33233a0d59a266b86a4dabcfb",
+      "status": "ok",
+      "characters": 85,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "a9e8bc32cc73fb28b953054fb8272103ba11b5a51c1f2f5aa9b0d59956f51373",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "aa5faefbb55c7b2e1c451ccf517faf90e2e1cb4bb5ff5d892b5559385f8618d4",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "aaa10b95e06f3b1cfc0247adbad4f9bc7b4e7eea83d73b09b237c65e358650f8",
+      "status": "ok",
+      "characters": 1385,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "aaa493a7f8848d6ef5cfc7df23950e5d699462679f0fe44618157f8f4065d7b5",
+      "status": "ok",
+      "characters": 81,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "aac62b6f6fab61c1a8865b22d8f7c505198c14b517b8d443aeb8bbcb8889fe26",
+      "status": "ok",
+      "characters": 1068,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "aae393794cb81dc0db8b678d7233b68ece3866a5171ade3e3b259d96b42a57e6",
+      "status": "ok",
+      "characters": 3,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "abbc882537c2f992e5fe189d43cb6a7301040e89faa21bdc750149937facaf04",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ac22a5545ac8c5e1b11c968f1ea0c77464e7347130e0ce8dfd80b46ac5c5c6cc",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ac3b394297b2d189744df6c85ae7c522476bfd082106cd37521e01f84486fa47",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ac3e421966ef6b219ccc14616bab41ffe3c147ac955355380fab42daf8379086",
+      "status": "ok",
+      "characters": 229,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ac51025e6e4f19c85c1cb80f742945834131ebf14b7289654b280f861dafc96a",
+      "status": "ok",
+      "characters": 190,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "acca0b979f3c54501e52dd374310d986dc146a8546da09aa08ec73f1682e23f7",
+      "status": "ok",
+      "characters": 233,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "acce40504cd3dfb41b8a2f6aaa543795b646b6b9510995973e9ffcfb0da4ebe2",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "acfca6beaf93eea1df4bb1bb34851c2d8674333135b008324dff7bd3ab627b33",
+      "status": "ok",
+      "characters": 1164,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ad01987edaa40a1008b8a64fa948718aa8e748dc761cb6fb14a0133d2a5270af",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ad30a6a3be0c89b4a7339068c2bd547bd8f2e89a59414b9f032bda7a813dcd0c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ad949477b608d60118722838a659b941de447a2aaa5bd067b119649fe70ea4b6",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "adf455c3330673dcb18df3af11a83d9a296f869d5c317a3659ccad70d5403a17",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ae510a09e90a4a332bd1c6236d2db10431bd04876b7a9878a5cd8e786b023212",
+      "status": "ok",
+      "characters": 9,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ae855ab138eef5cfb1b1f159a9ddcae6fd80a47f472af63ae4b2b57f7c700e00",
+      "status": "ok",
+      "characters": 524,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "aeb2ee1a70e16721ed95a0dbc98cf56713299fed7f50f8be8df04637df7d7443",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "aef7582bd512ccf964c17beabbfefe5e23df53955c5c99ffcbdb92cd26803a4f",
+      "status": "ok",
+      "characters": 14,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "af0a4a37b378fbfe49866c8c214d7d83b8194e0a3172bb231ad04babf0bce755",
+      "status": "ok",
+      "characters": 676,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "af116d50145835c59b8aa8d3aa585aeec76591c7342bd85f037d859ae1745fe0",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "af11d09b7c4bb161dfe48c1778ef26192f1132425b574f204814b3e07fe8ea3d",
+      "status": "ok",
+      "characters": 11,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "af36aa0f57f3fbf18ab93f807ff29663f34b9273bfeff2c1301e9dfbce5576b0",
+      "status": "ok",
+      "characters": 867,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "af6a2237e551a3a16208fbf80175ebf0ef85dee4e90dfa402564852e571fc84a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "af764344489a45a895379c9c49911b3087385ef0660eae13010f401d52e07453",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b02bf8d67916aa0153701c55e8ebae7b2842fa95f8eaa356f6460f7c880c18c2",
+      "status": "ok",
+      "characters": 334,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b0fbdc42db1d6605ce78ca0d27d4d84c2a8467ea5e9e771a3ce101b9f920045a",
+      "status": "ok",
+      "characters": 965,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b2a4f421ce73197a06a2efcff3bde4d2c3b8d7916a184e8bbad1b411cd0e214d",
+      "status": "ok",
+      "characters": 1175,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b32acab9f4b7d0f9c26275546ec92eb4cec3efcdf9701d5f7c42cf2851389ee9",
+      "status": "ok",
+      "characters": 4729,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b369c7d746550499aab06e137f007c94e5a526c6a7021a71fd3aabf9a81f6285",
+      "status": "ok",
+      "characters": 1880,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b375d02d1b130b5cc7d9bf3047d9d7380751bf9cacbf0680d8b8944305320860",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b581d6a3bd282ba84030e3e1eda897492143ecdb6d3a8bed2a17292ca430e367",
+      "status": "ok",
+      "characters": 1939,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b5c7be061e5e717c4a6ae61e206867d69f09216400b822a990238fe36d02c0f3",
+      "status": "ok",
+      "characters": 250,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b62f9306567ef9211492eec5e6ca3f34f391e8e69b0f42a10b926972415404dc",
+      "status": "ok",
+      "characters": 1647,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b6421730183c0fa98b9c6fc8dc62c75b5dcdb40a62205f41899f690e9595d4a3",
+      "status": "ok",
+      "characters": 424,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b64a7f34bc8997a6ba448a39b4037f01c8ace1f0d84111f27f2c053f7380c1de",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b64eb224f91ac65cb591ab21d4ac791edb018be25b2dee2f986f8e56b67d623f",
+      "status": "ok",
+      "characters": 870,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b6f71979de773e3c4c626fd06d9fe3f2d75f693a08a85cc851c1b6b760accd6a",
+      "status": "ok",
+      "characters": 161,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b78128c2ee2073da3019863568e80431eab2ff804f0a9df4558686f379f3a046",
+      "status": "ok",
+      "characters": 514,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b7b3897586e68fc7837f3750b403b154b7f2b835236eb6948c75c9aeb56e334b",
+      "status": "ok",
+      "characters": 517,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b8ba256aca1a24a042876c1218c9ae2732bd0d840083db720b8b84d90c4c0296",
+      "status": "ok",
+      "characters": 2,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b8c446da5e91e51efd8475db7e7fcaae3559bd5ab5d2afe5800babdb40dfe7a6",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b8ca786179495f3507f25c4795b08f9b2f2a8a9f49236e576ed6088172bbb97b",
+      "status": "ok",
+      "characters": 304,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b941774ea1333feaf711f9db6b20a94a090749149c44e35b57d6fd57e149ca1d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b9a2613f9e74cded8b7dad175d94ef8bb0e0ff3483d52c7397263c717a61a2dd",
+      "status": "ok",
+      "characters": 1276,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b9c608d626281e8d65269e9b7745e290324f2bd84e059b87eff6f0561685ec9f",
+      "status": "ok",
+      "characters": 470,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "b9cbf90def7ede5871a6aac9f430dac19ef3d95e487ee7e06a45e02fc34788ac",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ba29dfc52d8e6f9300660451f395d76f5b0e0ac252f7a00f3e8c9aab60c34a83",
+      "status": "ok",
+      "characters": 820,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ba3839c8972bf2a7489caa1ce9edbbd8595b9bfc86c50d00198fedf933e0feb4",
+      "status": "ok",
+      "characters": 1020,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "ba391c1d826b2ba5ad7a9bcfd561874220ad7ac60edd9ef3f3f0533e4e28ba7a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bad59c7dedc515a05466cddd8901e481d74b6186ead958b4b388507fcfe54c1d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bb94377adfd3157eaf50ea55df7b041779182f8e661b9ce5562f1a8ce57a9c96",
+      "status": "ok",
+      "characters": 99,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bbaf2be822acfb21e619b2c5ef1d5da422793a7cda31f69fb679e429e5c131c9",
+      "status": "ok",
+      "characters": 141,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bbb8ea0bd5b0dfaf0798fb751e278699cc8c8e8aab435e8eb320fef0ccdd994c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bc1e4377ca65d642722063b350766ad5eb312c3275f8d19cc23c8ca1d8b850f6",
+      "status": "ok",
+      "characters": 469,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bc6f63a86c3806959a0b957f48f093fa2f7381696bc7f086bdf1ce269c0ada92",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bc8389e550300d52a0ff86cae29a7986227b1b9a0a2b7828b5d1484dff76b87c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bd0442591a3300f5b2dfa06be59afd7356d86f72776bf65407485ef72614cbd2",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bd2142c9a362bea55485dfee6d6efeed560d01e63d70d36e71b6dbd85a6621c3",
+      "status": "ok",
+      "characters": 1910,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bd2a202ee7f97301895eae093f6df61da0de28e99b2ff0044bb6db43e9f7c276",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bd3cb577aa4f599d3d675a5d2a50ce891fe2abf71fba442cc6083c478603503d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bdd980c2434b66c1b66d1ceb2f21e07aad4760d3f1c9ff7ba7855457aefd2fa2",
+      "status": "ok",
+      "characters": 594,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "be3bd6a7d48bb58a4400544f48c5f6ccb86799bfeed578f9934961d06c03b4ff",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "be8b697319b7265965cfcf999dd2027fdcc35f4dfad05cb0e747721ecf9b5d08",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "becdf8ba0be845fcd9b7409746861403a5558522b097224b2a0125f2b68b58d4",
+      "status": "ok",
+      "characters": 936,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "beea77b04d9a6ef56380ef4bce1b77a2122888ffee7a9241813b049ba9a8e39d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "bef34c879661e0452248b2ab27d10de279c0ffa0c507d24e3bdcf5f5dfcc93d0",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "c00d6a65a1230d42df19753fd61d259ee5b999f8de9dc7744fe3ed3ce7d83208",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "c0aad80b6bc588ff9414b3036e5264541c3e032a94a41a33fdd37b09817df3ea",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "c0e78aab79f1456902f43dea3ba56ff5941bfd54c3562941957a77d265471ca1",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "c11c33f64a560bf4f97473748ce5720272ae5e387aaacfadb5fbab73aa9631b7",
+      "status": "ok",
+      "characters": 384,
+      "detail_file": "OCR_DETAILS/batch-006.json",
+      "error": null
+    },
+    {
+      "id": "c29d4548ac9e7bd1f359821bd3ddc10ebdcde9598109e4d23adcd853bfdc4eaf",
+      "status": "ok",
+      "characters": 4734,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c2d974bd93e8477c6db38ba3725a34665ea00fb0e24cba74fa2f42fee110e65e",
+      "status": "ok",
+      "characters": 6,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c30beaae819870bd19dc49d6fc895b62ea64096063e826efeafccc8176ae1591",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c31229502093ede37d1749e8178df1c24836f1e0453d3b0cae971956f38454b9",
+      "status": "ok",
+      "characters": 1645,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c3899b10e8825c428ddeec2c6abaa4881f0d0f4bc5ae4c58487456a041fbf14a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c38a0e065f9c140582f19b91ef8fe36462da4f9ab58be6560ab0001e5e670fc0",
+      "status": "ok",
+      "characters": 18,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c3d5e7abbdc0f7359ffbc0875f0a6b80ff8934b1353ac8c3ce9077be5e4553b2",
+      "status": "ok",
+      "characters": 1051,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c44389be1461c4e876b3756c2872f57cfb032530938953d9135ba7a334627b57",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c4eab607b672cc2baa1bd64b7c4bc2eb18f618548dff3311478abe08de7a070f",
+      "status": "ok",
+      "characters": 340,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c55ba06715844f8823ea0efe289cbe301cf25106a99e4470f442315c27a6e07d",
+      "status": "ok",
+      "characters": 928,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c57cf4438a5f6a9a92c1e3ce2749c2c9d114024626fc622f7785a374fa009dbd",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c5abcc8edb260d9aa13b03731b207dff851933f0d431a4e468e7bb7d7794dc01",
+      "status": "ok",
+      "characters": 44,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c5ef7b32cc91d43e6ed7844150654764cafc7fb0334426d5fa9b8366d8c1fb11",
+      "status": "ok",
+      "characters": 777,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c63d824df58e8eb0f63299e12840123a9c5f0c9aca87763af9514c13329e6d7a",
+      "status": "ok",
+      "characters": 570,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c6d502efe8d3a8829b903df9be9f858385f5fe615366cb9e4a5d824d9286702a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c6e50bd148d3ffec206ca051800ea0493ce7db476a7784caaaf755eca9410e50",
+      "status": "ok",
+      "characters": 132,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c747ff9852d99d4a6abb708ee4178b4509f40204fe10b6cf81c7853404a7a2f3",
+      "status": "ok",
+      "characters": 553,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c753a058d887dbc102606d53b6438261e90acd50bb742c7ad1a5f9aba9506d11",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c75ba19bea491dfe383e3d8d977b228a46ff179cec332cea5aa875a8d8806bde",
+      "status": "ok",
+      "characters": 558,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c75e50aa0ffd78a32141406086051b9fe2bce6822f984be7a081742b6af15896",
+      "status": "ok",
+      "characters": 385,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c7804019f70ac94affb586f76f70d69f8f99b2cfe790af26e3df05c491cccc8a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c7a2eda887519974ff12699d42715698a1aec37378815df6e0c93cc5bc33f088",
+      "status": "ok",
+      "characters": 1056,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c7d12e67fecb9fdb77e7088dd60fd40f724b373e8c8d430fecd17f3299f73321",
+      "status": "ok",
+      "characters": 531,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c7f2308f643b89e4a37a672af1cf12069f8f7369f8f725617302a67c493d95ac",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c808e45bf849122fb2a137ff2eb7587d102aa33d6fe57b9ab2477fa28cecad0f",
+      "status": "ok",
+      "characters": 11,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c83db56fd7f556ea9907cb6e20279b1a7bc03e341a7a36b63dd91b6c079a6f22",
+      "status": "ok",
+      "characters": 631,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c86bdf149c5961ea8977e10bb8fd734f99228c411d3246c13377712643017d2e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c8a01d8daed10a42d3f9047929e184a5ecb1fa03731207db39a85a7caabc1589",
+      "status": "ok",
+      "characters": 589,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c919430b47d813cc1ac1586fa3a7028585662235578510751a80fa01649f4291",
+      "status": "ok",
+      "characters": 3,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c93f362aa86213bb719bce98371ef96c88f8f6feb17d7f664787b07eb4c2b152",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "c9ea8cfa56b241c4ffd482571ad822301339f9ad10d05535e347f14cded70490",
+      "status": "ok",
+      "characters": 124,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "ca4916bbcc4a44ace3f37cb21163914066c3f844c75adda614bf846969205541",
+      "status": "ok",
+      "characters": 140,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "ca69cab56c63c9db95d628942d47e37c15552e140e8c29f31a8c74f5e9fb95a1",
+      "status": "ok",
+      "characters": 84,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "caeaa359a783c1cffb1c22fe2a61d98f3a719ecf7e02e22b60357bc404dad021",
+      "status": "ok",
+      "characters": 1190,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cb154e6e5c233eec68e651c22073bdc92f6adbf4bc59cc510834167d4037abee",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cbde4196283ebada7b3920cd962a8834224e32f307bec9b7e6ab74c1f05cb3c4",
+      "status": "ok",
+      "characters": 679,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cbe8c1b2ab9abd415aa523cc8609fd593c4b53c702006c5206e58be1e4684b05",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cbf04a2aa06725107a92ff03ecf092b951ab88995a08f10bb371b639524da885",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cc19c0f02707c8f5b37cef9a0f8cdcc387d8731fae1b1f99c8c9f40873844c66",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cc55883003d5d80cd202b964e89f2f46ffaa5b3203a0c199c49298f13ee6bebf",
+      "status": "ok",
+      "characters": 9,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cc66d6f943fc9c9f6b15c07c4c8900275ac93846f70dff277a6050b8be4289df",
+      "status": "ok",
+      "characters": 15,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cc770bcd9b37a3a5bfcb1eea2be84be1c188f27b2d2d7189d57da18a0ab673fe",
+      "status": "ok",
+      "characters": 785,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cc7aee90ad9063004b94fe3b9cb0d6095c51a406da4c2683783f4878e9ead372",
+      "status": "ok",
+      "characters": 61,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "ccbdfdaea57df32c24c32b127ce8426b01247bfcb9fb5b472b821a3f755d80df",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "ccc77a74e40e67ef5158456ff530e253aeda60f0607d33a30108e67b511e0f38",
+      "status": "ok",
+      "characters": 1192,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cce683bb5034cd825444f48f7375da0d01e4f176523283f654b9cc0135da2fa1",
+      "status": "ok",
+      "characters": 498,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cd663a786d44f8266d72107269b390a1ae881d532939291586453476fb662fa5",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cd6ba7d84876d93d4ba7de2f00a5e7bf9ebcdcc040e37816f4ff8eadc9061f13",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cde50662f97b913c8e5858c283a9bb0b3594a970be5ed1c4da94d7c6bcabd4cc",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cdf63e3a4e91ddbfa95cdf55f148a5fd789325e9e67a6ad555b995ca323126f2",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "ce285f962c5a5bbbae0047cdf40d719e80893a1cbcffa7362c9f1aa55eb5776d",
+      "status": "ok",
+      "characters": 135,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "ce397801e6271377f92489779cb4566d52bfe96cdfbe12a9f0ed560cac9758cb",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cebb11a9f8544f417cedc56e1548a57e498afbe197c86b956e1d026fa21bfe1e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cec368831233c4d45c594ca3a8761be9fd96b38f90a083731b567b66e6a611c3",
+      "status": "ok",
+      "characters": 254,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "ceed4e34a4578f1c2287d0fc28c478f485c3f0a267f4a0bb5bb48c8e3fab3820",
+      "status": "ok",
+      "characters": 1003,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cf02444467f3a839751773dd9bf903f0045a0296dacecd4fa2324dd1d7e1a11c",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cf3edd458fa67ec0d448029860ea67a06abd61b78537a6f38e18600bb78b5d5f",
+      "status": "ok",
+      "characters": 5,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cf4079c7d969a72c4f7e8ad9a10d60b2f33f5697800487c6c8346f4ba67a2024",
+      "status": "ok",
+      "characters": 286,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cf4be1b00e9d006afe00a25cb86da063d83757eb71760a5a6abc5edc4073e612",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cfa3f996936f9b9dd0fe7bac47c6afb9f4cdc2f2698383425edb1da8457733f4",
+      "status": "ok",
+      "characters": 444,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cfb4fd25b3e7140d96b09db2644e6e0309858cb42eec5a3a12603e4f26de0de2",
+      "status": "ok",
+      "characters": 88,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "cfbd79eae6e4085da318d8bcb157cf708264942a2e8c201a334c64ab1c4d6d58",
+      "status": "ok",
+      "characters": 1338,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d10eaaf18c0a9eb2c7d974e119b905bfff42197501666eab7be6ada6b7b634b1",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d1253df5776f39e5fdb498e57c74ebdcfadf4b86f86079a79f899f990a493114",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d12bf6852d432a17dfee637432da59f3c01b15d1a33785207fa6c1369749b592",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d13a58b1f8a26f3ed5a35ed5dab692663acd5ca05e3dfaf74ea3f4d5ffaddfb0",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d17ecdbd89e4046ec60cbcfb705d0b691016f64fc7acedbf778ecbd3817f7095",
+      "status": "ok",
+      "characters": 122,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d189a70979dfbccc04d3936ee8866a569873875b6381dd247faccc0df7b8a25b",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d1ad28043b04b31044367a57038aa4450695a59e5bf7e6f5ef4bcaa006e65f6e",
+      "status": "ok",
+      "characters": 1153,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d1c16c834d9e55d7ee839f933d05c920380affd650da65317fb0bfebed6df2f8",
+      "status": "ok",
+      "characters": 76,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d1c975cace03f9cb5aff6b61f51a6266692808cc21f2d31d888feb690b7493c2",
+      "status": "ok",
+      "characters": 613,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d2abb7c1c2e1e349298f8c12b08767e01e79ef9142daab1ff427177fe5263264",
+      "status": "ok",
+      "characters": 341,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d2b1c772f5ca4e4163e9215b541c62dbc97c21f5b59af1b0d3f3812a325d6e57",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d2de0edc56255cd42b5b05b214d8b9006d69f394fb32ddd5d46104dacfce9d1f",
+      "status": "ok",
+      "characters": 916,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d30890e09da7e6b860a3b1a33ad8410afcc047d67d0b3b3957f92d41d66893d2",
+      "status": "ok",
+      "characters": 504,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d321409c92b06d925e3e38affce9fc1d70150262390920ebc77b833c5a594249",
+      "status": "ok",
+      "characters": 533,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d35418b549dff64a35c832af7bd9173af377a253004ce2e43ec483ff3ecfe82f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d390a5b06832e65e95e87b4b193690f5d5e7b7992cac7c09e013263bc1562da8",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d39e6d9edf9d9c1e881d9c2f71a39d83e3bdfc12a7d94134e164dfd6be4e03af",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d3a9d233c65572e2a8cee3a2ea4632e61fdf07e6f24c02677cfa371e1d15dd4d",
+      "status": "ok",
+      "characters": 54,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d43fceedb6e16159a79d454d2727759e20f11e90ea4e7f6a7a3c7893c44c81f8",
+      "status": "ok",
+      "characters": 608,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d4d3910ca96fb7834c8a11f4f1c381b09653b1e6e817a4f31da4276f24d39301",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d50c25c12fa0877f4c6985337411f28159e9e3f5cc6f0e819ddaae4109b8f807",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d510d1fb5b0f4c24579c06dc535015ac75bf890787723211a093b0845b36dc9d",
+      "status": "ok",
+      "characters": 504,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d54bf3a3674386f514d7865d545acb24823b207858f3f3a466692fd69416b761",
+      "status": "ok",
+      "characters": 380,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d56e53f2c4bd1eeac848e8cf93ab083f0d6fbed372414917135248939db3ca56",
+      "status": "ok",
+      "characters": 1996,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d57f537d257b3ebbfd3ecb722f6437e701608dc30c86343039af42c264d82271",
+      "status": "ok",
+      "characters": 1670,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d5e6bfc55dbe91be0dc3f7746fb9a743705458bbfaeec12971a085cb8e2f1c7e",
+      "status": "ok",
+      "characters": 48,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d5ee4bd46856a21a7eac51002a32001e732b444515434f6957e35bbc886ddfbd",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d74ee94e56ce855647a6fd6177880b2e72c09f43b3c6177b7cc6c4ed2937f78d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d75544ca4c86c5e5987d82687b3ac05810e378db3b822034eae77d455a05cfdd",
+      "status": "ok",
+      "characters": 664,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d79a7d1ad892855186205d6fea69984113f2fcdd99357c91503de7e6eceb4c24",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d80043de4c1c45a60e1a864215dbe3287b8033c32a75c7f903d97a0214dc03ac",
+      "status": "ok",
+      "characters": 198,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d87727e0da0da68a1f79b44985fa4d58cc5736992aa2e6015ed626680d39f950",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d87c388684c1c4f4026be9d17c40f563a131bfde429112a9466fcca523200cf5",
+      "status": "ok",
+      "characters": 2293,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d881fa1a92f4b5b31d360b9ac7ac7bd0647939a042f86f5387f68afb17641935",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d89a6737f2be8aa084ea056baf0ee36e71919c23baa94952b5eda8bb3d8d860f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d9044ab596662745706609e5af6e7954ab412415fc1c78995797deeaff651599",
+      "status": "ok",
+      "characters": 172,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d907b00ad5cf9b445446e9751dc5b48647deb1b18aac9af0239303c4c0c4f3f4",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d9b7b9518b2dab245c7eea7a50dd8daaa149472867d30ed596c68fbced6516ef",
+      "status": "ok",
+      "characters": 187,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "d9bec434782081b2c90d67769ff3f6a679fdf7f64dc15aa7a834ba40b7402e17",
+      "status": "ok",
+      "characters": 397,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "db06e67e8b34814e67800b55f10f90a12858a93a7985e0beff1faf8211f8d59e",
+      "status": "ok",
+      "characters": 25,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "db65c839812a634aa7e50e010027ce69f2a5498384035c2c4e7a775e9982076f",
+      "status": "ok",
+      "characters": 1290,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "dbbd64d9f4fe087036cff6e47f51b17a4600977332c82c28a46bf1b817081e4b",
+      "status": "ok",
+      "characters": 469,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "dbc40138ed4b01fbc5b9279130bbef253b0a899bdd932503902a50dda57eb755",
+      "status": "ok",
+      "characters": 3,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "dbf8784ab139f53bbb2185f0e4ff5eb5669f97f711c75316c4cbcec6038a698b",
+      "status": "ok",
+      "characters": 398,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "dc2510562b71dc086888cd24e9e0ccf996278913d1559d79e61047cd484dd99d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "dcc4960c308cd78bf777b27f3fa4c7fcadaea87b789e6f09f3789fcbaf1f4817",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "dd493390e40fbaf95f63fabee771706e71a4c267d8dd533e4ea994f79123bf36",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-007.json",
+      "error": null
+    },
+    {
+      "id": "de17fc55240bd026d3e26fc382ec6a61daf20e473ecea8ffe0bffb373a2a782f",
+      "status": "ok",
+      "characters": 1233,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "de82dc502fc3cf6b84ee3897e9ef1efdac4ede5ed8b0ea52606078345b90c8e7",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "dea112320080f3c30145bcb9451a985054d3828fc30da97808db210cf4536d4f",
+      "status": "ok",
+      "characters": 1557,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "decb0fe05c5b1eb2de12c70fe8f3629129d18117e9cae4582263aba501335f2d",
+      "status": "ok",
+      "characters": 1812,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ded0dfd0c20287a47fdb8e842ac5d38ca45aa4823df2368175916c254861d868",
+      "status": "ok",
+      "characters": 276,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "defa3d89f948f08d42f962ae650b1f45831c7545fd87fa7c19aca1ddfe24c47a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "df02882527aaade4d2db424d1ca300be2257bbfabec36e24edc97da63efe7add",
+      "status": "ok",
+      "characters": 802,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "dfc8031031fd3bf7d09a36124025a62de97c15d787b211647645324afc9b1439",
+      "status": "ok",
+      "characters": 723,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e032709f6fad6586d020c321d793452cd3467638c71bd277cebe3e45d6f6afaf",
+      "status": "ok",
+      "characters": 1158,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e0369ce91a49581cf29507147f9d0246958bf1821b81a3b278900eaacf9e5265",
+      "status": "ok",
+      "characters": 414,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e0807450bd6563947bd03e38d4b37b773b38275bc9caaf5ba12995b4d44cce80",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e096200fb576b3f3d00ff77d4acfafbe93abe88f2d92b7728a70ea012da99db7",
+      "status": "ok",
+      "characters": 85,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e1a6f1a8da0fbc29d348a4080cbc1b4b3b30e11abd94e1c7ddd2ac96030b8cdf",
+      "status": "ok",
+      "characters": 214,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e26f8c7dcecfcf9d70f085fd42ea195184a4ec5f9d6c4f45d5de0ecb382112a6",
+      "status": "ok",
+      "characters": 1403,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e3c1a0dcc1cfeadd468ba2a07549356698dd0bcda271c64256e915a714481cad",
+      "status": "ok",
+      "characters": 1072,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e4114f53272628e93b35432648b863d8f862f2067d3a4a2aff426c890614ef6f",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e41c2632235490900bcc338b5b4147259630ac4ee8503315dc10f2da332d65ce",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e459d54510edf71bb93f1b9d03ce775cbe8357dfabb88f0ddf45dd7982747d89",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e4638c2acc9210639df5a699a9665ac8deccc126ef97f102fc090f04d88d8eb2",
+      "status": "ok",
+      "characters": 1953,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e467d0592a7e586c404dbfe452a8e5ab04182e7e0665b8aadf2377d18fcd78b9",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e48984763becc03d7487ca1a3525f58cf31751eb97cf85dd992a58813ef37c17",
+      "status": "ok",
+      "characters": 993,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e4e22da510bafc6962ddb5e0173d8c42acce7b43a7d5262ab8dd6518e58efdd8",
+      "status": "ok",
+      "characters": 121,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e4efe7ecc00b9105e7a852edaf3f7709de361774f62e113ee5e7c7410c2f9003",
+      "status": "ok",
+      "characters": 316,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e5117be16dfa1127eaaf780dd35acbeed6a42a0edfdedc9a6c7ee0a4f154032d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e63f26852df04283dd41b4bc24aaa0c64d8ad6f1f8dee0db8e531862a24c686b",
+      "status": "ok",
+      "characters": 252,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e685503a4eef7fc6b0338e3b715b6f94b2f64504e777c1edd65c50203105ce62",
+      "status": "ok",
+      "characters": 387,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e6893c31c119f40b5e5bbf3d45bff6f9884d36db5a4bc40b89bc2713d7eb5e26",
+      "status": "ok",
+      "characters": 2004,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e72525876b54008989009d1b639ff32a93c98ee13eb9628d877fabc6ff5b5045",
+      "status": "ok",
+      "characters": 616,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e7e47b00d551f306e25c861d107dd5fe51d429db4561f9b8ecab98828a52b639",
+      "status": "ok",
+      "characters": 310,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e80f827ade671f7378e69da5ef418e16e4d5046f1584e6d5374fa5bc6562eeed",
+      "status": "ok",
+      "characters": 163,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e92bcfd7cba6ff2c61f457f0dd6e8e70cb77a5543bd9ba90df67cb167970ce30",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e9e8e00e23bb3e53c4fdb944410399ffda6382f78ea825cb68c4759044a29859",
+      "status": "ok",
+      "characters": 15,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "e9ec2f0ee647c2eab8cb3b364160ffa7b4f8aac0c5b8f9fea191d53a9019441b",
+      "status": "ok",
+      "characters": 488,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ea06e9004804445df994d95e38731fc4f5b794d64b14d6712b3ac08884a9207b",
+      "status": "ok",
+      "characters": 3841,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ea22c2f1ffbce9501e120458c757dd0f8e0fbd0d2df3798c737a241c58b50892",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ea3deed2af32c3dba3fccfe9a6684107c1e1fde68afa134d019b7ded7fe80c04",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ea471c28605a38aa67968bd946cd271ae59d165a1a58e9a778ea8d235a6fd322",
+      "status": "ok",
+      "characters": 33,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ea729bea6e8a07012f8879f1a2c0babe2d9774f11feda5ca238a530f83a58c49",
+      "status": "ok",
+      "characters": 1261,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ea7736908d8c25a11520f3e817bc8ad5ec3edf0a849cc0885773912aea88c08d",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ea948df5731ac1434e018ebb3b6ef621fb8cc9b625b19414a72fd68e85f2f5d7",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "eb0dc544b9c56b411aa3436c12db483bb0186bef178bfeca87e2297e7714d7c1",
+      "status": "ok",
+      "characters": 181,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "eb4458780b497b9e927ae8b467bb7414705646a2eb60150b6c0150518a0a0a8e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "eb9ff02fa5f998cb2a2748d74a7c623df921edd0b2a45ab8394b63e5251a1c4d",
+      "status": "ok",
+      "characters": 138,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ec0072c85fd56f4f36a3c599693360c7c82fd95902ca272831c8818cbfbb710e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ec0d85b734fbaef3ca3885f82b4498578c9968d0081c2af054363f6d0b137b12",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ec1e1cf6cbcb344e3f8bf6dcbbf3599eb8ede4db5864afb2bc196febbca9061e",
+      "status": "ok",
+      "characters": 336,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ec3150c19dfd103e9bc8df7a26c440bccc0f78473b4462b1a62cc0f998953f0b",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ec62849b3195b66a3e1c1a38f5710edcf0a7baef6c5e82af18eb255e74fa2a27",
+      "status": "ok",
+      "characters": 352,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ecce89ac0b36cc63acb4ee808ad7188737be87c29af9aeba7fa28e0da5d3bb2e",
+      "status": "ok",
+      "characters": 695,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ecd5603eab66faf5805c6f411bb022367c31637b77aae029d4a3dce754fc33db",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ed1c02d08a06880a3dd02166fd96862dca3a51f07073275b3244a137766eba65",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ed587c6a374ef694b10dc4b8ccfcf201a4ce5a2b9c2bcd8f066d12a77bc76789",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ed5db6502becc2af48a89cf728222cb4a15e1d108eaebc56a750207d48f631f3",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ed66dffa047a75e3f4bb63bd7b1abb252daaca79063df8ae9d1f43c222a3655e",
+      "status": "ok",
+      "characters": 889,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ed9c7ada7538f3d7e58410dc08ed8f21ac77280ec3c0f26a3d41a918833b9547",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "edd070daca4eeec0bd01b1ece3402e3f8e6cd2f758f87a849226856c96b6fa2f",
+      "status": "ok",
+      "characters": 290,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "ee88fe66154597761cdea3faa6ee9f809493aff37d1e099c0d7fca4dd6bb8d16",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "eeeea69e8b263a83fbcaeda9640f60419238983e028bcc6fbf81cd34970eba04",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "efbf88f141d6c441d524e7280b2a486dc59fd63ddf9cf69f968d1d2746b38a7c",
+      "status": "ok",
+      "characters": 6,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "efc7017b9f3f7dc6c1d1b13d3c7426a026ca6e5a60e1a57533a561a342b71141",
+      "status": "ok",
+      "characters": 2111,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f062d2f02d51cc109bf339ec0304686c81a731b9ec4a37a769acf7d7a9350922",
+      "status": "ok",
+      "characters": 157,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f0c26b10d7f2f7f10358c4f356678c849ceefa5ed3f12860086d9e51f10780d2",
+      "status": "ok",
+      "characters": 3,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f0c44a1024aecb418d0e69dea31dde48ca6d1ef0246147f8935c35f0c86b8520",
+      "status": "ok",
+      "characters": 798,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f0eb81e7c2ace6160e19fdb9a755d4f42318a80b36ca9abbd07f5b23e8f4fff0",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f101a26def0eef349d19f4951967589baab7b5956793b06f234b5846ac4c1760",
+      "status": "ok",
+      "characters": 391,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f132c5e1df9a72c826a407bb51fb8754111ea8a3718057ab1127af957731deac",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f13f0675581f96858a7e6d534039ff96f06f7cfca3217589009bc3081bd3542b",
+      "status": "ok",
+      "characters": 433,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f141afd2da606e4cddec59bcf9321f7f2b438a88edabd29744b8a16c35136990",
+      "status": "ok",
+      "characters": 1742,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f160b3e7bffe21401aef08a88a6a4501d01d55566be7ec3b66fd6890fe5a85db",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f176e74aef43f5b5c702f65d25e6d40b5a14b01a677b13c3422413ef1d18d030",
+      "status": "ok",
+      "characters": 1005,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f21226ce30e0857373d53e8eee96042de031eb1a75a4356b1b9316033e8ce05d",
+      "status": "ok",
+      "characters": 274,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f299e6070ac3221a0ab4fa8229b80b98087db6964f1cd01695ac10f34e3054d3",
+      "status": "ok",
+      "characters": 112,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f30da7060fb6c641429744cdca0a3f4532c7b765712397e3ed10f2dc6996cccb",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f34813ed29cf4e2497378a2cbb5aad75b746ac4f8d8ef3e228aa6b65b365dc79",
+      "status": "ok",
+      "characters": 1048,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f3df8841f96999870d1c69a391838c9a7252612a0f35928a79ab7b9b77571085",
+      "status": "ok",
+      "characters": 881,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f3ed678aea4c4d6d33aab2c1889716f2863a0d8b860efdc716c6e7822d011131",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f40ec8ca14c8e06c28626e6317e661dd698d5bc5ab007b36d3931716652971df",
+      "status": "ok",
+      "characters": 501,
+      "detail_file": "OCR_DETAILS/batch-008.json",
+      "error": null
+    },
+    {
+      "id": "f42c506d560df633e425a57077a5d92e1c87c8573eb63c0610c042109ebd4279",
+      "status": "ok",
+      "characters": 4435,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f48d029de22e5da4ee3462b11f6baa6bed28cd227b6c7a6f2682b36c93b47cc1",
+      "status": "ok",
+      "characters": 75,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f4cc6e6c2aad007d14d147aa25dbb1164a2944f40e0d5c20213feb9af68405de",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f4cf4ba7e22e82557510667d33f044cb5f202a0b03fccd7a1de142652c6bdb4b",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f4d649978a1b038cf56bfcd107ff3a6f72cb64b159924c4ecbc2f7869c9bed19",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f50b1030f19b48792117fe9fbe8056c2c12913f7b5a7ba19aad68bdb1773b64b",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f53b166b984b25dd90440f0f6be2ba152f970229443f97a77c989ebe4db28b2a",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f54cf438a87f7d393b93b326361333dad552e952aa0a171552738108f40153cb",
+      "status": "ok",
+      "characters": 316,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f61f486421ed593abaaf9618b644299bb0ad570fdffcaae23eb5b29aea272185",
+      "status": "ok",
+      "characters": 181,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f624897320577378149bf438123a26cb203f91a024a8c69a48951ef4173e4dd0",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f66691984734bdf0bfb2d19b6bfcfd3b028211c520d7bb3e6342cc33c2f6e1fd",
+      "status": "ok",
+      "characters": 339,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f67957f74e5c91465cae67d0e68911463f5b5afc2d15de2f8305f6aeef725497",
+      "status": "ok",
+      "characters": 572,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f6b2866054230522c2de6fa01987f3b49a20e98455835e4b8b19ea514d65e695",
+      "status": "ok",
+      "characters": 42,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f7081386e40755bf8c9db0cfdaedfb18f049a5e2e7e160a90b2478b901b1a5c7",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f7144936925536b2fc77de5bae74af4c52a2acfc548c588685a05c66e23b7faa",
+      "status": "ok",
+      "characters": 820,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f7161e8dab4f8616b2b8f2e1377f8b26b9e55e078a0a83c8bfb3b012a9961088",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f761397865eb4fcf90659c3bb5428135a4023811524eeab7eea13cefd810da86",
+      "status": "ok",
+      "characters": 1190,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f7632eda3b1c73fead7b0c12955976bfe920dfd078e94661a8d09a52ca8a5c1e",
+      "status": "ok",
+      "characters": 515,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f76a66802f71e356beaba9f7b2a86f2c74e00d1c0ca3a6056a9594b94c9bcf18",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f77ca35dcabf8eb0d63dc440644a8e57dcf4b4841ff7d373fc8002cb2daabe57",
+      "status": "ok",
+      "characters": 15,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f78550a3093744b0d0e4fad21408cddd3043e94b15334d7caf519af1b8022ed8",
+      "status": "ok",
+      "characters": 674,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f7d05369438251a4dc8fb54edd82c87843b36d53368f9866280604f7deaffca1",
+      "status": "ok",
+      "characters": 413,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f814eaa804711cf872521711697ca94a4d34ae417fd8241e3f05a4dd2fabfa94",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f84bb75599be560e9fd6933ec91a9b920a8d7d730c8277879057b71d562c1c22",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f856ceeefefcdf65877e600c2b2fb788a6b83887d88d9494c00e4998d3453ab1",
+      "status": "ok",
+      "characters": 2028,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f85bc56fdccccd2226b3b00a79bfb3db62ea8bb4e27a1569362da9b26e7b4887",
+      "status": "ok",
+      "characters": 64,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f86038bb32ac5a2093c070744a6e87f9445117fe2d334784e1780ae4d4156360",
+      "status": "ok",
+      "characters": 481,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f929bee36cd5a715c34f1c56d266c7b44591150632f5a0d787b6a5ee939da926",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f958eb1b221752246de385cc25cd408b94bf71593bab7929050aa5a8f17e2919",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f96f149da2629bff48881dd778b788923359cd5718744cfa66813d6dbba27905",
+      "status": "ok",
+      "characters": 540,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f97e6d34626cd6050b1f1bc1a5014b0df3c09bd33c378c4b7449c3f007f84f98",
+      "status": "ok",
+      "characters": 941,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f98b42b27dd3b9d11439ff097be90c9657d722b2aa8c92b9a8050998cd64d5d6",
+      "status": "ok",
+      "characters": 7,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f99ddbb112f04ab30318bcf0d68c2744e49715eadc872513a3b04d4ab19ee66e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "f9ad4a35a79af455f1eb9781cbcfdde07eab2f14efdd23184342d76a5fcab2f3",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fa680ad9aa6b77a6c78f8837c0576bb2dd45fa43a8da248c4bf5bf77049848cc",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fbd1ba26726f7fdb8e8c7e2c9c01e3635dc56bb5a6554a401640622bfb850be7",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fc0e4bef167b70dff140740b59efffe8b49575c61e0215ae68551e7330442384",
+      "status": "ok",
+      "characters": 1405,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fc9df47e444186416a47294835f46c01c1e0f5e43bbde7fd7209cdb4bc9b4da9",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fd01c8dab18022eb457a83fb9c7df04e35b79904cfbc2c87d22557a5920ef380",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fd0b88fe4ca161ecae48c8d1c88121865f21bb734c237aa66360af652a8a48d5",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fd599857405a77170a31fe85e53e68e83336f80a1743284316b0171c440f2432",
+      "status": "ok",
+      "characters": 459,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fd6e99d677d5058ef5aeac88ab42c90ce807723bba273d6872458eb292037a43",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fd76b43293686702e535ccd9fe98eebe8cae4f91d0b8a80cf7798022a24b3159",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fdb5c9da04e4ee9c12fba425bec9b2b8e070832ba847a52100f3fc0c720db192",
+      "status": "ok",
+      "characters": 1542,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "fe9f78a4f6cda991a11e1fb07f0b00cbfdc227660d251721f6381961eafd519e",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "feb2af12cbe54d7343c22a0924454689cd5c69e508747191a176f43d57516ea9",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "ff3685420118bcb54d6affdee81ce20d7660247bf8fc018ace95813cfa9c0491",
+      "status": "ok",
+      "characters": 980,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "ff561bf35e520a44f3a8af85d580e693a39977702015cb697d133f3a81380d59",
+      "status": "ok",
+      "characters": 0,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    },
+    {
+      "id": "ffc247f000e633a76f0d1337455199cfadaa172c6e4c439499dfede07a3d0e01",
+      "status": "ok",
+      "characters": 55,
+      "detail_file": "OCR_DETAILS/batch-009.json",
+      "error": null
+    }
+  ]
+}
