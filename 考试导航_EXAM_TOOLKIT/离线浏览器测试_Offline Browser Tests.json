@@ -1,0 +1,70 @@
+[
+  {
+    "page": "00_考试入口_Exam Dashboard/考试控制台_Exam Dashboard.html",
+    "status": "pass",
+    "browser": "Microsoft Edge headless",
+    "mode": "file://; all external DNS blocked; no CDN",
+    "tests": [
+      {
+        "name": "six supplied modules",
+        "pass": true
+      },
+      {
+        "name": "24 supplied cases",
+        "pass": true
+      },
+      {
+        "name": "knowledge ID search",
+        "pass": true
+      },
+      {
+        "name": "Septo specific case",
+        "pass": true
+      },
+      {
+        "name": "separate Shagang",
+        "pass": true
+      },
+      {
+        "name": "neutral citation search",
+        "pass": true
+      },
+      {
+        "name": "article alias and range search",
+        "pass": true
+      },
+      {
+        "name": "transcript filter",
+        "pass": true
+      },
+      {
+        "name": "lesson filter",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "page": "00_考试入口_Exam Dashboard/全课程知识脑图_Knowledge Map.html",
+    "status": "pass",
+    "browser": "Microsoft Edge headless",
+    "mode": "file://; all external DNS blocked; embedded data; no CDN",
+    "tests": [
+      {
+        "name": "collapse",
+        "pass": true
+      },
+      {
+        "name": "expand",
+        "pass": true
+      },
+      {
+        "name": "zoom",
+        "pass": true
+      },
+      {
+        "name": "search",
+        "pass": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,1015 @@
+{
+  "date": "2026-11-29",
+  "start_head": "f0e47b54e294f91ea03b9d8d9a582ed6f40f5efa",
+  "branch": "ai-readable-conversion",
+  "original_files_sha256_verified": 2177,
+  "original_files_modified": [],
+  "original_files_deleted": [],
+  "original_hierarchy_unchanged": true,
+  "new_files_outside_toolkit": [],
+  "AI_READABLE_unchanged": true,
+  "copies_verified": 105,
+  "unique_copy_sha256": 105,
+  "internal_links_checked": 10822,
+  "broken_links": [],
+  "formats": {
+    "": 2,
+    ".md": 132,
+    ".json": 21,
+    ".csv": 2,
+    ".html": 33,
+    ".pdf": 65,
+    ".svg": 34,
+    ".py": 6,
+    ".xlsx": 9,
+    ".docx": 58,
+    ".pptx": 16
+  },
+  "generated_pdf_checks": [
+    {
+      "file": "全课程知识脑图_Knowledge Map.pdf",
+      "pages": 1,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "00_考试入口_Exam Dashboard/全课程知识脑图_Knowledge Map.pdf",
+      "pages": 1,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "00_考试入口_Exam Dashboard/子脑图_Topic Map.pdf",
+      "pages": 1,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "00_考试入口_Exam Dashboard/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 1,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "01_仲裁基础与法律框架_Arbitration Fundamentals/子脑图_Topic Map.pdf",
+      "pages": 3,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "01_仲裁基础与法律框架_Arbitration Fundamentals/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 3,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "02_仲裁协议与海事合同_Arbitration Agreements/子脑图_Topic Map.pdf",
+      "pages": 6,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "02_仲裁协议与海事合同_Arbitration Agreements/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 6,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "03_仲裁地与法律选择_Seat and Governing Law/子脑图_Topic Map.pdf",
+      "pages": 4,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "03_仲裁地与法律选择_Seat and Governing Law/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 4,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "04_仲裁规则机构与费用_Arbitration Rules and Costs/子脑图_Topic Map.pdf",
+      "pages": 5,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "04_仲裁规则机构与费用_Arbitration Rules and Costs/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 5,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "05_仲裁员任命与挑战_Arbitrators/子脑图_Topic Map.pdf",
+      "pages": 4,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "05_仲裁员任命与挑战_Arbitrators/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 4,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "06_仲裁时效与程序启动_Time Bars and Commencement/子脑图_Topic Map.pdf",
+      "pages": 5,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "06_仲裁时效与程序启动_Time Bars and Commencement/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 5,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "07_扣船与海事担保_Ship Arrest and Security/子脑图_Topic Map.pdf",
+      "pages": 6,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "07_扣船与海事担保_Ship Arrest and Security/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 6,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "08_临时措施与法院支持_Interim Measures/子脑图_Topic Map.pdf",
+      "pages": 6,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "08_临时措施与法院支持_Interim Measures/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 6,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "09_裁决挑战认可与执行_Awards and Enforcement/子脑图_Topic Map.pdf",
+      "pages": 6,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "09_裁决挑战认可与执行_Awards and Enforcement/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 6,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "10_调解与多层次争议解决_Mediation and ADR/子脑图_Topic Map.pdf",
+      "pages": 6,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "10_调解与多层次争议解决_Mediation and ADR/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 6,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "11_合同设计与海事实务_Contract Drafting/子脑图_Topic Map.pdf",
+      "pages": 4,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "11_合同设计与海事实务_Contract Drafting/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 4,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "12_综合案例_Case Studies/子脑图_Topic Map.pdf",
+      "pages": 7,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "12_综合案例_Case Studies/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 7,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "13_案例与法条速查_Authorities/子脑图_Topic Map.pdf",
+      "pages": 1,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "13_案例与法条速查_Authorities/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 1,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "14_考试答题工具_Exam Writing Tools/子脑图_Topic Map.pdf",
+      "pages": 1,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "14_考试答题工具_Exam Writing Tools/易混概念_Key Distinctions.pdf",
+      "pages": 3,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "14_考试答题工具_Exam Writing Tools/易混法律概念对照_Key Distinctions.pdf",
+      "pages": 3,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    },
+    {
+      "file": "14_考试答题工具_Exam Writing Tools/01_知识脑图_Knowledge Map/主题脑图_Topic Map.pdf",
+      "pages": 1,
+      "text_outside_page": 0,
+      "overlapping_text_spans": 0
+    }
+  ],
+  "xlsx_checks": [
+    {
+      "file": "13_案例与法条速查_Authorities/案例速查_Case Index.xlsx",
+      "sheets": [
+        "检索_Index"
+      ],
+      "opened": "pass"
+    },
+    {
+      "file": "13_案例与法条速查_Authorities/法律条文速查_Legislation Index.xlsx",
+      "sheets": [
+        "检索_Index"
+      ],
+      "opened": "pass"
+    },
+    {
+      "file": "13_案例与法条速查_Authorities/法条速查_Legislation Index.xlsx",
+      "sheets": [
+        "检索_Index"
+      ],
+      "opened": "pass"
+    },
+    {
+      "file": "13_案例与法条速查_Authorities/重点案例速查_Case Index.xlsx",
+      "sheets": [
+        "检索_Index"
+      ],
+      "opened": "pass"
+    },
+    {
+      "file": "14_考试答题工具_Exam Writing Tools/AI使用记录_AI Usage Log.xlsx",
+      "sheets": [
+        "检索_Index"
+      ],
+      "opened": "pass"
+    },
+    {
+      "file": "14_考试答题工具_Exam Writing Tools/仲裁机构费用计算器_Arbitration Cost Calculator.xlsx",
+      "sheets": [
+        "费用模型_Cost Model",
+        "课堂70k_Classroom",
+        "来源及原文_Source"
+      ],
+      "opened": "pass"
+    },
+    {
+      "file": "14_考试答题工具_Exam Writing Tools/考试题目识别表_Issue Spotting.xlsx",
+      "sheets": [
+        "检索_Index"
+      ],
+      "opened": "pass"
+    },
+    {
+      "file": "14_考试答题工具_Exam Writing Tools/费用计算器_Arbitration Cost Calculator.xlsx",
+      "sheets": [
+        "费用模型_Cost Model",
+        "课堂70k_Classroom",
+        "来源及原文_Source"
+      ],
+      "opened": "pass"
+    },
+    {
+      "file": "14_考试答题工具_Exam Writing Tools/题目识别表_Issue Spotting.xlsx",
+      "sheets": [
+        "检索_Index"
+      ],
+      "opened": "pass"
+    }
+  ],
+  "browser_tests": [
+    {
+      "page": "00_考试入口_Exam Dashboard/考试控制台_Exam Dashboard.html",
+      "status": "pass",
+      "browser": "Microsoft Edge headless",
+      "mode": "file://; all external DNS blocked; no CDN",
+      "tests": [
+        {
+          "name": "six supplied modules",
+          "pass": true
+        },
+        {
+          "name": "24 supplied cases",
+          "pass": true
+        },
+        {
+          "name": "knowledge ID search",
+          "pass": true
+        },
+        {
+          "name": "Septo specific case",
+          "pass": true
+        },
+        {
+          "name": "separate Shagang",
+          "pass": true
+        },
+        {
+          "name": "neutral citation search",
+          "pass": true
+        },
+        {
+          "name": "article alias and range search",
+          "pass": true
+        },
+        {
+          "name": "transcript filter",
+          "pass": true
+        },
+        {
+          "name": "lesson filter",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "page": "00_考试入口_Exam Dashboard/全课程知识脑图_Knowledge Map.html",
+      "status": "pass",
+      "browser": "Microsoft Edge headless",
+      "mode": "file://; all external DNS blocked; embedded data; no CDN",
+      "tests": [
+        {
+          "name": "collapse",
+          "pass": true
+        },
+        {
+          "name": "expand",
+          "pass": true
+        },
+        {
+          "name": "zoom",
+          "pass": true
+        },
+        {
+          "name": "search",
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "sources": 105,
+  "search_units": 2043,
+  "knowledge_nodes": 706,
+  "specification_status": "provided_applied",
+  "legal_content_verification": "用户提供 ChatGPT 课程摘要；官方法律/判决原文未独立核验",
+  "supplied_cases": 24,
+  "supplied_legislation_records": 53,
+  "classified_sources": 104,
+  "candidate_sources": 1,
+  "technical_verification": "pass",
+  "copy_checks": [
+    {
+      "source_id": "S001",
+      "sha256": "69598d3966549ce8fb684a010ed3db5d57fc0aafc8266bc27cdbb7278d8e4acb",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S001_Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S002",
+      "sha256": "864d061bc8d596315c771828848c67cd385c9f13d78bcdb34a93d6920ab76ba0",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S002_Course information.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S003",
+      "sha256": "7273f9d6bed93fa1793654d79220cab5b92637f13c0fd2955616c23fdd184c11",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S003_Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 20.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S004",
+      "sha256": "b081b17bbb0e927311b3369a2d3def7368a30c2993340fa9fa94b04dda27a448",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S004_6328_Group 2_final version.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S005",
+      "sha256": "0ce9e99d6de7f5770ad57fb5c7a4f28791c309157b5b0921d65d1faf37cad8cb",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S005_CLASS 2 Reading List.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S006",
+      "sha256": "c237732d47a057e3e17045f1f0422feaee27f4acf8fd6d07c1a2d8ebc69a37e5",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S006_Case分析-OCBC_KaiSen.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S007",
+      "sha256": "3db17adde3e0d47bc7cee82a773c71a54ca996b781f973af4f5128570b476ad2",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S007_Pre-BIMCO Dispute Resolution 2.0.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S008",
+      "sha256": "501f413b7b865bf47fb2aaf6ded2a51ac2106d2a4c4902a0eedb3bd16f55ef34",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S008_Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S009",
+      "sha256": "2b868dc5f16895b3df85043f847b7e460d3f00f2f6dc6422cbf09e20d1e3cb7c",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S009_Reading1-中英互译.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S010",
+      "sha256": "728b16b2efc7c747b0880fcc3a517957ef7de70ae9258093f421a101435774b2",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S010_Slides.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S011",
+      "sha256": "afbc44e0a5912fc716144d56f6344b19f14077072967ccde0252f27e43ac749c",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S011_CLASS 3 Reading List.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S012",
+      "sha256": "b903b5e99ea84f1edab70fe26e7e0478b779c9732233107c33b9cea348ee6240",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S012_Class 3 - SMA-Arbitrator-Vol-56-Number-1-July-2026.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S013",
+      "sha256": "1135f6ab0d4c0928f349c63b8c74b8a6ec330d90d5ba7ae5e8ee033dca3ce120",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S013_Class 3 Presentations.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S014",
+      "sha256": "738ccb0e44a01ff1b74af129bba99cf60514f412c7d96e31597106b281243963",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S014_Class 3 Slides as uploaded Where are maritime arbitrations being heard and under what law.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S015",
+      "sha256": "740900bda14c28992d6b713d713655a93db957d1e6f46abdf9ca9b401f1850d7",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S015_Class3_3Files_Bilingual_Notes.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S016",
+      "sha256": "1e73766752551f9851cb1845f5714303634fb7e516b534ee1ca5da72ad0ba869",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S016_Group 4-China Arbitration Law Reform.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S017",
+      "sha256": "1042b899f7322693beaa87647dd6fa747e890f974b33d1cc84e5fd299cd8d7dc",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S017_LLAW6328_Class3_Required_Readings_Bilingual_Notes.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S018",
+      "sha256": "d349af3c2e69a85c60dd66b35db9bfeb86f6947d2eb6c218e0803a286da453b8",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S018_LLAW6328_Class3_Slides_中英互译PPT.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S019",
+      "sha256": "b890ab1bf734e0288f10fce90693ad1792ff83ab1616356c8d3670f4ba8e1c56",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S019_maritime arbitration in China (1).pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S020",
+      "sha256": "bf68e853ade58b69aaa07bb8b0b4970a29f68285523f866dbb1935d2a18d7dd8",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S020_上半节课.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S021",
+      "sha256": "d6f5cd4f7a762942478185ed7953ec2bb1c584de29359de768d6c0561a0fae75",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S021_下半节课.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S022",
+      "sha256": "43008a029dee6c82956b2bb3cd220c9d0adac523204e901c3e05f5fdf5ace7bf",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S022_0.课堂笔记.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S023",
+      "sha256": "414a345e203e6c862f2c3a2e4660742d82052a080de4fd2d96d77e4691c90d9c",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S023_CLASS 4 Reading List.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S024",
+      "sha256": "bb7029e1e308fc7bf26b0cf0df5efeb0528f3fed764c5b5d382e1aa53e872791",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S024_Group 6 LMAA vs HKMAG.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S025",
+      "sha256": "ed888f3cfec1f60973da81d1410d3048133001d9f67908a3f3c3ec9bdb44ddfa",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S025_g7-LMAA and SCMA Compared.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S026",
+      "sha256": "8f52a3eafd52b0889b98c51492f77823085f76096080779482637ada33748b23",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S026_仲裁地法律适用研讨会.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S027",
+      "sha256": "01edabe0a588e1d5afb4454fb02b26d1f7ffacaca44c36f9c6566bef3a4ce4b1",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S027_海事仲裁统计数据研讨.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S028",
+      "sha256": "c3e1f3cb71864dc08f8619674bbe347e9163222fbf9c1c47dd564c551506a56f",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S028_CLASS 5 Reading List.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S029",
+      "sha256": "c4574bebc1588b74130e734a63ee5fe1be029b8da0405cff6d8ca0f535a4b907",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S029_Class 5 (ASIA) ARIAS Arbitration Rules (2025) Draft July 2025.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S030",
+      "sha256": "dfdf0f48cfb247db453133fd4dc4baffa4dc98826d52c1f06a3d88ef0678aebd",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S030_Class 5 22 Octber 2026 as uploaded.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S031",
+      "sha256": "ccdedfde4f2ef2262523f3f91120c704f3ac991566b630b3b75a824f6a2cc37f",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S031_Class 5 Presentations.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S032",
+      "sha256": "09c2b06a1e6e1d8d3fb0b49547cb9d7be80ab8f4f782eecac9ea843248e238bb",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S032_Group 8_ComparisonTable.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S033",
+      "sha256": "e31f22dc50cb285b3e4b29782cb332ce30c78da137ebceaadebedb5974683f5b",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S033_Group 9-ARIAS Asia.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S034",
+      "sha256": "18e50559cf7cd7fb9b3e976db51f5bbffbd4690b6581c657c3df503abf53adc5",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S034_Group8_ENv.HK_Slides.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S035",
+      "sha256": "98b8ead47f4c5f83a16ec91b8b11aebc4b18981472061681b81efc0e08c9a560",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S035_Class5 录音 (1).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S036",
+      "sha256": "4d11e9f986c8ba791c5af2f595e7846dc0307b58c94e6abedd91fbcdf312a69e",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S036_Class5 录音 (2).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S037",
+      "sha256": "e287dc215e5dd6928203a76aa5c812b9312bfc88f40312ab9c1e1e987aa0db8e",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S037_预习笔记.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S038",
+      "sha256": "257ebb417f38bbdf71219bfec5ebbc2797fd114a8263875c7507dc07568a19b0",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S038_CLASS 6_Reading_List.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S039",
+      "sha256": "49f489ce69d02bd27af6d1b6be9198bb26629db2b0d0196c7490b21e8cc8dd92",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S039_Class 6 Group 11 - Emergency Arbitration by Sandra Quintaje  Gu Lifei.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S040",
+      "sha256": "e30ca2abee3d57db0df5653f5f1366a13a262f846382de3cc5c8f2939df69cdf",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S040_Class 6 Slides Time as uploaded.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S041",
+      "sha256": "c67e951281d7125953ab90f40c387b316f902c39026b9a011d312143a449e6e3",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S041_Group 10 ― Commencing Maritime Arbitration.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S042",
+      "sha256": "31ffb87cff53d57070a26c628b73ad1495fc19f18e46b235501fc90c24989863",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S042_Class6-录音转写 (1).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S043",
+      "sha256": "765c93a0ff98a93a8666ff40a124c0e1c6dc6785e5f7a9c0441bf80f232eb978",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S043_Class6-录音转写 (2).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S044",
+      "sha256": "fe89b00b28fa1dfb6214579fe35d45fffb22a084c548a00d56a97da4f08cdff6",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S044_CLASS 7_Reading_List.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S045",
+      "sha256": "8a490bc2017431fcdfb05890451418cd7dd640063481eb8716a682156fc395cf",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S045_Class 7 - Presentations.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S046",
+      "sha256": "00cb80c6a894aced0b2c78978a04960d4a0abdc62c6e75884e629121bf72d534",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S046_Class 7 Slides Tribunal and Court Support.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S047",
+      "sha256": "a56e0bf4814e13b626b91e558f630d6f517fbe60b15015bc67660f4c290177d8",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S047_Class 7# Slides Security as correctly uploaded .pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S048",
+      "sha256": "791b528f4e0a4d29b640d72a881d921cedbcb255e3450a1381520b5c563ea6ba",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S048_Class7_Notes.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S049",
+      "sha256": "4f44072db46bbdbcd6b6cd72cba4b032b5ab5be86129b91e8665f952b7789d17",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S049_Ship Arrest.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S050",
+      "sha256": "609abad188f1adb88d6eaeb77f3b8f7708eadefadea9dda6525f436b1ce97a09",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S050_Class7 同传 (1).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S051",
+      "sha256": "0f8a866ab2634b439546a32f14ef66f0e66cca0b1724b888f856f30472695cac",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S051_Class7 同传 (2).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S052",
+      "sha256": "89eee9e61c854db36c6454773975e87523e0dc80b5309908a8c020084014af07",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S052_Class7 同传 (3).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S053",
+      "sha256": "ee76a4262b664916443af6dae2f922510d125c3eac21c29171ca4c096b15ac46",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S053_Class 8 Amos Article.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S054",
+      "sha256": "b23351369bf86b28c475b251ac62d96e22815ad86408042111393c883ed0ff31",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S054_Class 8 Group3 Security for Costs Application.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S055",
+      "sha256": "bdcbd2f4e29e1c1079102219a880c69d2d3acc2150a606f6ec8a3377e1f9d375",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S055_Class 8 Reading .docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S056",
+      "sha256": "8bb21408b437248c668cc865411a01372d696e209014337a202c2db9de97f896",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S056_Class 8_Slides added examples of clauses and highlights.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S057",
+      "sha256": "de546ae54cc7c4ee4e60b0a9fba0d33c14480a1bdfc83495a6c3e2154640f3a2",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S057_Class 8_Slides as uploaded .pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S058",
+      "sha256": "eee5fd746f1c114b847b7185abc9f41f866c123af249ece8ea8c20473fd37568",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S058_Group 14 – CMAC v LMAA rules.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S059",
+      "sha256": "280e92e17f8f2b30d61ff344129d42d2428d3e6255226eadbd336f4d0d7cfeec",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S059_录音转写稿.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S060",
+      "sha256": "f47e9a53fb441d9de4c6795b442864151f368e37ba286ee84a237b352da638d9",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S060_Class 9 Reading.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S061",
+      "sha256": "c8c7d463aaec3e015ef2288f2ee715f50f798dc445fb55a6f5ce8007fed0bb82",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S061_Class 9_Slides As Uploaded.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S062",
+      "sha256": "4fa9db0837eae9926cc2f8af3fa31fc73c6bf0dc67cfd10fe3b7eecb433e1818",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S062_Class9_Reading_Notes（读书笔记精读）.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S063",
+      "sha256": "416e4617615d6d078c2dd4b4e730a867bcd2b1d01a0008b3820313f6e6ad8f29",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S063_Class9_Slides_Bilingual（PPT翻译）.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S064",
+      "sha256": "1670c7efd7ac76bdd8291cd4f48f3c06281e07c112d6ef80cdc2e78859accfc2",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S064_Class9-转写 (1).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S065",
+      "sha256": "e4ab4325f6435e12b0847cf5be0007cb9feb1550b4f81d6a1bd6ebca3a6b1cfd",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S065_Class9-转写 (2).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S066",
+      "sha256": "722e3530f3a107f84cc54d320a801b21733a78de2c8428e263637cff1e640a1d",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S066_11.18-Maritime-Arbitration-Presentation.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S067",
+      "sha256": "46f0a10c199c1dc815b70e0bbb7b64ff2b37d55aeadcc6f47d97f5405c4673b6",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S067_Class 10 Mayer The_Dynamics_of_Conflict_A_Guide_to_Engagement_and..._----_(Chapter_10_Mediation).pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S068",
+      "sha256": "dc96f9a624be2e3a395afad298d0ae99812019f79c86603b635b19a9f3884b40",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S068_Class 10 Reading.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S069",
+      "sha256": "9044ffdf0153ddc71363d23d9c8a3a0547c12263998e343c160b521f391051ed",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S069_Class 10 Reyes 2026 ADR Support_26_11_16_17_57_56.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S070",
+      "sha256": "10a71207acac6089f868ed81d8782cc8e71122cb03ff2723b58c22cdf771db67",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S070_Class 10_Slides_Mediation (as uploaded).pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S071",
+      "sha256": "b50613f2f4e8487cb2e11a22d55ac809c281733f68feefed7183fd0fee95d27b",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S071_Class_10_Presentations_reviewed.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S072",
+      "sha256": "9476f90206d006bc0ce94fe3b523de12bfff2d3bafa7adc9b657f0f2dc7025d5",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S072_Group 17_presentation.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S073",
+      "sha256": "582a0f279a2e8b3014473d163498f3aac43e5bc102974f2e629fbf389fd600d7",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S073_6328-Lec10（下）.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S074",
+      "sha256": "85a7c942fcbd2b88a8e76b90b6479d536c0852df2739b892f55613450698a085",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S074_6328-lec10（上）.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S075",
+      "sha256": "b4faba3081b555b727ad850c5335a84867091c357e736dd74a6beeb3f0f0096a",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S075_Case study-note.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S076",
+      "sha256": "eb1b33bc01a056839174175b781a819a8112f7753fd222548a681815981deac9",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S076_Class 11 Presentations.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S077",
+      "sha256": "e0a652fdfbb670d364860a91cac7df3880eabce63d3b03cae3595e67d5a5020a",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S077_Class 11 Slides.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S078",
+      "sha256": "84457b78c9aefa3eca704eb2cf1639483918c2b4f0fc73f2898c2dfbcef9ee5e",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S078_Class 11_Reading.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S079",
+      "sha256": "2a08919dc793d98b80c6684b47e26750c9c09827453508cbcab0b7961f72be7a",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S079_Class_11_Slides_中文完整翻译.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S080",
+      "sha256": "6ade9d5aa04ccdc298a1d088092364551c9cc86f0fec85f11ee8a4efc726f21a",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S080_Class_11_Team_Sian_notes.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S081",
+      "sha256": "059e3394b14597705edc8e3b20bab50d7b15d3a3698826620909b3153fb7fbee",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S081_Court of Appeal case how to read inconsistent incorporated contract clauses.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S082",
+      "sha256": "709efd86c1e88c531a0451d245b614d16e4b5b45e4b5c28998060f559a8bcedc",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S082_Evaluation.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S083",
+      "sha256": "d736f7b5bb4f4ceac82f455fd75f7850ee06631957fe0893929e39480fcd7c51",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S083_Task-费用计算.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S084",
+      "sha256": "4cbdf2150e90f014c9995d7836245dc9724fabd7ce88b484cc832fdd86e8a9fa",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S084_SIAC-Arbitration-Costs-2025.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S085",
+      "sha256": "a433dca935c5a7a5296be8dd299a0e17fa7ee4f2d37a635e39695c8a128aac67",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S085_lec11-6328-1 (1).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S086",
+      "sha256": "1f9b47a4c2903bff838e510f49d466c3aad9dea3bbf566427a714536825b79ee",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S086_lec11-6328-1 (2).docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S087",
+      "sha256": "54e834c23acd15d1fb326088c35a9bdaa916e6d8c49a1df21e58be6c901fe1cd",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S087_Class1_Class8_课程材料.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S088",
+      "sha256": "6e38a51f7351c2e956b7987e88fbd731caa3561ba7370143bfb8633b7f99211e",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S088_Class9_Translation.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S089",
+      "sha256": "c85742ff078cb20c60f695a0adb547f99c139a34a62c4a7ee0974f976c2f61da",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S089_Class_9_Presentations_pink_amendments.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S090",
+      "sha256": "b19058a1ffe924035302452ba006769bfab76418a29693a5e8854d56062ac2bf",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S090_Group16_CSH_Enforcement_Process.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S091",
+      "sha256": "8cdc554d53e4835b1391af9b450b7bcf24ae3d8d1afd4ffc09f2a5e4323f939c",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S091_Group16_CSH_Legal_Check.md",
+      "status": "identical"
+    },
+    {
+      "source_id": "S092",
+      "sha256": "b7b47bb7eae0255f3efe18f1864387b778585f0e43752558b0c47e7693489fff",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S092_Group16_CSH_Slide_Notes.md",
+      "status": "identical"
+    },
+    {
+      "source_id": "S093",
+      "sha256": "3a29ef02b0f7c1048ae7d972bf475397acfb1a572a3b4762cbb97ec7237f6161",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S093_Group16_CSH_Slides_Review.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S094",
+      "sha256": "be19aec0aa2eaa9403077a9f40cc7b5596d746f80094b70aba07f581c92a3f51",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S094_其他组员的部分.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S095",
+      "sha256": "bd285dd6e827bc695de38a4621f9fa12c76c2ef359b2361cdfd5cd50ae5e532c",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S095_初稿V1.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S096",
+      "sha256": "1d317776270441d485099a3ececad1436eca7f3766374a62b19bf7f1e0ae806d",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S096_口述稿V2-带翻页.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S097",
+      "sha256": "d6c618d1168ebdfcd9e7902ac83adf43f553aff7e8afa53ba3ac825888bfc3e7",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S097_口述稿V2.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S098",
+      "sha256": "9a379889bdeb3b54f33ef9c6d7b48421b564d1acb74f12b0b16a79e6088b4a90",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S098_我的部分ppt V1.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S099",
+      "sha256": "1bb4cedae9152d5bae8c576841f3934b52ab81c0a81f9ab240bbb65ad15d6d1e",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S099_我的部分ppt V2.pptx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S100",
+      "sha256": "64fb08b2c26a7ff1dc0900a5d5ebe16e832bd7e589245bbf2ac269a8bbeb7f25",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S100_LLAW6328 Instructions for take-home exam (1).pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S102",
+      "sha256": "49abdfd552ca90af6303c04e76cfa38525304104ae4118cd47cb7a4c9cabc830",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S102_Class 1 Slides as uploaded (2026).pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S103",
+      "sha256": "847818586f5f07041294a724f98e3a8c29413b0a0a517be6185846eb8be46181",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S103_Class 4 Slides as uploaded The procedural rules, guidelines etc.pdf",
+      "status": "identical"
+    },
+    {
+      "source_id": "S104",
+      "sha256": "98093de775275201f9f54667a576d3a3afb961e37f22638a7ae8d03ee9421b02",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S104_3.LLAW6328_Class3_课后复习笔记_录音Reading整合版.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S105",
+      "sha256": "00a0c389247b0ccd41072f93dfc6d8bbb998511412300f9b9e979ac44f5ed46f",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S105_LLAW6328_Class1-9_完整中英对照复习笔记.docx",
+      "status": "identical"
+    },
+    {
+      "source_id": "S106",
+      "sha256": "fc760a48dab3fee2855cc3b521360a1d3014c2655099e77bcab76513fc5f1a09",
+      "copy": "考试导航_EXAM_TOOLKIT/资料副本_Source Copies/原件_Source S106_LLAW6328 Instructions for take-home exam.pdf",
+      "status": "identical"
+    }
+  ]
+}
