@@ -1,0 +1,50 @@
+# LEC10 原文索引
+
+[返回总索引](../MASTER_INDEX.md)
+
+包含本节原目录及幻灯片合集、笔记、作业中按文件名明确关联本节的材料。跨节笔记可能同时出现于多个课次；原文仅保存一份。
+
+## Slides
+
+| 原始完整路径 | Markdown | 类型 | 类别 | 页数/幻灯片 | 状态 | 重复对应原始路径 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Class 10_Slides_Mediation (as uploaded).pdf | [读取 Markdown](Class%2010_Slides_Mediation%20%28as%20uploaded%29.pdf.md) | PDF | Slides | 51 | 待审核 | — |
+
+## Reading
+
+| 原始完整路径 | Markdown | 类型 | 类别 | 页数/幻灯片 | 状态 | 重复对应原始路径 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Class 10 Mayer The_Dynamics_of_Conflict_A_Guide_to_Engagement_and..._----_(Chapter_10_Mediation).pdf | [读取 Markdown](Class%2010%20Mayer%20The_Dynamics_of_Conflict_A_Guide_to_Engagement_and..._----_%28Chapter_10_Mediation%29.pdf.md) | PDF | Reading | 17 | 待审核 | — |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Class 10 Reading.docx | [读取 Markdown](Class%2010%20Reading.docx.md) | DOCX | Reading | 2 | 完整转换 | — |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Class 10 Reyes 2026 ADR Support_26_11_16_17_57_56.pdf | [读取 Markdown](Class%2010%20Reyes%202026%20ADR%20Support_26_11_16_17_57_56.pdf.md) | PDF | Reading | 10 | 待审核 | — |
+
+## Cases
+
+无对应原始资料。
+
+## Transcripts
+
+| 原始完整路径 | Markdown | 类型 | 类别 | 页数/幻灯片 | 状态 | 重复对应原始路径 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/同传转写导出_20261128_2102.zip | — | ZIP | Transcripts | — | 容器已核验 | — |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/同传转写导出_20261128_2102/6328-Lec10（下）.docx | [读取 Markdown](%E5%90%8C%E4%BC%A0%E8%BD%AC%E5%86%99%E5%AF%BC%E5%87%BA_20261128_2102/6328-Lec10%EF%BC%88%E4%B8%8B%EF%BC%89.docx.md) | DOCX | Transcripts | — | 待审核 | — |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/同传转写导出_20261128_2102/6328-lec10（上）.docx | [读取 Markdown](%E5%90%8C%E4%BC%A0%E8%BD%AC%E5%86%99%E5%AF%BC%E5%87%BA_20261128_2102/6328-lec10%EF%BC%88%E4%B8%8A%EF%BC%89.docx.md) | DOCX | Transcripts | — | 待审核 | — |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/同传转写导出_20261128_2102.zip!/6328-lec10.docx | [读取 Markdown](%E5%90%8C%E4%BC%A0%E8%BD%AC%E5%86%99%E5%AF%BC%E5%87%BA_20261128_2102/6328-lec10%EF%BC%88%E4%B8%8A%EF%BC%89.docx.md) | DOCX | Transcripts | — | 重复 → 待审核 | 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/同传转写导出_20261128_2102/6328-lec10（上）.docx |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/同传转写导出_20261128_2102.zip!/海事调解与仲裁研讨.docx | [读取 Markdown](%E5%90%8C%E4%BC%A0%E8%BD%AC%E5%86%99%E5%AF%BC%E5%87%BA_20261128_2102/6328-Lec10%EF%BC%88%E4%B8%8B%EF%BC%89.docx.md) | DOCX | Transcripts | — | 重复 → 待审核 | 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/同传转写导出_20261128_2102/6328-Lec10（下）.docx |
+
+## Presentations
+
+| 原始完整路径 | Markdown | 类型 | 类别 | 页数/幻灯片 | 状态 | 重复对应原始路径 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/11.18-Maritime-Arbitration-Presentation.pptx | [读取 Markdown](11.18-Maritime-Arbitration-Presentation.pptx.md) | PPTX | Presentations | 25 | 待审核 | — |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Class_10_Presentations_reviewed.docx | [读取 Markdown](Class_10_Presentations_reviewed.docx.md) | DOCX | Presentations | 2 | 待审核 | — |
+| 6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Group 17_presentation.pptx | [读取 Markdown](Group%2017_presentation.pptx.md) | PPTX | Presentations | 18 | 待审核 | — |
+
+## Notes
+
+无对应原始资料。
+
+## Other
+
+无对应原始资料。
+
