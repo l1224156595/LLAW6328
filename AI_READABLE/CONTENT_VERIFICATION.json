@@ -1,0 +1,926 @@
+{
+  "status": "pass",
+  "independent_document_checks": 134,
+  "pdf_pages_verified": 987,
+  "xml_text_nodes_verified": 42365,
+  "checks": [
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Clanchy Maritime Arbitration_26_09_17_14_32_47.pdf",
+      "type": "PDF",
+      "body_characters": 62791,
+      "status": "pass",
+      "pages_verified": 16
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Course information.docx",
+      "type": "DOCX",
+      "body_characters": 14428,
+      "status": "pass",
+      "text_nodes_verified": 169
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC01/Dr. Neoh Slides Ciarb Logo The_Evolution_of_Arbitration_Law_From_UK_Origins_to_Global_Harmonization (12 Feb 2026).pdf",
+      "type": "PDF",
+      "body_characters": 153616,
+      "status": "pass",
+      "pages_verified": 40
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/6328_Group 2_final version.pptx",
+      "type": "PPTX",
+      "body_characters": 19880,
+      "status": "pass",
+      "text_nodes_verified": 218
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/CLASS 2 Reading List.docx",
+      "type": "DOCX",
+      "body_characters": 7057,
+      "status": "pass",
+      "text_nodes_verified": 25
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Case分析-OCBC_KaiSen.docx",
+      "type": "DOCX",
+      "body_characters": 21415,
+      "status": "pass",
+      "text_nodes_verified": 308
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Pre-BIMCO Dispute Resolution 2.0.pptx",
+      "type": "PPTX",
+      "body_characters": 9243,
+      "status": "pass",
+      "text_nodes_verified": 219
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-Clancy The Anatomy of international arbitration.pdf",
+      "type": "PDF",
+      "body_characters": 54846,
+      "status": "pass",
+      "pages_verified": 16
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Reading1-中英互译.docx",
+      "type": "DOCX",
+      "body_characters": 57338,
+      "status": "pass",
+      "text_nodes_verified": 1100
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC02/Slides.pdf",
+      "type": "PDF",
+      "body_characters": 159038,
+      "status": "pass",
+      "pages_verified": 53
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/CLASS 3 Reading List.docx",
+      "type": "DOCX",
+      "body_characters": 17881,
+      "status": "pass",
+      "text_nodes_verified": 41
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/Class 3 - SMA-Arbitrator-Vol-56-Number-1-July-2026.pdf",
+      "type": "PDF",
+      "body_characters": 74446,
+      "status": "pass",
+      "pages_verified": 7
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/Class 3 Presentations.docx",
+      "type": "DOCX",
+      "body_characters": 1502,
+      "status": "pass",
+      "text_nodes_verified": 55
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/Class 3 Slides as uploaded Where are maritime arbitrations being heard and under what law.pdf",
+      "type": "PDF",
+      "body_characters": 106737,
+      "status": "pass",
+      "pages_verified": 38
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/Class3_3Files_Bilingual_Notes.docx",
+      "type": "DOCX",
+      "body_characters": 176320,
+      "status": "pass",
+      "text_nodes_verified": 750
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/Group 4-China Arbitration Law Reform.pdf",
+      "type": "PDF",
+      "body_characters": 145598,
+      "status": "pass",
+      "pages_verified": 44
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/LLAW6328_Class3_Required_Readings_Bilingual_Notes.docx",
+      "type": "DOCX",
+      "body_characters": 23230,
+      "status": "pass",
+      "text_nodes_verified": 328
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/LLAW6328_Class3_Slides_中英互译PPT.docx",
+      "type": "DOCX",
+      "body_characters": 84088,
+      "status": "pass",
+      "text_nodes_verified": 659
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/maritime arbitration in China (1).pdf",
+      "type": "PDF",
+      "body_characters": 102150,
+      "status": "pass",
+      "pages_verified": 37
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/同传转写导出/上半节课.docx",
+      "type": "DOCX",
+      "body_characters": 65835,
+      "status": "pass",
+      "text_nodes_verified": 1062
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC03/同传转写导出/下半节课.docx",
+      "type": "DOCX",
+      "body_characters": 74100,
+      "status": "pass",
+      "text_nodes_verified": 962
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC04/0.课堂笔记.docx",
+      "type": "DOCX",
+      "body_characters": 22184,
+      "status": "pass",
+      "text_nodes_verified": 296
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC04/CLASS 4 Reading List.docx",
+      "type": "DOCX",
+      "body_characters": 53731,
+      "status": "pass",
+      "text_nodes_verified": 81
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC04/Group 6 LMAA vs HKMAG.pptx",
+      "type": "PPTX",
+      "body_characters": 22644,
+      "status": "pass",
+      "text_nodes_verified": 450
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC04/g7-LMAA and SCMA Compared.pptx",
+      "type": "PPTX",
+      "body_characters": 41635,
+      "status": "pass",
+      "text_nodes_verified": 724
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC04/同传转写导出_20261008_1609/仲裁地法律适用研讨会.docx",
+      "type": "DOCX",
+      "body_characters": 74100,
+      "status": "pass",
+      "text_nodes_verified": 962
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC04/同传转写导出_20261008_1609/海事仲裁统计数据研讨.docx",
+      "type": "DOCX",
+      "body_characters": 65835,
+      "status": "pass",
+      "text_nodes_verified": 1062
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC05/CLASS 5 Reading List.docx",
+      "type": "DOCX",
+      "body_characters": 56122,
+      "status": "pass",
+      "text_nodes_verified": 56
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC05/Class 5 (ASIA) ARIAS Arbitration Rules (2025) Draft July 2025.docx",
+      "type": "DOCX",
+      "body_characters": 60774,
+      "status": "pass",
+      "text_nodes_verified": 4132
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC05/Class 5 22 Octber 2026 as uploaded.pdf",
+      "type": "PDF",
+      "body_characters": 288581,
+      "status": "pass",
+      "pages_verified": 81
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC05/Class 5 Presentations.docx",
+      "type": "DOCX",
+      "body_characters": 10025,
+      "status": "pass",
+      "text_nodes_verified": 89
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC05/Group 8_ComparisonTable.docx",
+      "type": "DOCX",
+      "body_characters": 12161,
+      "status": "pass",
+      "text_nodes_verified": 292
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC05/Group 9-ARIAS Asia.pdf",
+      "type": "PDF",
+      "body_characters": 58841,
+      "status": "pass",
+      "pages_verified": 25
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC05/Group8_ENv.HK_Slides.pptx",
+      "type": "PPTX",
+      "body_characters": 126822,
+      "status": "pass",
+      "text_nodes_verified": 719
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC05/同传转写导出_20261119_0335/Class5 录音 (1).docx",
+      "type": "DOCX",
+      "body_characters": 99178,
+      "status": "pass",
+      "text_nodes_verified": 1126
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC05/同传转写导出_20261119_0335/Class5 录音 (2).docx",
+      "type": "DOCX",
+      "body_characters": 62563,
+      "status": "pass",
+      "text_nodes_verified": 654
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC05/预习笔记.docx",
+      "type": "DOCX",
+      "body_characters": 26853,
+      "status": "pass",
+      "text_nodes_verified": 1461
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC06/CLASS 6_Reading_List.docx",
+      "type": "DOCX",
+      "body_characters": 58175,
+      "status": "pass",
+      "text_nodes_verified": 45
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC06/Class 6 Group 11 - Emergency Arbitration by Sandra Quintaje  Gu Lifei.pptx",
+      "type": "PPTX",
+      "body_characters": 21216,
+      "status": "pass",
+      "text_nodes_verified": 275
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC06/Class 6 Slides Time as uploaded.pdf",
+      "type": "PDF",
+      "body_characters": 127758,
+      "status": "pass",
+      "pages_verified": 43
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC06/Group 10 ― Commencing Maritime Arbitration.pptx",
+      "type": "PPTX",
+      "body_characters": 180498,
+      "status": "pass",
+      "text_nodes_verified": 263
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC06/同传转写导出_20261119_0347/Class6-录音转写 (1).docx",
+      "type": "DOCX",
+      "body_characters": 104563,
+      "status": "pass",
+      "text_nodes_verified": 1338
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC06/同传转写导出_20261119_0347/Class6-录音转写 (2).docx",
+      "type": "DOCX",
+      "body_characters": 24791,
+      "status": "pass",
+      "text_nodes_verified": 230
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC07/CLASS 7_Reading_List.docx",
+      "type": "DOCX",
+      "body_characters": 57018,
+      "status": "pass",
+      "text_nodes_verified": 41
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC07/Class 7 - Presentations.docx",
+      "type": "DOCX",
+      "body_characters": 9696,
+      "status": "pass",
+      "text_nodes_verified": 52
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC07/Class 7 Slides Tribunal and Court Support.pdf",
+      "type": "PDF",
+      "body_characters": 179262,
+      "status": "pass",
+      "pages_verified": 58
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC07/Class 7# Slides Security as correctly uploaded .pdf",
+      "type": "PDF",
+      "body_characters": 98967,
+      "status": "pass",
+      "pages_verified": 39
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC07/Class7_Notes.docx",
+      "type": "DOCX",
+      "body_characters": 24135,
+      "status": "pass",
+      "text_nodes_verified": 1535
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC07/Ship Arrest.pptx",
+      "type": "PPTX",
+      "body_characters": 83542,
+      "status": "pass",
+      "text_nodes_verified": 979
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC07/同传转写导出_20261119_0355/Class7 同传 (1).docx",
+      "type": "DOCX",
+      "body_characters": 35430,
+      "status": "pass",
+      "text_nodes_verified": 452
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC07/同传转写导出_20261119_0355/Class7 同传 (2).docx",
+      "type": "DOCX",
+      "body_characters": 82272,
+      "status": "pass",
+      "text_nodes_verified": 1108
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC07/同传转写导出_20261119_0355/Class7 同传 (3).docx",
+      "type": "DOCX",
+      "body_characters": 21130,
+      "status": "pass",
+      "text_nodes_verified": 312
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC08/Class 8 Amos Article.docx",
+      "type": "DOCX",
+      "body_characters": 10789,
+      "status": "pass",
+      "text_nodes_verified": 92
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC08/Class 8 Group3 Security for Costs Application.pptx",
+      "type": "PPTX",
+      "body_characters": 15443,
+      "status": "pass",
+      "text_nodes_verified": 450
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC08/Class 8 Reading .docx",
+      "type": "DOCX",
+      "body_characters": 58295,
+      "status": "pass",
+      "text_nodes_verified": 47
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC08/Class 8_Slides added examples of clauses and highlights.pdf",
+      "type": "PDF",
+      "body_characters": 233922,
+      "status": "pass",
+      "pages_verified": 67
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC08/Class 8_Slides as uploaded .pdf",
+      "type": "PDF",
+      "body_characters": 209959,
+      "status": "pass",
+      "pages_verified": 64
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC08/Group 14 – CMAC v LMAA rules.pptx",
+      "type": "PPTX",
+      "body_characters": 40999,
+      "status": "pass",
+      "text_nodes_verified": 448
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC08/录音转写稿.docx",
+      "type": "DOCX",
+      "body_characters": 15104,
+      "status": "pass",
+      "text_nodes_verified": 120
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC09/Class 9 Reading.docx",
+      "type": "DOCX",
+      "body_characters": 57655,
+      "status": "pass",
+      "text_nodes_verified": 31
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC09/Class 9_Slides As Uploaded.pdf",
+      "type": "PDF",
+      "body_characters": 129061,
+      "status": "pass",
+      "pages_verified": 43
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC09/Class9_Reading_Notes（读书笔记精读）.docx",
+      "type": "DOCX",
+      "body_characters": 24109,
+      "status": "pass",
+      "text_nodes_verified": 1412
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC09/Class9_Slides_Bilingual（PPT翻译）.pdf",
+      "type": "PDF",
+      "body_characters": 1775652,
+      "status": "pass",
+      "pages_verified": 44
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC09/同传转写导出_20261119_0422/Class9-转写 (1).docx",
+      "type": "DOCX",
+      "body_characters": 37635,
+      "status": "pass",
+      "text_nodes_verified": 504
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/LEC09/同传转写导出_20261119_0422/Class9-转写 (2).docx",
+      "type": "DOCX",
+      "body_characters": 92197,
+      "status": "pass",
+      "text_nodes_verified": 1228
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/11.18-Maritime-Arbitration-Presentation.pptx",
+      "type": "PPTX",
+      "body_characters": 28451,
+      "status": "pass",
+      "text_nodes_verified": 471
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Class 10 Mayer The_Dynamics_of_Conflict_A_Guide_to_Engagement_and..._----_(Chapter_10_Mediation).pdf",
+      "type": "PDF",
+      "body_characters": 154038,
+      "status": "pass",
+      "pages_verified": 17
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Class 10 Reading.docx",
+      "type": "DOCX",
+      "body_characters": 57393,
+      "status": "pass",
+      "text_nodes_verified": 38
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Class 10 Reyes 2026 ADR Support_26_11_16_17_57_56.pdf",
+      "type": "PDF",
+      "body_characters": 70591,
+      "status": "pass",
+      "pages_verified": 10
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Class 10_Slides_Mediation (as uploaded).pdf",
+      "type": "PDF",
+      "body_characters": 151166,
+      "status": "pass",
+      "pages_verified": 51
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Class_10_Presentations_reviewed.docx",
+      "type": "DOCX",
+      "body_characters": 17047,
+      "status": "pass",
+      "text_nodes_verified": 63
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/Group 17_presentation.pptx",
+      "type": "PPTX",
+      "body_characters": 42902,
+      "status": "pass",
+      "text_nodes_verified": 627
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/同传转写导出_20261128_2102/6328-Lec10（下）.docx",
+      "type": "DOCX",
+      "body_characters": 88078,
+      "status": "pass",
+      "text_nodes_verified": 1222
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec10/同传转写导出_20261128_2102/6328-lec10（上）.docx",
+      "type": "DOCX",
+      "body_characters": 68860,
+      "status": "pass",
+      "text_nodes_verified": 544
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/Case study-note.docx",
+      "type": "DOCX",
+      "body_characters": 42898,
+      "status": "pass",
+      "text_nodes_verified": 180
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/Class 11 Presentations.docx",
+      "type": "DOCX",
+      "body_characters": 10928,
+      "status": "pass",
+      "text_nodes_verified": 60
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/Class 11 Slides.pdf",
+      "type": "PDF",
+      "body_characters": 39895,
+      "status": "pass",
+      "pages_verified": 17
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/Class 11_Reading.docx",
+      "type": "DOCX",
+      "body_characters": 62351,
+      "status": "pass",
+      "text_nodes_verified": 57
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/Class_11_Slides_中文完整翻译.pdf",
+      "type": "PDF",
+      "body_characters": 9082,
+      "status": "pass",
+      "pages_verified": 17
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/Class_11_Team_Sian_notes.pdf",
+      "type": "PDF",
+      "body_characters": 482,
+      "status": "pass",
+      "pages_verified": 2
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/Court of Appeal case how to read inconsistent incorporated contract clauses.pdf",
+      "type": "PDF",
+      "body_characters": 112364,
+      "status": "pass",
+      "pages_verified": 15
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/Evaluation.pptx",
+      "type": "PPTX",
+      "body_characters": 699,
+      "status": "pass",
+      "text_nodes_verified": 12
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/Group_work_student_group_allocation.xlsx",
+      "type": "XLSX",
+      "body_characters": 4041,
+      "status": "pass",
+      "nonempty_cells_verified": 131
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/Task-费用计算.docx",
+      "type": "DOCX",
+      "body_characters": 27086,
+      "status": "pass",
+      "text_nodes_verified": 64
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/可能使用的计算资料/SIAC-Arbitration-Costs-2025.pdf",
+      "type": "PDF",
+      "body_characters": 13368,
+      "status": "pass",
+      "pages_verified": 2
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/同传转写导出_20261128_2103/lec11-6328-1 (1).docx",
+      "type": "DOCX",
+      "body_characters": 61331,
+      "status": "pass",
+      "text_nodes_verified": 802
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/Lec11/同传转写导出_20261128_2103/lec11-6328-1 (2).docx",
+      "type": "DOCX",
+      "body_characters": 70580,
+      "status": "pass",
+      "text_nodes_verified": 640
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class1_Class8_课程材料.docx",
+      "type": "DOCX",
+      "body_characters": 22687,
+      "status": "pass",
+      "text_nodes_verified": 577
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class9_Translation.docx",
+      "type": "DOCX",
+      "body_characters": 14982,
+      "status": "pass",
+      "text_nodes_verified": 241
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Class_9_Presentations_pink_amendments.docx",
+      "type": "DOCX",
+      "body_characters": 13549,
+      "status": "pass",
+      "text_nodes_verified": 75
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Cover page.docx",
+      "type": "DOCX",
+      "body_characters": 13901,
+      "status": "pass",
+      "text_nodes_verified": 36
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Group16_CSH_Enforcement_Process.pptx",
+      "type": "PPTX",
+      "body_characters": 27590,
+      "status": "pass",
+      "text_nodes_verified": 348
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Group16_CSH_Legal_Check.md",
+      "type": "MD",
+      "body_characters": 8534,
+      "status": "pass",
+      "source_characters_verified": 8534
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Group16_CSH_Slide_Notes.md",
+      "type": "MD",
+      "body_characters": 20150,
+      "status": "pass",
+      "source_characters_verified": 20150
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/Group16_CSH_Slides_Review.pdf",
+      "type": "PDF",
+      "body_characters": 18538,
+      "status": "pass",
+      "pages_verified": 8
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/build_deck.py",
+      "type": "PY",
+      "body_characters": 17423,
+      "status": "pass",
+      "source_characters_verified": 17413
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/contact_sheet.png",
+      "type": "PNG",
+      "body_characters": 5303,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/content.py",
+      "type": "PY",
+      "body_characters": 18873,
+      "status": "pass",
+      "source_characters_verified": 18863
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/layout_metrics.json",
+      "type": "JSON",
+      "body_characters": 29710,
+      "status": "pass",
+      "source_characters_verified": 29698
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/powerpoint_bounds.json",
+      "type": "JSON",
+      "body_characters": 36821,
+      "status": "pass",
+      "source_characters_verified": 36809
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/rendered/slide_01.png",
+      "type": "PNG",
+      "body_characters": 551,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/rendered/slide_02.png",
+      "type": "PNG",
+      "body_characters": 683,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/rendered/slide_03.png",
+      "type": "PNG",
+      "body_characters": 749,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/rendered/slide_04.png",
+      "type": "PNG",
+      "body_characters": 765,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/rendered/slide_05.png",
+      "type": "PNG",
+      "body_characters": 746,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/rendered/slide_06.png",
+      "type": "PNG",
+      "body_characters": 701,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/rendered/slide_07.png",
+      "type": "PNG",
+      "body_characters": 757,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_build/rendered/slide_08.png",
+      "type": "PNG",
+      "body_characters": 825,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/contact_sheet.png",
+      "type": "PNG",
+      "body_characters": 2930,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/page_01.png",
+      "type": "PNG",
+      "body_characters": 192,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/page_02.png",
+      "type": "PNG",
+      "body_characters": 864,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/page_03.png",
+      "type": "PNG",
+      "body_characters": 111,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/page_04.png",
+      "type": "PNG",
+      "body_characters": 392,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/page_05.png",
+      "type": "PNG",
+      "body_characters": 346,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/page_06.png",
+      "type": "PNG",
+      "body_characters": 356,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/page_07.png",
+      "type": "PNG",
+      "body_characters": 491,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/page_08.png",
+      "type": "PNG",
+      "body_characters": 399,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/page_09.png",
+      "type": "PNG",
+      "body_characters": 430,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/page_10.png",
+      "type": "PNG",
+      "body_characters": 105,
+      "status": "pass"
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/_template_preview/text.txt",
+      "type": "TXT",
+      "body_characters": 3257,
+      "status": "pass",
+      "source_characters_verified": 3257
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/其他组员的部分.pdf",
+      "type": "PDF",
+      "body_characters": 9787,
+      "status": "pass",
+      "pages_verified": 10
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/初稿/初稿V1.docx",
+      "type": "DOCX",
+      "body_characters": 20517,
+      "status": "pass",
+      "text_nodes_verified": 163
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/初稿/口述稿V2-带翻页.docx",
+      "type": "DOCX",
+      "body_characters": 18132,
+      "status": "pass",
+      "text_nodes_verified": 209
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/初稿/口述稿V2.docx",
+      "type": "DOCX",
+      "body_characters": 15750,
+      "status": "pass",
+      "text_nodes_verified": 189
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/初稿/我的部分ppt V1.pptx",
+      "type": "PPTX",
+      "body_characters": 29364,
+      "status": "pass",
+      "text_nodes_verified": 366
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/6328/初稿/我的部分ppt V2.pptx",
+      "type": "PPTX",
+      "body_characters": 16164,
+      "status": "pass",
+      "text_nodes_verified": 237
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/LLAW6328 Instructions for take-home exam (1).pdf",
+      "type": "PDF",
+      "body_characters": 10608,
+      "status": "pass",
+      "pages_verified": 2
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/作业/LLAW6338 Lec 6 New.pptx",
+      "type": "PPTX",
+      "body_characters": 51883,
+      "status": "pass",
+      "text_nodes_verified": 578
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 1 Slides as uploaded (2026).pdf",
+      "type": "PDF",
+      "body_characters": 65047,
+      "status": "pass",
+      "pages_verified": 39
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/幻灯片合集/Class 4 Slides as uploaded The procedural rules, guidelines etc.pdf",
+      "type": "PDF",
+      "body_characters": 318681,
+      "status": "pass",
+      "pages_verified": 80
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/3.LLAW6328_Class3_课后复习笔记_录音Reading整合版.docx",
+      "type": "DOCX",
+      "body_characters": 37560,
+      "status": "pass",
+      "text_nodes_verified": 923
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/笔记/LLAW6328_Class1-9_完整中英对照复习笔记.docx",
+      "type": "DOCX",
+      "body_characters": 313661,
+      "status": "pass",
+      "text_nodes_verified": 4681
+    },
+    {
+      "source": "6328-Maritime Arbitration Law/6328-Maritime Arbitration Law/考试/LLAW6328 Instructions for take-home exam.pdf",
+      "type": "PDF",
+      "body_characters": 12601,
+      "status": "pass",
+      "pages_verified": 2
+    },
+    {
+      "source": "README.md",
+      "type": "MD",
+      "body_characters": 46,
+      "status": "pass",
+      "source_characters_verified": 46
+    }
+  ]
+}

@@ -7,7 +7,7 @@
 - 原始页数/幻灯片数量：10
 - SHA-256：`b4faba3081b555b727ad850c5335a84867091c357e736dd74a6beeb3f0f0096a`
 - 转换状态：**部分转换**
-- 未能提取的内容：word/document.xml：图片/图形信息未完整提取，需查看原文件
+- 未能提取的内容：word/media/image1.png：机器 OCR 已补充；图片非文字语义及识别准确性未完全人工核对；word/media/image2.png：机器 OCR 已补充；图片非文字语义及识别准确性未完全人工核对；word/media/image3.png：机器 OCR 已补充；图片非文字语义及识别准确性未完全人工核对；word/media/image4.png：机器 OCR 已补充；图片非文字语义及识别准确性未完全人工核对；word/media/image5.png：机器 OCR 已补充；图片非文字语义及识别准确性未完全人工核对；word/media/image6.png：机器 OCR 已补充；图片非文字语义及识别准确性未完全人工核对
 
 ---
 
@@ -360,6 +360,106 @@ Aceris Law
 
 [原始条目 ID=0]
 
+
+### 图片 OCR：word/media/image1.png
+
+> Windows OCR（zh-Hans-CN）；以下为机器识别原文，可能存在字符、标点及阅读顺序错误；未翻译、改写或替代原有文字层。
+
+Background
+By a charterparty 0 n a n amended NYPE 1946 form with clean recap dated 」 anuary 2024 a n d additional CIalJSes,
+the CIaimant chartered the VesseI to the Respondent fO r a one-time charter trip. The charterparty provided.
+Recap 10 ． ENG 凵 SH L AW / HONG KO N G ARBITRATION TO BE APP 凵 ED
+巧 ． 0 丆 HERWISE AS 0 WNERS'ATTACHED CHA R TER P R 丆 丫 彬 / 丆 H LOGICAL MENDMENTS / 丆 H FOLLOWING: “
+Rider —Clause 一 English law and LMAA arbitration
+丆 s Ch a rte 厂 P and any dispute arising hereunder 削 ／ be governed and construed accordance 初 饷 E 冂 g Law
+bO 饷 as regards substance and procedure and 廴 M b 此 ra 冂 LO 冂 dO 冂 with 饷 e 廴 M term s 202 皇 governing.
+Questions
+HOW WOUld YOU C O m m e n C e arbitration? Which arbitrators WOUld YOU choose and why?
+What ifthe claim value was small, and the Claimant sent a Notice ofCommencement Of Arbitration tO the
+Respondent inter alia suggesting: "Th e Charterparty provides f0 r 、 13 ． ENG 凵 SH LAW/HONGKONG
+ARBITRATION (sic) TO B E APP 凵 ED'. ln view of the modest s U m at stake, Owners therefore ask YOU tO confirm
+that YOU agree t0 the adoption ofthe HKMAG SmaII CIaims Procedure （ 2021 ） f0 r the disputes before a sole
+arbitratorjointly appointed by the parties. A copy 0f the terms is enclosed.'
+WOUId YOU agree a s the Respondent? If yes, which arbitrator WOUId YOU choose?
+What if the Respondent did not agree 一 how COUId the Tribunal be constituted?
+
+### 图片 OCR：word/media/image2.png
+
+> Windows OCR（zh-Hans-CN）；以下为机器识别原文，可能存在字符、标点及阅读顺序错误；未翻译、改写或替代原有文字层。
+
+23 ·
+《 贸 法 委 示 范 法 》 第 10 条 （ 仲 裁 员 人 数 ）
+《 贸 法 委 示 范 法 》 第 100 ） 条 具 有 效 力 ， 其 文 本 列 出 如
+（ 2 ）
+（ 3 ）
+下
+“ 第 炖 条 员 氕 数
+(1) 当 事 人 可 以 自 由 确 定 仲 裁 员 的 人 数 。
+为 施 行 第 （ 1) 款 ， 各 方 的 确 定 仲 裁 员 人 数 的 自 由
+包 括 各 方
+的 授 权 第 三 者 （ 包 括 机 构 ） 作 出 该 确 定 的 权 利 。
+如
+(a) 各 方 没 有 就 仲 裁 中 仲 裁 员 人 数 ， 达 成 协 议 ； 及
+(b ） 附 表 2 第 1 条 不 适 用
+则 该 仲 裁 中 仲 裁 员 人 数 须 为 1 名 或 3 名 ， 由 香 港 国 际 仲 裁 中
+心 在 个 别 个 案 中 决 定 。 由 20 巧 年 第 丿 7 号 第 3 条 代
+
+### 图片 OCR：word/media/image3.png
+
+> Windows OCR（zh-Hans-CN）；以下为机器识别原文，可能存在字符、标点及阅读顺序错误；未翻译、改写或替代原有文字层。
+
+我 会 选 择 同 时 具 备 以 下 资 格 的 人 ·
+英 国 海 事 法 经 验
+租 船 合 同 仲 裁 经 验
+香 港 仲 裁 经 验
+熟 悉 H KMAG 小 额 索 赔 程 序
+独 立 、 公 正 且 费 用 合 理
+原 因
+主 合 同 适 用 英 国 法
+争 议 源 自 NYPE 租 船 合 同
+建 议 的 仲 裁 地 为 香 港
+能 够 高 效 管 理 案 件
+避 免 利 益 冫 中 突 和 不 相 称 的 成 本
+尤 其 重 要 的 是 · 仲 裁 员 不 必 因 为 仲 裁 地 在 香 港 就 只 能 是 香 港 籍 ， 也 不 必 因 为 主 合 同 适 用 英 国 法 就 只 能 是 英 国
+籍 。
+真 正 重 要 的 是 法 律 能 力 、 专 业 经 验 、 独 立 性 和 是 否 愿 意 接 受 任 命 。
+
+### 图片 OCR：word/media/image4.png
+
+> Windows OCR（zh-Hans-CN）；以下为机器识别原文，可能存在字符、标点及阅读顺序错误；未翻译、改写或替代原有文字层。
+
+2 · 指 定 仲 裁 员
+（ a ） 如 产 生 争 议 ， 且 双 方 当 事 人 同 意 按 照 小 额 索 赔 程 序 规 则 提 交 仲 裁 ， 那 么 ， 除 非
+已 经 约 定 一 名 独 任 仲 裁 员 ， 任 何 一 方 均 可 以 通 知 对 方 当 事 人 要 求 他 与 其 共 同 指 定 一
+名 独 任 仲 裁 员 。 如 果 双 方 当 事 人 14 天 内 约 定 了 一 名 独 任 仲 裁 员 且 该 仲 裁 员 接 受 了 指
+定 ， 那 么 申 请 人 应 该 在 之 后 的 14 天 内 向 仲 裁 员 汇 付 以 其 为 受 益 人 的 在 3 （ b ） 段 中 定 义
+的 小 额 索 赔 费 用 。
+（ b ） 如 双 方 当 事 人 未 能 在 14 天 内 就 独 任 仲 裁 员 达 成 一 致 ， 任 何 一 方 当 事 人 均 可 以 书 面
+形 式 向 香 港 海 事 仲 裁 协 会 申 请 由 该 协 会 主 席 指 定 一 名 独 任 仲 裁 员 。 该 申 请 应 该 抄 送 至 对
+方 当 事 人 ， 并 附 上 以 香 港 海 事 仲 裁 协 会 为 受 益 人 的 上 述 小 额 索 赔 费 用 以 及 香 港 海 事 仲 裁
+协 会 的 管 理 费 用 ， 并 附 加 增 值 税 （ 如 适 用 ） 。 该 申 请 （ a ） 除 非 随 附 索 赔 申 请 书 ， 则 应 对
+于 可 能 产 生 的 问 题 提 供 简 要 解 释 以 及 （ b ） 如 需 要 ， 则 要 告 知 是 否 对 仲 裁 员 的 专 业 领 域 有
+任 何 要 求 ， 但 不 得 建 议 任 何 特 定 潜 在 仲 裁 员 的 姓 名 。 协 会 主 席 应 根 据 争 议 的 性 质 指 定 一
+
+### 图片 OCR：word/media/image5.png
+
+> Windows OCR（zh-Hans-CN）；以下为机器识别原文，可能存在字符、标点及阅读顺序错误；未翻译、改写或替代原有文字层。
+
+名 仲 裁 员 并 通 知 双 方 当 事 人 。 香 港 海 事 仲 裁 协 会 应 将 上 述 小 额 索 赔 费 用 转 交 仲 裁 员 ， 并
+保 留 余 下 的 管 理 费 用 。
+
+### 图片 OCR：word/media/image6.png
+
+> Windows OCR（zh-Hans-CN）；以下为机器识别原文，可能存在字符、标点及阅读顺序错误；未翻译、改写或替代原有文字层。
+
+假 设 双 方 已 经 同 意 适 用 H KMAG 小 额 索 赔 程 序 ， 但 船 东 提 议 由 仲 裁 员 )< 审 理 ， 承 租 人 希 望 选 择 仲 裁 员 Y 。
+这 种 情 况 下 ：
+双 方 已 经 同 意 适 用 H KMAG 小 额 索 赔 程 序
+请 求 共 同 指 定 一 名 独 任 亻 中 裁 员
+14 日 内 仍 无 法 达 成 一 致
+韫 可 一 方 可 以 申 请 H KMAG 主 席 指 定 独 亻 中 裁 员
+这 是 《 HKMAG 2021 年 小 额 索 赔 程 序 》 第 2 （ b ） 段 明 确 规 定 的 程 序 。
+C) Squa respace
 
 ## 原始自动编号定义（含编号覆盖设置）
 

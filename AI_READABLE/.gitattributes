@@ -1,0 +1,2 @@
+# Preserve generated UTF-8 bytes and body hashes across platforms.
+* -text

@@ -6,10 +6,33 @@
 - 文件格式：PPTX
 - 原始页数/幻灯片数量：1
 - SHA-256：`709efd86c1e88c531a0451d245b614d16e4b5b45e4b5c28998060f559a8bcedc`
-- 转换状态：**待审核**
+- 转换状态：**完整转换**
 - 未能提取的内容：未检测到文字提取缺口（不等同于人工校对完成）
 
-> 待隐私及版权审核。此文件仅为定位记录，不含原文提取结果。
+---
 
-审核原因：小组/作业材料可能含学生姓名及未授权作品，待审核后释放正文；正文出现个人或校内邮箱地址；正文存在版权、保密或用途限制提示；需人工判定适用范围
+## Slide 1
 
+
+
+
+
+SFTL Online Evaluation
+
+Access the SFTL system via the weblink http://sftl.hku.hk/ where there are instructions, FAQ and a list of forms for completion (separate links for the COURSE, TEACHER, TUTOR)
+
+Click the “Submit” button when you have completed all the questions in a form
+
+Continue to complete other forms, if any, by repeating the above process
+
+Your evaluation will be saved anonymously, without any identification
+
+If you cannot find the course that you have enrolled in, send an email to sftl@hku.hk
+
+Copyright 2025 by Caroline Thomas as updated on slide 1 date. All Rights Reserved. 
+
+### 本页原始对象关系
+
+| 关系 ID | 目标 |
+| --- | --- |
+| rId1 | ../slideLayouts/slideLayout2.xml |

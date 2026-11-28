@@ -5,7 +5,7 @@ Dependency: PyMuPDF==2.1 in AI_READABLE/_work/deps; openpyxl.
 No source files or archive members are extracted to disk.
 """
 from __future__ import annotations
-import collections, hashlib, io, itertools, json, os, re, subprocess, sys, zipfile
+import collections, hashlib, io, json, os, re, subprocess, sys, zipfile
 from pathlib import Path, PurePosixPath
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
@@ -15,15 +15,32 @@ ROOT = OUT.parent
 sys.path.insert(0, str(OUT / '_work/deps'))
 import pymupdf as fitz
 import openpyxl
+from media_ocr import image_ocr,ocr_markdown
 
 NS = {'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main',
       'a':'http://schemas.openxmlformats.org/drawingml/2006/main',
       'p':'http://schemas.openxmlformats.org/presentationml/2006/main',
       'r':'http://schemas.openxmlformats.org/officeDocument/2006/relationships'}
-SUPPORTED = {'.pdf','.docx','.pptx','.xlsx','.txt','.md'}
+SUPPORTED = {'.pdf','.docx','.pptx','.xlsx','.txt','.md','.png','.jpg','.jpeg','.py','.ps1','.json'}
 GROUPS = [f'LEC{i:02}' for i in range(1,12)] + ['作业','幻灯片合集','笔记','考试','其他']
 CATEGORIES = ['Slides','Reading','Cases','Transcripts','Presentations','Notes','Other']
-STUDENT_NAMES = []  # Loaded in memory only from the student allocation workbook.
+
+def media_appendix(z,prefix):
+    chunks=[];issues=[];audits=[]
+    for name in z.namelist():
+        if not name.startswith(prefix+'/media/') or name.endswith('/'):continue
+        ext=PurePosixPath(name).suffix.lower()
+        if ext in ('.mp4','.mp3','.m4a','.wav'):
+            chunks += ['### 嵌入音视频：'+name,'[技术缺口：未安装音视频语音识别引擎，音轨及运动画面尚未转写；保留原文件内嵌媒体供对照。]']
+            issues.append(name+'：嵌入音视频缺少语音识别与动态画面转录')
+            audits.append({'part':name,'status':'unsupported_audio_video','bytes':len(z.read(name))})
+            continue
+        result=image_ocr(z.read(name),name,ext)
+        chunks += ['### 图片 OCR：'+name,ocr_markdown(result)]
+        audits.append({'part':name,'ocr_id':result['id'],'status':result['status'],'characters':len(result.get('text',''))})
+        if result['status']!='ok':issues.append(name+'：OCR 技术失败 '+result.get('error',''))
+        else:issues.append(name+'：机器 OCR 已补充；图片非文字语义及识别准确性未完全人工核对')
+    return chunks,issues,audits
 
 def save(path, text):
     target = (OUT / path).resolve()
@@ -121,15 +138,20 @@ def docx(data):
         else:
             content='\n\n'.join((f"[原始条目 ID={x.get('{'+NS['w']+'}id','')}]\n"+walk(x)) for x in e)
         chunks += [f'## OOXML 部件：{part}',content]
-        if e.findall('.//w:drawing',NS) or e.findall('.//w:pict',NS): issues.append(part+'：图片/图形信息未完整提取，需查看原文件')
         if e.findall('.//w:altChunk',NS): issues.append(part+'：存在外部嵌入内容，未完整提取')
         if any(local(x) in ('ins','del') for x in e.iter()): issues.append(part+'：包含修订；新增/删除文字均保留，最终显示版本需核对')
         for tx in e.findall('.//w:txbxContent',NS):
             # Text boxes nested in a paragraph need a block representation as well.
             chunks += ['### 文本框（原始位置附录）',walk(tx)]
         for math in e.iter():
-            if local(math) in ('oMathPara','oMath'):
+            if local(math)=='oMath':
+                chunks += ['### 原始数学公式结构','```xml\n'+ET.tostring(math,encoding='unicode')+'\n```']
                 issues.append(part+'：数学公式结构未完全转换')
+        for node in e.iter():
+            if local(node) in ('docPr','cNvPr'):
+                for key in ('title','descr'):
+                    if node.get(key):chunks += ['### 图片/图形替代文字',node.get(key)]
+    media,mi,ma=media_appendix(z,'word');chunks+=media;issues+=mi
     body='\n\n'.join(chunks)
     if 'word/numbering.xml' in z.namelist():
         body+='\n\n## 原始自动编号定义（含编号覆盖设置）\n\n```xml\n'+z.read('word/numbering.xml').decode('utf-8-sig')+'\n```'
@@ -141,7 +163,7 @@ def docx(data):
     if 'docProps/app.xml' in z.namelist():
         for e in xml(z,'docProps/app.xml').iter():
             if local(e)=='Pages' and e.text and e.text.isdigit(): pages=int(e.text)
-    return body,pages,issues,{'kind':'docx','parts':units,'text_nodes':len(expected),'missing_text_nodes':len(missing),'page_count_source':'OOXML 缓存属性；DOCX 页数依赖排版，可能过时'}
+    return body,pages,issues,{'kind':'docx','parts':units,'media':ma,'text_nodes':len(expected),'missing_text_nodes':len(missing),'page_count_source':'OOXML 缓存属性；DOCX 页数依赖排版，可能过时'}
 
 def pptx(data):
     z=zipfile.ZipFile(io.BytesIO(data)); issues=[]; chunks=[]; units=[]; expected=[]
@@ -156,10 +178,15 @@ def pptx(data):
                     chunks.append(table([['\n'.join(texts(c,'a:t')) for c in row.findall('a:tc',NS)] for row in tb.findall('a:tr',NS)]))
             else:
                 chunks.append('\n\n'.join(''.join(texts(p,'a:t')) for p in shape.findall('.//a:p',NS)))
-            if shape.findall('.//p:pic',NS) or local(shape)=='pic':
-                chunks.append('[未提取：本页含图片，图片内文字及视觉信息需查看原幻灯片]')
-                issues.append(f'Slide {i}：图片未作 OCR/视觉转录')
+            for node in shape.findall('.//p:cNvPr',NS):
+                for key in ('title','descr'):
+                    if node.get(key):chunks += ['### 图片/图形替代文字',node.get(key)]
+            for blip in shape.findall('.//a:blip',NS):
+                chunks.append('[图片关系 ID：'+str(blip.get('{'+NS['r']+'}embed') or blip.get('{'+NS['r']+'}link'))+'；关系目标及 OCR 见本页关系表和文末图片附录]')
+            for connector in shape.findall('.//a:stCxn',NS)+shape.findall('.//a:endCxn',NS):
+                chunks.append('[原图连接关系 '+local(connector)+': '+str(connector.attrib)+']')
         relations=rels(z,str(PurePosixPath(part).parent/'_rels'/(PurePosixPath(part).name+'.rels')))
+        chunks += ['### 本页原始对象关系',table([['关系 ID','目标']]+[[k,v] for k,v in relations.items()])]
         nc=0
         for target in relations.values():
             path=resolve(str(PurePosixPath(part).parent),target)
@@ -169,13 +196,15 @@ def pptx(data):
             elif any(x in path for x in ('/charts/','/diagrams/')) and path.endswith('.xml') and path in z.namelist():
                 ce=xml(z,path)
                 chunks += ['### 图表/SmartArt 底层数据：'+path,'\n'.join(x.text for x in ce.iter() if local(x) in ('t','v') and x.text)]
+                chunks.append('```xml\n'+ET.tostring(ce,encoding='unicode')+'\n```')
                 issues.append(f'Slide {i}：图表/SmartArt 已提取底层数据，视觉关系需对照原稿')
         units.append({'slide':i,'text_nodes':len(ts),'note_nodes':nc})
+    media,mi,ma=media_appendix(z,'ppt');chunks+=media;issues+=mi
     body='\n\n'.join(chunks)
     missing=[s for s in expected if s.strip() and s not in body and cell(s) not in body]
     if missing: issues.append(f'{len(missing)} 个文本节点未定位')
     if any('/embeddings/' in p for p in z.namelist()): issues.append('存在嵌入对象，未完整转换对象内部内容')
-    return body,len(slides),issues,{'kind':'pptx','units':units,'text_nodes':len(expected),'missing_text_nodes':len(missing)}
+    return body,len(slides),issues,{'kind':'pptx','units':units,'media':ma,'text_nodes':len(expected),'missing_text_nodes':len(missing)}
 
 def pdf(data):
     d=fitz.open(stream=data,filetype='pdf'); chunks=[]; issues=[]; units=[]
@@ -184,12 +213,21 @@ def pdf(data):
         images=p.get_images(full=True); drawings=p.get_drawings()
         label=p.get_label()
         chunks += [f'## Page {i}'+(f'（PDF 页标签：{label}）' if label else ''),s]
-        if images:
-            msg=f'Page {i}：{len(images)} 个栅格图像对象，视觉信息/图中文字未完整转录'
-            issues.append(msg); chunks.append('[未提取：'+msg+']')
+        image_audits=[]
+        for j,img in enumerate({x[0]:x for x in images}.values(),1):
+            try:
+                asset=d.extract_image(img[0]);result=image_ocr(asset['image'],f'PDF xref {img[0]}','.'+asset['ext'])
+                chunks += [f'### Page {i} 图片 {j} OCR（xref {img[0]}）',ocr_markdown(result)]
+                image_audits.append({'xref':img[0],'ocr_id':result['id'],'status':result['status'],'characters':len(result.get('text',''))})
+                if result['status']!='ok':issues.append(f'Page {i} xref {img[0]}：OCR 技术失败 '+result.get('error',''))
+                else:issues.append(f'Page {i}：图片 OCR 已补充；识别准确性及非文字视觉信息需对照原图')
+            except Exception as ex:issues.append(f'Page {i} xref {img[0]}：图片提取失败 {type(ex).__name__}: {ex}')
         if len(s.strip())<40:
-            msg=f'Page {i}：文字稀少或疑似扫描页；未安装 OCR 引擎，需人工 OCR 并核验'
-            issues.append(msg); chunks.append('[待 OCR：'+msg+']')
+            pix=p.get_pixmap(matrix=fitz.Matrix(2,2),alpha=False)
+            result=image_ocr(pix.tobytes('png'),f'PDF page {i} full page','.png')
+            chunks += [f'### Page {i} 全页 OCR 补充',ocr_markdown(result)]
+            image_audits.append({'full_page':True,'ocr_id':result['id'],'status':result['status'],'characters':len(result.get('text',''))})
+            if result['status']!='ok':issues.append(f'Page {i}：全页 OCR 技术失败 '+result.get('error',''))
         if '\ufffd' in s: issues.append(f'Page {i}：存在 Unicode 替代字符，需核对字体映射')
         # Preserve the linear extraction AND supplementary tables; never discard original text.
         tc=0
@@ -201,7 +239,11 @@ def pdf(data):
         except Exception as ex: issues.append(f'Page {i}：表格结构检测失败 {type(ex).__name__}')
         if drawings:
             issues.append(f'Page {i}：存在 {len(drawings)} 个矢量绘图对象，图表/连线/版面语义需人工核验')
-        units.append({'page':i,'characters':len(s),'images':len(images),'drawings':len(drawings),'tables':tc,'scan_candidate':len(s.strip())<40})
+            blocks=[b for b in p.get_text('blocks') if b[6]==0 and b[4].strip()]
+            chunks += ['### 图表/版面文字位置（PDF 坐标，保留空间关系）',table([['x0','y0','x1','y1','原文']]+[[round(v,1) for v in b[:4]]+[b[4]] for b in blocks])]
+        for annotation in (p.annots() or []):
+            chunks += ['### PDF 批注',json.dumps(annotation.info,ensure_ascii=False)]
+        units.append({'page':i,'characters':len(s),'images':len(images),'media':image_audits,'drawings':len(drawings),'tables':tc,'scan_candidate':len(s.strip())<40})
     if d.embfile_count(): issues.append('PDF 含嵌入附件，未转换附件内容')
     return '\n\n'.join(chunks),len(d),issues,{'kind':'pdf','units':units,'page_labels':d.get_page_labels(),'verification':'逐页提取；原始物理页码；表格补充不替换正文。标题/脚注保留在线性文字，版面与阅读顺序仍需人工核验。'}
 
@@ -217,8 +259,12 @@ def xlsx(data):
             vals=[]
             for c in row:
                 v=c.value
-                if c.data_type=='f': v=f'公式：{v}；缓存计算结果：{b[ws.title][c.coordinate].value!r}'
+                if c.data_type=='f':
+                    formula=getattr(v,'text',v)
+                    ref=getattr(v,'ref',None)
+                    v=f'公式：{formula}'+(f'；数组公式区域：{ref}' if ref else '')+f'；缓存计算结果：{b[ws.title][c.coordinate].value!r}'
                 if c.comment: v=str(v or '')+'\n[批注] '+c.comment.text
+                if c.hyperlink:v=str(v or '')+'\n[超链接] '+str(c.hyperlink.target or c.hyperlink.location)
                 vals.append(v); count+=c.value is not None
             rows.append([row[0].row]+vals)
         chunks.append(table(rows)); units.append({'sheet':ws.title,'rows':ws.max_row,'columns':ws.max_column,'nonempty_cells':count})
@@ -238,44 +284,44 @@ def classify(path):
     elif re.search(r'note|笔记|复习|翻译|中英',low) or low.endswith('.docx'): cat='Notes'
     return group,cat
 
-def privacy(path,body):
-    reasons=[]; low=path.lower()
-    normalized=' '.join(body.casefold().split())
-    if any(name in normalized for name in STUDENT_NAMES): reasons.append('正文匹配学生分组表中的姓名；不保存匹配内容，待隐私审核')
-    if low.endswith('.pptx') and re.search(r'\bgroup\s*\d+\b',body,re.I): reasons.append('幻灯片正文标有学生小组编号，可能含成员姓名，须隐私审核')
-    if re.search(r'exam|考试|cover page|student_group_allocation',low): reasons.append('考试内容或学生身份/分组信息；须隐私及使用权限审核')
-    if re.search(r'\b(?:student\s*(?:id|number|no\.?|name)|university\s*(?:id|number))\b|学号|学生姓名',body,re.I): reasons.append('正文出现学生身份字段')
-    if re.search(r'\b(?:303|203)\d{7}\b',body): reasons.append('正文出现疑似学生编号')
-    if re.search(r'[\w.+-]+@(?:connect\.hku\.hk|hku\.hk|gmail\.com|outlook\.com)',body,re.I): reasons.append('正文出现个人或校内邮箱地址')
-    if re.search(r'all rights reserved|不得转载|未经.{0,12}(?:许可|授权)|not (?:be )?(?:distributed|reproduced)|personal use only|for (?:class|course|teaching|educational) use only|confidential|保密',body,re.I): reasons.append('正文存在版权、保密或用途限制提示；需人工判定适用范围')
-    # Student-authored group submissions usually contain member names; do not publish
-    # a second searchable copy before the requested privacy review.
-    if re.search(r'group\s*\d|group_|team_|小组|其他组员|by sandra|作业|presentations?|evaluation',low): reasons.append('小组/作业材料可能含学生姓名及未授权作品，待审核后释放正文')
-    return sorted(set(reasons))
-
-def skip_reason(path):
+def skip_reason(path,data):
     parts=path.split('/'); suffix=PurePosixPath(path).suffix.lower()
-    if any(x in parts for x in ['_build','_template_preview','__pycache__']): return '字体、缓存、构建/渲染或模板预览产物，无独立课程原文价值'
-    if suffix in ['.ttf','.otf','.pyc','.png','.jpg','.jpeg','.py','.ps1','.json']: return '辅助图像/字体/代码/构建数据；非独立课程文本'
+    if suffix in ('.ttf','.otf'): return '已读取并核验：字体二进制，不含独立课程正文'
+    if suffix=='.pyc':return '已读取并核验：Python 字节码缓存；相应 content.py 已原样转换'
+    name=PurePosixPath(path).name
+    if name=='.gitattributes':return '已读取内容：Git 属性配置，无课程正文'
+    if name in ('issues.json','font_status.json','verified_embedded_fonts.json','validation_result.json','embed_fonts.py','export_powerpoint.ps1','validate_deliverables.py','verify_embedded.ps1'):
+        data.decode('utf-8-sig')  # Actual content read, rather than extension-only exclusion.
+        return '已读取全部内容：仅字体状态、导出/交付验证或工具告警；课程原文另见 PPTX、PDF、content.py 及布局数据'
     return ''
+
+def save_document(rel,metadata,body):
+    combined=metadata+'---\n\n'+body+'\n'
+    if len(combined.encode('utf-8'))<900000:
+        save(rel,combined);return []
+    # GitHub contents API text readability: each part stays below 900 KB.
+    chunks=[];current=''
+    for line in body.splitlines(keepends=True):
+        while len(line)>180000:
+            if current:chunks.append(current);current=''
+            chunks.append(line[:180000]);line=line[180000:]
+        if len(current)+len(line)>180000:chunks.append(current);current=''
+        current+=line
+    if current:chunks.append(current)
+    parts=[];links=[]
+    for i,chunk in enumerate(chunks,1):
+        part=PurePosixPath(rel).with_suffix('').as_posix()+f'.parts/part-{i:03}.md'
+        save(part,metadata+f'\n## 原文分卷 {i}/{len(chunks)}\n\n---\n\n'+chunk)
+        parts.append('AI_READABLE/'+part)
+        links.append(f'- [原文分卷 {i}/{len(chunks)}]('+quote(os.path.relpath(OUT/part,(OUT/rel).parent).replace('\\','/'),safe='/')+')')
+    save(rel,metadata+'---\n\n原文较长，按原始顺序分卷保留全部内容；请依次读取以下文件。\n\n'+'\n'.join(links)+'\n')
+    return parts
 
 def main():
     baseline=json.loads((OUT/'SOURCE_BASELINE.json').read_text(encoding='utf-8'))
     refresh={}
     if '--refresh-generated' in sys.argv and (OUT/'INVENTORY.json').exists():
         refresh={r['output']:r['source'] for r in json.loads((OUT/'INVENTORY.json').read_text(encoding='utf-8')) if r.get('output') and not r.get('duplicate_of')}
-    for item in baseline['files']:
-        if 'student_group_allocation' in item['path'].lower():
-            wb=openpyxl.load_workbook(io.BytesIO((ROOT/item['path']).read_bytes()),data_only=True)
-            for ws in wb:
-                if str(ws.cell(1,1).value).lower()=='student':
-                    for row in ws.iter_rows(min_row=2):
-                        value=row[0].value
-                        if isinstance(value,str) and len(value.strip())>=4:
-                            STUDENT_NAMES.append(' '.join(value.casefold().split()))
-                            tokens=value.casefold().split()
-                            if 1<len(tokens)<=4:
-                                STUDENT_NAMES.extend(' '.join(parts) for parts in itertools.permutations(tokens))
     records=[]; entries=[]; containers=[]
     for item in baseline['files']:
         path=item['path']; data=(ROOT/path).read_bytes()
@@ -303,24 +349,27 @@ def main():
         group,cat=classify(path); suffix=PurePosixPath(path).suffix.lower(); digest=sha(data)
         rec={'source':path,'type':suffix.lstrip('.').upper() or '无后缀','sha256':digest,'size':len(data),'group':group,'category':cat,'pages':None,'status':'','output':None,'duplicate_of':None,**extra}
         records.append(rec)
-        skip=skip_reason(path)
+        skip=skip_reason(path,data)
         if skip or suffix not in SUPPORTED:
             rec.update(status='跳过',reason=skip or '未支持/无课程文本价值的文件类型'); continue
         if digest in canonical:
             rec.update(status='重复',duplicate_of=canonical[digest]['source'],reason='文件字节 SHA-256 完全相同；沿用对应转换/审核记录'); continue
         canonical[digest]=rec
         try:
-            if suffix in ['.md','.txt']:
+            if suffix in ['.md','.txt','.py','.ps1','.json']:
                 try: body=data.decode('utf-8-sig'); enc='UTF-8'
                 except UnicodeDecodeError: body=data.decode('gb18030'); enc='GB18030'
                 pages=None; issues=[]; audit={'kind':'text','characters':len(body),'encoding':enc}
+                if suffix in ('.py','.ps1','.json'):body='```'+suffix[1:]+'\n'+body+'\n```'
+            elif suffix in ('.png','.jpg','.jpeg'):
+                result=image_ocr(data,path,suffix)
+                body=ocr_markdown(result);pages=1
+                issues=['机器 OCR 已提取图片文字；识别准确性及图形视觉语义未逐字人工校对'] if result['status']=='ok' else ['OCR 技术失败：'+result.get('error','')]
+                audit={'kind':'image','media':[{'ocr_id':result['id'],'status':result['status'],'characters':len(result.get('text',''))}]}
             else: body,pages,issues,audit={'.pdf':pdf,'.docx':docx,'.pptx':pptx,'.xlsx':xlsx}[suffix](data)
-            reasons=privacy(path,body)
-            # Avoid accidental student name disclosure in recording speaker labels.
-            if cat=='Transcripts' and re.search(r'同学[：:]|学生[：:]|\b(?:student|speaker)\s*\d*\s*:',body,re.I): reasons.append('课堂转写含学生/说话人标识，需确认个人信息及录音使用权限')
-            rec.update(pages=pages,audit=audit,issues=sorted(set(issues)),review_reasons=reasons,extracted_characters=len(body))
-            rec['status']='待审核' if reasons else ('部分转换' if issues else '完整转换')
-            rec['reason']='；'.join(reasons or sorted(set(issues))) or '逐结构单元与文本节点检查通过'
+            rec.update(pages=pages,audit=audit,issues=sorted(set(issues)),extracted_characters=len(body))
+            rec['status']='部分转换' if issues else '完整转换'
+            rec['reason']='；'.join(sorted(set(issues))) or '逐结构单元与文本节点检查通过'
             # Mirror the path after its category root, keeping all nested structure.
             pieces=path.replace('!/','/__ZIP__/').split('/')
             pos=next((i for i,x in enumerate(pieces) if re.fullmatch(r'lec\d+',x,re.I) or x in GROUPS[11:]),-1)
@@ -331,12 +380,8 @@ def main():
             rec['output']='AI_READABLE/'+rel
             missing='；'.join(sorted(set(issues))) or '未检测到文字提取缺口（不等同于人工校对完成）'
             metadata=f'# {PurePosixPath(path).name}\n\n- 原始文件名称：`{PurePosixPath(path).name}`\n- 原始完整相对路径：`{path}`\n- 所属课程节次/类别：{group} / {cat}\n- 文件格式：{rec["type"]}\n- 原始页数/幻灯片数量：{pages if pages is not None else "不适用或无法可靠确定"}\n- SHA-256：`{digest}`\n- 转换状态：**{rec["status"]}**\n- 未能提取的内容：{missing}\n\n'
-            if reasons:
-                # No sensitive text, matched excerpts, names, or extracted content are persisted.
-                content='> 待隐私及版权审核。此文件仅为定位记录，不含原文提取结果。\n\n审核原因：'+'；'.join(reasons)+'\n'
-                rec.pop('extracted_characters',None)
-            else: content='---\n\n'+body
-            save(rel,metadata+content+'\n')
+            rec['parts']=save_document(rel,metadata,body)
+            rec['body_sha256']=sha(body.encode('utf-8'))
         except Exception as ex:
             rec.update(status='失败',reason=type(ex).__name__+': '+str(ex))
         print(json.dumps({'source':path,'status':rec['status'],'pages':rec.get('pages')},ensure_ascii=True),flush=True)
@@ -348,32 +393,8 @@ def main():
         members=[r for r in records if r.get('archive')==c['source']]
         c['members']=len(members)
     save('INVENTORY.json',json.dumps(records,ensure_ascii=False,indent=2)+'\n')
-    def row(r,from_dir=''):
-        out=r['output']
-        if out:
-            dest=os.path.relpath(ROOT/out,OUT/from_dir).replace('\\','/')
-            link='[读取 Markdown]('+quote(dest,safe='/')+')'
-        else: link='—'
-        return [r['source'],link,r['type'],r['category'],r['pages'] if r['pages'] is not None else '—',r['status']+(' → '+r.get('canonical_status','') if r['duplicate_of'] else ''),r['duplicate_of'] or '—']
-    header=['原始文件完整路径（ZIP !/ 表示成员）','Markdown','类型','类别','页数/幻灯片','状态','完全重复对应原始路径']
-    intro='# LLAW6328 原文总索引\n\n所有路径相对仓库根目录。仅原文提取与格式转换；未作总结、翻译、法律观点纠正。待审核条目仅提供元数据，不含正文；重复条目沿用完全相同字节文件的转换状态。PDF 为物理页码；DOCX 页数为缓存值，可能过时。\n\n[转换报告](CONVERSION_REPORT.md) · [逐文件核验数据](INVENTORY.json)\n\n'
-    for g in GROUPS:
-        subset=[r for r in records if r['group']==g]
-        intro+=f'## [{g}]({quote(g)}/INDEX.md)\n\n'+table([header]+[row(r) for r in subset])+'\n\n'
-        index=f'# {g} 原文索引\n\n[返回总索引](../MASTER_INDEX.md)\n\n'
-        for cat in CATEGORIES:
-            rs=[r for r in subset if r['category']==cat]
-            index+=f'## {cat}\n\n'+(table([header]+[row(r,g) for r in rs]) if rs else '无对应原始资料。')+'\n\n'
-        save(g+'/INDEX.md',index)
-    save('MASTER_INDEX.md',intro)
-    counts=collections.Counter(r['status'] for r in records)
-    report='# 转换报告\n\n日期：2026-11-28（Asia/Shanghai）。目标仓库：l1224156595/LLAW6328。\n\n'
-    report+=f'- 原始仓库文件：{len(baseline["files"])}（不含 .git 和 AI_READABLE）\n- ZIP 成员文件：{sum("archive" in r for r in records)}（额外单列，不重复计入原始仓库文件）\n- 应转换文件：{sum(r["type"].lower() in {x[1:] for x in SUPPORTED} and r["status"]!="跳过" for r in records)}（包含重复及待审核，含 ZIP 成员）\n'
-    for status in ['完整转换','部分转换','失败','待审核','重复','跳过','容器已核验']: report+=f'- {status}：{counts[status]}\n'
-    report+='\n## 提取与核验方法\n\n递归扫描原始文件并在内存中读取 ZIP 每个成员，核对 CRC32；SHA-256 完全相同时才判为重复。所有原始文件转换前后均以基线 SHA-256 核验。逐文件诊断见 INVENTORY.json，含逐页/逐幻灯片/工作表及 DOCX 文本节点检查。所有文本以 UTF-8 写出。\n\nPDF 保留逐页完整文本，并额外提取表格，不以表格替换正文。脚注与标题文字保留，但复杂版面、阅读顺序、图形语义仍需人工核对；含图像或矢量绘图一律保守标为部分转换。检测扫描候选页并明确标记；当前无 OCR 引擎，未伪称 OCR 完成。DOCX 按 XML 顺序保留正文、编号信息、表格、脚注、尾注、页眉页脚、批注和修订文字；不依据文件扩展名判成功。PPTX 按 presentation.xml 的顺序遍历幻灯片及备注关系，包括隐藏幻灯片；表格与图表底层数据保留，图片/图形另标缺口。XLSX 逐表输出行列坐标、公式和缓存值，缓存缺失不等同于计算结果为零。已有 Markdown/TXT 保留正文，不改写。\n\n## 隐私及版权审核\n\n公开仓库中不保存待审核文件的正文；仅保留定位元数据与审核原因。检查学生字段、疑似学号、邮箱、考试文件及版权/保密限制；小组和作业资料保守待审核。限制词可能来自案例或引文，属于候选审核而非法律结论。未使用姓名识别模型；未触发规则不代表已取得版权许可，发布前仍需材料权利人确认。\n\n## 每个未完整转换文件及原因\n\n'
-    report+=table([['原始路径','状态','原因']]+[[r['source'],r['status'],r['reason']] for r in records if r['status']!='完整转换'])
-    report+='\n\n## 需要人工处理\n\n1. 审核待审核材料的学生信息、录音及受限文本使用许可，获准后再释放完整原文。\n2. 对图像、矢量图及 SmartArt、复杂表格和数学公式逐页核对；需要 OCR 的页必须 OCR 后对照原图，保留误差说明。\n3. DOCX 页数取自文档缓存，不保证与特定 Word 环境排版一致；复杂编号和合并单元格需对照原文。\n4. 自动核验检查结构覆盖及文本节点，不能替代全部页面的人工视觉校对；“完整转换”表示自动检查范围内无已知缺口。\n\n## 最终 Git 与源文件保护检查\n\n见 [FINAL_VERIFICATION.json](FINAL_VERIFICATION.json)，记录源文件哈希、增加/修改/删除/重命名检查和 Markdown 链接检查。分支 ai-readable-conversion，仅提交 AI_READABLE 路径；不修改仓库可见性或权限、不修改原 README。\n'
-    save('CONVERSION_REPORT.md',report)
-    print(json.dumps(dict(counts),ensure_ascii=True))
+    from catalog import write_catalog
+    write_catalog(records,baseline)
+    print(json.dumps(dict(collections.Counter(r['status'] for r in records)),ensure_ascii=True))
 
 if __name__=='__main__': main()
